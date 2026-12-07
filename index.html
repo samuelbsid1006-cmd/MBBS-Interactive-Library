@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101019">
+<title>MBBS Interactive Library</title>
+
+<style>
+:root {
+  --bg: #101019;
+  --panel: #191925;
+  --panel-hover: #222235;
+  --text: #f2f1fa;
+  --muted: #9998ae;
+  --accent: #a78bfa;
+  --border: #2c2b3e;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  width: min(1100px, 90%);
+  margin: auto;
+}
+
+header {
+  padding: 25px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: 750;
+  letter-spacing: -0.5px;
+}
+
+.logo span { color: var(--accent); }
+
+.tag {
+  color: var(--muted);
+  font-size: 12px;
+  border: 1px solid var(--border);
+  padding: 7px 12px;
+  border-radius: 20px;
+}
+
+.hero {
+  padding: 85px 0 55px;
+  text-align: center;
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: clamp(36px, 6vw, 58px);
+  letter-spacing: -2px;
+  margin: 20px 0 15px;
+}
+
+h1 span {
+  background: linear-gradient(100deg, #c4b5fd, #818cf8);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  color: var(--muted);
+  line-height: 1.7;
+  max-width: 570px;
+  margin: auto;
+  font-size: 15px;
+}
+
+.search-wrap {
+  max-width: 520px;
+  margin: 32px auto 0;
+}
+
+input {
+  width: 100%;
+  padding: 16px 20px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  outline: none;
+  color: white;
+  font-size: 14px;
+}
+
+input:focus { border-color: var(--accent); }
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 30px 0 20px;
+}
+
+.section-heading h2 {
+  font-size: 19px;
+  margin: 0;
+}
+
+.section-heading span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.card {
+  display: block;
+  text-decoration: none;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 24px;
+  transition: 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  background: var(--panel-hover);
+  border-color: #7770a7;
+}
+
+.card-icon {
+  font-size: 27px;
+  margin-bottom: 18px;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.card .open {
+  display: block;
+  color: var(--accent);
+  font-size: 12px;
+  margin-top: 20px;
+  font-weight: 650;
+}
+
+.empty {
+  display: none;
+  color: var(--muted);
+  text-align: center;
+  padding: 35px;
+}
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+  padding: 65px 0 30px;
+}
+
+@media (max-width: 600px) {
+  .grid { grid-template-columns: 1fr; }
+  .hero { padding-top: 60px; }
+  .tag { font-size: 10px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">MBBS<span>.</span>LIBRARY</div>
+      <div class="tag">PERSONAL STUDY SPACE</div>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <div class="eyebrow">Your medical learning space</div>
+
+    <h1>Study smarter.<br><span>Revise better.</span></h1>
+
+    <p>
+      A personal collection of interactive medical study resources,
+      exam-focused cram sheets, clinical concepts and revision tools.
+    </p>
+
+    <div class="search-wrap">
+      <input
+        type="search"
+        id="search"
+        placeholder="Search your subjects..."
+        aria-label="Search subjects"
+      >
+    </div>
+  </section>
+
+  <section>
+    <div class="section-heading">
+      <h2>Explore Subjects</h2>
+      <span>YOUR MEDICAL LIBRARY</span>
+    </div>
+
+    <div class="grid" id="subjects">
+
+      <a class="card" href="medicine/index.html">
+        <div class="card-icon">🫀</div>
+        <h3>Medicine</h3>
+        <p>Clinical medicine, systemic diseases, investigations and management.</p>
+        <span class="open">Explore subject →</span>
+      </a>
+
+      <a class="card" href="surgery/index.html">
+        <div class="card-icon">🩺</div>
+        <h3>Surgery</h3>
+        <p>Surgical conditions, operative procedures, classifications and management.</p>
+        <span class="open">Explore subject →</span>
+      </a>
+
+      <a class="card" href="ent/index.html">
+        <div class="card-icon">👂</div>
+        <h3>ENT</h3>
+        <p>Ear, nose, throat, head and neck conditions with exam-focused revision.</p>
+        <span class="open">Explore subject →</span>
+      </a>
+
+      <a class="card" href="pediatrics/index.html">
+        <div class="card-icon">🧸</div>
+        <h3>Pediatrics</h3>
+        <p>Growth, development, pediatric diseases and clinical management.</p>
+        <span class="open">Explore subject →</span>
+      </a>
+
+      <a class="card" href="other-subjects/index.html">
+        <div class="card-icon">📚</div>
+        <h3>Other Subjects</h3>
+        <p>Additional subjects, important topics and supplementary resources.</p>
+        <span class="open">Explore subject →</span>
+      </a>
+
+    </div>
+
+    <div class="empty" id="empty">No matching subjects found.</div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    MBBS INTERACTIVE LIBRARY · Built for learning and revision
+  </div>
+</footer>
+
+<script>
+const search = document.getElementById("search");
+const cards = document.querySelectorAll(".card");
+const empty = document.getElementById("empty");
+
+search.addEventListener("input", () => {
+  const query = search.value.toLowerCase().trim();
+  let visible = 0;
+
+  cards.forEach(card => {
+    const match = card.textContent.toLowerCase().includes(query);
+    card.style.display = match ? "block" : "none";
+    if (match) visible++;
+  });
+
+  empty.style.display = visible ? "none" : "block";
+});
+</script>
+
+</body>
+</html>
