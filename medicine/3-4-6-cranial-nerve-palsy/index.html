@@ -2,461 +2,286 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#173b35">
-<title>III, IV & VI Cranial Nerve Palsies | MBBS Interactive Library</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facial Nerve Palsy | MBBS Interactive Library</title>
 <style>
-:root{
- --ink:#20312e;--muted:#63716d;--paper:#fbfaf6;--card:#fffefa;--green:#173b35;
- --green2:#28665a;--gold:#c79a45;--line:#d9dfd8;--blue:#e8f1f8;--blueb:#4c82b7;
- --coral:#fff0e9;--coralb:#d77b55;--mint:#e8f5ee;--mintb:#4b9b76;
- --lav:#f0edfa;--lavb:#8272b7;--red:#a93c45;--shadow:0 5px 18px rgba(31,51,44,.07)
-}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.58 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-header{background:var(--green);color:#fff;padding:34px max(22px,calc((100vw - 1120px)/2)) 28px;border-bottom:5px solid var(--gold)}
-.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:.75rem;font-weight:800;color:#e4c889}
-h1{font-family:Georgia,serif;font-size:clamp(2rem,5vw,3.25rem);line-height:1.08;margin:9px 0 12px}
-header p{max-width:850px;color:#e5eeea;margin:0}
-.meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.pill{border:1px solid #78938a;border-radius:99px;padding:4px 11px;font-size:.78rem;color:#f5f4eb}
-nav{position:sticky;top:0;z-index:10;background:#fffefa;border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;padding:9px max(14px,calc((100vw - 1120px)/2));box-shadow:0 2px 8px #20312e0a}
-nav a{display:inline-block;color:var(--green);text-decoration:none;font-size:.85rem;font-weight:750;padding:8px 12px;border-radius:8px}
-nav a:hover{background:var(--mint)}
-main{max-width:1120px;margin:28px auto;padding:0 20px 70px}
-section{scroll-margin-top:78px;margin:0 0 34px}
-h2{font:700 1.8rem/1.2 Georgia,serif;margin:0 0 16px;color:var(--green)}
-h3{font-size:1.08rem;margin:0 0 9px;color:var(--green)}
-h4{margin:0 0 6px;font-size:.98rem}
-p{margin:8px 0 12px}.muted{color:var(--muted)}.small{font-size:.86rem}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:17px;box-shadow:var(--shadow)}
-.callout{border-left:4px solid var(--gold);background:#fff8e9;padding:13px 16px;border-radius:0 10px 10px 0;margin:14px 0}
-.info{border-left-color:var(--blueb);background:var(--blue)}.warn{border-left-color:var(--red);background:#fff0f0}
-.tag{display:inline-block;border-radius:6px;padding:2px 8px;font-size:.72rem;font-weight:800;letter-spacing:.02em;background:#edf1ed;color:var(--green2);margin-right:5px}
-.tag.source{background:#e8f1f8;color:#315f8b}.tag.add{background:#fff0e9;color:#9b4e2f}
-ul,ol{padding-left:22px;margin:7px 0}li{margin:4px 0}
-table{border-collapse:separate;border-spacing:0;width:100%;font-size:.9rem;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:#fff}
-th{background:#e9eee9;color:var(--green);text-align:left;font-weight:800}
-td,th{padding:10px 11px;border-bottom:1px solid var(--line);vertical-align:top}
-tr:last-child td{border-bottom:0}td+td,th+th{border-left:1px solid var(--line)}
-.tablewrap{overflow-x:auto;border-radius:10px}
-.diagram{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:var(--shadow);overflow:hidden}
-.diagram svg{display:block;width:100%;height:auto;max-height:520px}
-.caption{font-size:.8rem;color:var(--muted);margin:7px 4px 0}
-.legend{display:flex;gap:13px;flex-wrap:wrap;font-size:.8rem;color:var(--muted);margin:9px 4px}
-.dot{width:10px;height:10px;display:inline-block;border-radius:3px;margin-right:5px}
-.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 12px}
-.tabs button,.btn{border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 13px;color:var(--green);font-weight:750;cursor:pointer}
-.tabs button[aria-selected="true"],.btn.primary{background:var(--green);color:white;border-color:var(--green)}
-.panel{display:none}.panel.active{display:block}
-details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 14px;margin:9px 0}
-summary{cursor:pointer;font-weight:750;color:var(--green)}
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px;text-align:center}
-.kpi strong{display:block;font:700 1.45rem Georgia;color:var(--green)}.kpi span{font-size:.78rem;color:var(--muted)}
-.flow{display:flex;flex-direction:column;align-items:center;gap:5px}
-.node{border:1.5px solid #b9c9bf;background:#f5f8f4;border-radius:10px;padding:10px 14px;text-align:center;width:min(100%,620px);font-weight:650}
-.arrow{font-size:1.35rem;color:#789087;line-height:1}
-.branch{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;width:100%;max-width:800px}
-.branch .node{width:100%}
-.quizq{padding:15px;border:1px solid var(--line);border-radius:12px;background:#fff;margin:12px 0}
-.quizq button{display:block;width:100%;text-align:left;margin:7px 0;padding:10px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;color:var(--ink)}
-.quizq button.correct{background:#e8f5ee;border-color:#4b9b76}.quizq button.wrong{background:#fff0f0;border-color:#c96a70}
-.answer{display:none;margin-top:8px;padding:9px 11px;background:#f1f5f1;border-radius:8px;font-size:.9rem}
-.footer{border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.82rem}
-@media(max-width:760px){.grid,.grid3{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}main{padding:0 13px 50px}header{padding:27px 18px 23px}td,th{min-width:125px}.branch{grid-template-columns:1fr}}
-@media print{nav,.tabs,.btn{display:none!important}body{background:white}header{background:white;color:#173b35;border-bottom:3px solid #c79a45}header p,.eyebrow{color:#173b35}.panel{display:block!important}.card,.diagram{box-shadow:none;break-inside:avoid}section{break-inside:auto}}
+:root{--ink:#202a32;--muted:#64727b;--bg:#f5f3ed;--paper:#fffefa;--green:#173d35;--green2:#24574a;--gold:#c49a4a;--line:#d9ded8;--red:#bd5b54;--softred:#fff0ed;--softgreen:#eaf2e7;--blue:#eaf1f7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.62 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(125deg,#14372f,#204c41);color:#fff;padding:42px 22px 34px;border-bottom:4px solid var(--gold)}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.73rem;font-weight:800;color:#c5d8ce}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin:9px 0;color:#fff}header p{max-width:760px;margin:0;color:#d6e2dc}
+nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 3px 12px #172b2410;overflow-x:auto}
+.navinner{max-width:1120px;margin:auto;display:flex;gap:4px;padding:8px 20px;white-space:nowrap}
+nav a{color:#345247;text-decoration:none;padding:9px 13px;border-radius:8px;font-size:.88rem;font-weight:700}
+nav a:hover{background:#eaf1ed}
+main{max-width:1120px;margin:26px auto 60px;padding:0 20px}
+section{scroll-margin-top:75px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px;margin:18px 0;box-shadow:0 4px 16px #1d302708}
+h2{font-size:1.45rem;color:var(--green);margin:0 0 16px;padding-bottom:9px;border-bottom:2px solid #d9e2dc}
+h3{font-size:1.08rem;color:#29483d;margin:20px 0 8px}
+p{margin:8px 0}ul{margin:7px 0 12px;padding-left:22px}li{margin:4px 0}
+.callout{border-left:4px solid var(--gold);background:#f8f3e8;padding:14px 16px;border-radius:0 9px 9px 0;margin:12px 0}
+.key{background:var(--softgreen);border:1px solid #cbdcc8;padding:14px 16px;border-radius:10px;margin:12px 0}
+.warning{background:var(--softred);border:1px solid #f0d1cc;padding:13px 15px;border-radius:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:13px}
+.card{background:#f7f8f4;border:1px solid var(--line);border-radius:10px;padding:15px}
+.card h3{margin:0 0 7px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.92rem}
+th{background:#21483d;color:#fff;text-align:left;font-weight:750}
+td,th{border:1px solid #d5ddd7;padding:10px;vertical-align:top}
+tr:nth-child(even) td{background:#f6f7f2}
+.tabletitle{background:#b95c54;color:white;padding:8px 11px;font-weight:800;letter-spacing:.02em;border-radius:7px 7px 0 0;margin-top:16px}
+.tablewrap{overflow-x:auto}
+.small{font-size:.86rem;color:var(--muted)}
+.tag{display:inline-block;background:#e8eee9;color:#315447;border-radius:20px;padding:3px 9px;font-size:.76rem;font-weight:800;margin:2px}
+.flow{display:flex;flex-direction:column;align-items:center;gap:7px;margin:16px auto;max-width:520px}
+.flowbox{width:100%;border:1px solid #cbd8cf;background:#f1f6f1;border-radius:9px;text-align:center;padding:11px 14px;font-weight:650}
+.down{color:var(--gold);font-size:1.25rem;line-height:1}
+footer{text-align:center;color:#738078;font-size:.82rem;padding:22px;border-top:1px solid var(--line)}
+@media(max-width:650px){section{padding:17px}table{font-size:.84rem}td,th{padding:8px}header{padding:32px 0 27px}}
+
+.visual-panel{background:#f8faf7;border:1px solid #d5dfd7;border-radius:12px;padding:16px;margin:14px 0}
+.visual-panel h3{margin:0 0 8px}
+.diagram{width:100%;height:auto;display:block;max-width:760px;margin:8px auto}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.legend span{font-size:.8rem;padding:4px 9px;border-radius:20px;background:#e8eee9;color:#315447;font-weight:700}
+.visual-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+.flowchart{width:100%;max-width:820px;margin:20px auto;padding:0 6px;display:flex;flex-direction:column;align-items:center;gap:9px}
+.flow-node{width:100%;max-width:700px;margin:0 auto;border:1.5px solid #b9cbbd;background:#edf4ee;border-radius:11px;text-align:center;padding:13px 16px;font-weight:700;line-height:1.45;overflow-wrap:anywhere}
+.flow-node.decision{background:#fff4dc;border:2px solid #d7b66e;max-width:600px}
+.flow-arrow{font-size:1.3rem;line-height:1;color:#b28b3e;font-weight:900;text-align:center}
+.flow-split{width:76%;height:24px;border-top:2px solid #b28b3e;border-left:2px solid #b28b3e;border-right:2px solid #b28b3e;position:relative;margin-top:5px}
+.flow-branches{display:grid;grid-template-columns:1fr 1fr;gap:22px;width:100%;align-items:stretch}
+.flow-branch{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0}
+.flow-branch .flow-node{height:100%}
+.branch-arrow{font-size:1.2rem;color:#b28b3e;font-weight:900;line-height:1}
+.flow-merge{width:76%;height:22px;border-bottom:2px solid #b28b3e;border-left:2px solid #b28b3e;border-right:2px solid #b28b3e;position:relative;margin-bottom:2px}
+.venn-wrap{overflow-x:auto}
+@media(max-width:600px){.flow-branches{grid-template-columns:1fr;gap:14px}.flow-split{display:none}.flow-merge{display:none}.visual-panel{padding:12px}}
+
 </style>
 </head>
 <body>
-<header>
- <div class="eyebrow">MBBS Final Professional • Neurology • Visual revision</div>
- <h1>IIIrd, IVth & VIth Cranial Nerve Palsies</h1>
- <p>Ocular motor nerve lesions explained through original eye-position illustrations, muscle actions, clinical patterns, localisation pathways and exam-focused comparisons.</p>
- <div class="meta"><span class="pill">CN III • Oculomotor</span><span class="pill">CN IV • Trochlear</span><span class="pill">CN VI • Abducens</span><span class="pill">Source-led + labelled additions</span></div>
-</header>
-<nav aria-label="Topic navigation">
- <a href="#overview">Overview</a><a href="#anatomy">Muscles & nerves</a><a href="#palsies">Individual palsies</a><a href="#ptosis">Ptosis & pupil</a><a href="#ino">INO / MLF</a><a href="#diplopia">Diplopia</a><a href="#nystagmus">Nystagmus</a><a href="#approach">Approach</a><a href="#revision">Revision</a><a href="#quiz">MCQs</a>
-</nav>
+<header><div class="wrap">
+<div class="eyebrow">MBBS Interactive Library · Neurology</div>
+<h1>Facial Nerve Palsy</h1>
+<p>Exam-oriented review with facial body map, Bell’s phenomenon illustration, UMN–LMN Venn comparison, clinical flowchart, tables and treatment.</p>
+</div></header>
+<nav><div class="navinner">
+<a href="#causes">Causes</a><a href="#bells">Bell’s palsy</a><a href="#face-map">Face map</a><a href="#investigations">Investigations</a><a href="#comparison">UMN vs LMN</a><a href="#sequelae">Sequelae</a><a href="#treatment">Treatment</a><a href="#algorithm">Clinical flowchart</a>
+</div></nav>
 <main>
-<section id="overview">
- <h2>1. The master pattern: identify what the eye cannot do</h2>
- <div class="callout"><strong>Core rule:</strong> CN III moves the eye in most directions and raises the eyelid; CN IV depresses the adducted eye; CN VI abducts the eye.</div>
- <div class="diagram">
- <svg viewBox="0 0 900 390" role="img" aria-label="Original schematic of the three ocular motor cranial nerves and their principal actions">
-  <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#49675c" stroke-width="1.3"/></marker></defs>
-  <text x="450" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#173b35">Three nerves • three high-yield movement patterns</text>
-  <g transform="translate(40,65)">
-   <rect width="250" height="270" rx="18" fill="#e8f1f8" stroke="#4c82b7" stroke-width="2"/>
-   <text x="125" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#315f8b">CN III</text>
-   <circle cx="125" cy="112" r="58" fill="#fff" stroke="#8fa5b7" stroke-width="2"/>
-   <ellipse cx="125" cy="112" rx="27" ry="35" fill="#dce6ed" stroke="#527b9a"/>
-   <circle cx="125" cy="112" r="11" fill="#314c5d"/>
-   <path d="M125 48 V18 M125 18 l-8 11 M125 18 l8 11 M183 112 H214 M214 112 l-11 -8 M214 112 l-11 8 M67 112 H36 M36 112 l11 -8 M36 112 l11 8 M125 176 V205 M125 205 l-8 -11 M125 205 l8 -11" stroke="#4c82b7" stroke-width="3" fill="none" marker-end="url(#arr)"/>
-   <text x="125" y="222" text-anchor="middle" font-size="14" fill="#20312e" font-weight="700">Most eye movements</text>
-   <text x="125" y="244" text-anchor="middle" font-size="13" fill="#63716d">+ levator palpebrae</text>
-  </g>
-  <g transform="translate(325,65)">
-   <rect width="250" height="270" rx="18" fill="#fff0e9" stroke="#d77b55" stroke-width="2"/>
-   <text x="125" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#9b4e2f">CN IV</text>
-   <circle cx="125" cy="112" r="58" fill="#fff" stroke="#c9a18d" stroke-width="2"/>
-   <ellipse cx="125" cy="112" rx="27" ry="35" fill="#f1e1d8" stroke="#b77a5d"/>
-   <circle cx="125" cy="112" r="11" fill="#694a3d"/>
-   <path d="M125 57 Q160 92 125 153" stroke="#d77b55" stroke-width="4" fill="none" marker-end="url(#arr)"/>
-   <text x="125" y="222" text-anchor="middle" font-size="14" fill="#20312e" font-weight="700">Superior oblique</text>
-   <text x="125" y="244" text-anchor="middle" font-size="13" fill="#63716d">Depresses adducted eye</text>
-  </g>
-  <g transform="translate(610,65)">
-   <rect width="250" height="270" rx="18" fill="#e8f5ee" stroke="#4b9b76" stroke-width="2"/>
-   <text x="125" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#286b4b">CN VI</text>
-   <circle cx="125" cy="112" r="58" fill="#fff" stroke="#91b9a4" stroke-width="2"/>
-   <ellipse cx="125" cy="112" rx="27" ry="35" fill="#dceee3" stroke="#579b76"/>
-   <circle cx="125" cy="112" r="11" fill="#315c45"/>
-   <path d="M125 112 H205 M205 112 l-13 -9 M205 112 l-13 9" stroke="#4b9b76" stroke-width="4" fill="none" marker-end="url(#arr)"/>
-   <text x="125" y="222" text-anchor="middle" font-size="14" fill="#20312e" font-weight="700">Lateral rectus</text>
-   <text x="125" y="244" text-anchor="middle" font-size="13" fill="#63716d">Abducts the eye</text>
-  </g>
- </svg>
- <div class="caption">Schematic memory map (not a depiction of exact gaze positions): CN III supplies most extraocular muscles, CN IV supplies superior oblique, and CN VI supplies lateral rectus.</div>
- </div>
- <div class="kpis" style="margin-top:14px">
-  <div class="kpi"><strong>III</strong><span>Ptosis + “down and out”</span></div><div class="kpi"><strong>IV</strong><span>Vertical / torsional diplopia</span></div><div class="kpi"><strong>VI</strong><span>Failure to abduct</span></div><div class="kpi"><strong>INO</strong><span>Adduction deficit + abducting nystagmus</span></div>
- </div>
+<section id="causes">
+<h2>1. Causes of facial nerve palsy</h2>
+<div class="tabletitle">Table 16.72 · Causes of facial nerve palsy</div>
+<div class="tablewrap"><table>
+<thead><tr><th>Unilateral</th><th>Bilateral</th></tr></thead>
+<tbody>
+<tr><td><b>Upper motor neuron</b><ul><li>Vascular (stroke)</li><li>Tumor</li><li>Multiple sclerosis</li></ul></td><td><b>Upper motor neuron</b><ul><li>Vascular (multi-infarct dementia)</li><li>Motor neuron disease</li></ul></td></tr>
+<tr><td><b>Lower motor neuron</b><ul><li>Bell’s palsy</li><li>Ramsay Hunt syndrome</li><li>Parotid tumor</li><li>Head injury</li><li>Skull base tumor</li><li>Basal meningitis</li><li>Diabetes mellitus</li><li>Hypertension</li><li>Chronic suppurative otitis media</li></ul></td><td><b>Lower motor neuron</b><ul><li>Guillain–Barré syndrome</li><li>Sarcoidosis (uveoparotid fever)</li><li>Leprosy</li><li>Lyme disease</li><li>Leukemia</li><li>Lymphoma</li><li>Moebius syndrome</li><li>Melkersson–Rosenthal syndrome</li><li>Toxin: thalidomide</li><li>Bilateral Bell’s palsy</li></ul></td></tr>
+</tbody></table></div>
 </section>
+<section id="bells">
+<h2>2. Bell’s palsy</h2>
+<div class="callout"><b>Most common cause of unilateral isolated lower motor neuron type of facial paralysis.</b></div>
+<h3>Pathophysiology</h3>
+<ul>
+<li>Main cause is thought to be latent herpes viruses (herpes simplex virus type 1 and herpes zoster virus), which are reactivated from cranial nerve ganglia. It causes <b>swelling of nerve within the tight petrous bone facial canal.</b></li>
+<li>Herpes zoster virus shows more aggressive biological behavior than herpes simplex virus type 1.</li>
+<li>Polymerase chain reaction (PCR) techniques have isolated herpes virus DNA from the facial nerve during acute palsy.</li>
+<li>Inflammation of the nerve initially results in a reversible neuropraxia.</li>
+</ul>
+<h3>Clinical manifestations</h3>
+<ul>
+<li><b>Race:</b> Slightly higher in persons of Japanese descent. Familial incidence—4.1%.</li>
+<li><b>Age and gender:</b> Highest in persons aged 15–45 years. It is rare below the age of 15 and above the age of 60. No gender difference exists.</li>
+<li><b>Onset:</b> Fairly abrupt, with pain around the ear preceding unilateral facial weakness (maximal weakness by 48 hours). Patients often describe the face as “numb” and sometimes give the history of exposure to cold.</li>
+<li><b>Associated symptoms:</b> Hyperacusis, decreased production of tears and saliva, altered taste, otalgia or aural fullness and facial or retroauricular pain.</li>
+<li>Less common in pregnancy but prognosis is significantly worse in pregnant women.</li>
+<li><b>Examination:</b> Shows features of isolated lower motor neuron facial paralysis. On the affected side, the following features are observed:</li>
+</ul>
+<ul>
+<li>Paralysis of all the muscles of facial expression.</li>
+<li>Dropping of corner of mouth, effacement of creases and skin fold.</li>
+<li>Involvement of frontalis makes frowning difficult. Eye closure is weak because of involvement of orbicularis oculi.</li>
+<li>Drooling of saliva from angle of mouth.</li>
+<li>Action of the normal angle of mouth on the normal side makes the angle of mouth to deviate to the opposite side of the lesion, when the patient shows his teeth.</li>
+<li>When the closure of the eyelid is attempted, the eye on the paralyzed side rolls upward (Bell’s phenomenon).</li>
+<li>Due to exposure of the cornea, patient may develop exposure keratitis and corneal ulceration.</li>
+</ul>
+<div class="key"><b>Bell’s phenomenon:</b> On attempted eyelid closure, the eye on the paralyzed side rolls upward.</div>
 
-<section id="anatomy">
- <h2>2. Extraocular muscles: actions and nerve supply</h2>
- <div class="callout info"><strong>Memory rule:</strong> LR6 SO4, all the rest III. (Lateral rectus = VI; superior oblique = IV; remaining extraocular muscles = III.)</div>
- <div class="diagram">
- <svg viewBox="0 0 900 390" role="img" aria-label="Corrected simplified side-view of extraocular muscle paths, showing superior oblique above and inferior oblique beneath the globe">
-  <defs><marker id="muscleArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#49675c" stroke-width="1.3"/></marker></defs>
-  <text x="450" y="25" text-anchor="middle" font-size="18" font-weight="700" fill="#173b35">Extraocular muscle paths — simplified orbital side view</text>
-  <text x="300" y="57" text-anchor="middle" font-size="13" fill="#63716d">ANTERIOR / FRONT</text><text x="610" y="57" text-anchor="middle" font-size="13" fill="#63716d">POSTERIOR / BACK</text>
-  <path d="M270 85 Q450 35 650 90 L680 285 Q470 345 270 285 Z" fill="#f8f8f3" stroke="#c5d0c8" stroke-width="2" stroke-dasharray="6 5"/>
-  <circle cx="455" cy="190" r="105" fill="#e8f1f8" stroke="#6d93ad" stroke-width="3"/>
-  <circle cx="455" cy="190" r="33" fill="#34566b"/><circle cx="455" cy="190" r="13" fill="#172d3a"/>
-  <!-- rectus muscles -->
-  <path d="M625 78 Q550 82 485 103" stroke="#4c82b7" stroke-width="13" fill="none" stroke-linecap="round"/>
-  <path d="M625 300 Q550 296 485 277" stroke="#4c82b7" stroke-width="13" fill="none" stroke-linecap="round"/>
-  <path d="M330 190 H350" stroke="#4b9b76" stroke-width="13" stroke-linecap="round"/>
-  <path d="M560 190 H580" stroke="#4b9b76" stroke-width="13" stroke-linecap="round"/>
-  <!-- superior oblique: muscle to trochlea, tendon turns posteriorly across superior globe -->
-  <path d="M300 105 Q320 82 350 88" stroke="#d77b55" stroke-width="11" fill="none" stroke-linecap="round"/>
-  <circle cx="352" cy="88" r="8" fill="#fff0e9" stroke="#b65f3d" stroke-width="3"/>
-  <path d="M352 88 Q400 80 430 94 Q500 116 535 135" stroke="#d77b55" stroke-width="7" fill="none" stroke-linecap="round"/>
-  <!-- inferior oblique: starts anterior-inferomedial and passes under globe to posterior-lateral insertion -->
-  <path d="M315 278 Q365 320 430 302 Q505 284 535 250" stroke="#8a70b7" stroke-width="11" fill="none" stroke-linecap="round"/>
-  <g font-size="14" font-weight="700" fill="#20312e">
-   <text x="70" y="92">Superior oblique • IV</text><text x="70" y="111" font-size="12" font-weight="400">Runs forward to trochlea;</text><text x="70" y="127" font-size="12" font-weight="400">tendon turns back over globe</text>
-   <text x="65" y="315">Inferior oblique • III</text><text x="65" y="334" font-size="12" font-weight="400">Originates anteriorly on</text><text x="65" y="350" font-size="12" font-weight="400">orbital floor; passes below globe</text>
-   <text x="665" y="88">Superior rectus • III</text><text x="665" y="190">Lateral rectus • VI</text><text x="665" y="285">Inferior rectus • III</text>
-   <text x="335" y="75" font-size="12" fill="#9b4e2f">Trochlea</text>
-  </g>
-  <path d="M230 105 L300 105 M230 322 L315 278 M650 88 L605 88 M650 190 L580 190 M650 285 L605 285" stroke="#87978e" stroke-width="1.4" fill="none"/>
-  <text x="450" y="378" text-anchor="middle" font-size="12" fill="#63716d">Oblique paths are shown in their correct upper-versus-lower relationship; this is a teaching schematic, not a surgical dissection.</text>
- </svg>
- <div class="caption">Corrected schematic: superior oblique tendon passes over the superior aspect after the trochlea; inferior oblique runs beneath the globe from the anterior orbital floor. Paths are simplified, not a surgical dissection.</div>
- </div>
- <div class="tablewrap" style="margin-top:14px">
- <table><thead><tr><th>Muscle</th><th>Main action(s)</th><th>Nerve</th><th>Clinical test</th></tr></thead><tbody>
- <tr><td>Medial rectus</td><td>Adduction</td><td>III</td><td>Move eye inward</td></tr>
- <tr><td>Lateral rectus</td><td>Abduction</td><td>VI</td><td>Move eye outward</td></tr>
- <tr><td>Superior rectus</td><td>Elevation (also intorsion; acts best abducted)</td><td>III</td><td>Abduct, then look up</td></tr>
- <tr><td>Inferior rectus</td><td>Depression (also extorsion; acts best abducted)</td><td>III</td><td>Abduct, then look down</td></tr>
- <tr><td>Superior oblique</td><td>Intorsion; depression in adduction</td><td>IV</td><td>Adduct, then look down</td></tr>
- <tr><td>Inferior oblique</td><td>Extorsion; elevation in adduction</td><td>III</td><td>Adduct, then look up</td></tr>
- <tr><td>Levator palpebrae superioris</td><td>Elevates upper eyelid</td><td>III</td><td>Observe eyelid position</td></tr>
- </tbody></table></div>
- <p class="small muted">The vertical recti are best tested with the eye abducted; the obliques are best tested with the eye adducted. This separates their vertical actions.</p>
-</section>
-
-<section id="palsies">
- <h2>3. Individual nerve palsies: recognise the eye position</h2>
- <div class="tabs" role="tablist" aria-label="Cranial nerve palsy tabs">
-  <button role="tab" aria-selected="true" data-tab="iii">CN III palsy</button><button role="tab" aria-selected="false" data-tab="iv">CN IV palsy</button><button role="tab" aria-selected="false" data-tab="vi">CN VI palsy</button>
- </div>
- <div id="iii" class="panel active">
-  <div class="grid">
-   <div class="card"><span class="tag source">Textbook + core anatomy</span><h3>Oculomotor nerve palsy</h3><ul><li>Ptosis due to paralysis of levator palpebrae superioris.</li><li>Eye typically rests <strong>“down and out”</strong>: lateral rectus (VI) and superior oblique (IV) act unopposed.</li><li>Marked limitation of adduction, elevation and depression.</li><li>Diplopia if the eyelid is sufficiently open.</li><li>Pupil may be dilated and poorly reactive if parasympathetic fibres are involved.</li></ul></div>
-   <div class="diagram">
-    <svg viewBox="0 0 440 260" role="img" aria-label="Normal eye compared with third nerve palsy eye position">
-     <text x="110" y="22" text-anchor="middle" font-size="15" font-weight="700" fill="#173b35">Normal right eye</text><text x="330" y="22" text-anchor="middle" font-size="15" font-weight="700" fill="#9b4e2f">Right CN III palsy</text>
-     <g><ellipse cx="110" cy="130" rx="82" ry="58" fill="#fff" stroke="#9aaca1" stroke-width="2"/><circle cx="110" cy="130" r="30" fill="#dce9ef" stroke="#6d93ad"/><circle cx="110" cy="130" r="12" fill="#29485b"/></g>
-     <g><path d="M248 85 Q330 42 412 85" fill="#f8ddd4" stroke="#d77b55" stroke-width="3"/><ellipse cx="330" cy="130" rx="82" ry="58" fill="#fff" stroke="#9aaca1" stroke-width="2"/><circle cx="365" cy="150" r="30" fill="#dce9ef" stroke="#6d93ad"/><circle cx="365" cy="150" r="17" fill="#29485b"/></g>
-     <path d="M260 72 L400 72" stroke="#d77b55" stroke-width="4"/><text x="330" y="220" text-anchor="middle" font-size="13" fill="#63716d">Ptosis + abducted / depressed eye</text>
-    </svg><div class="caption">Right-eye schematic: temporal deviation is image-right and depression is downward, giving the typical down-and-out position in a complete III nerve palsy. Actual position varies with partial lesions.</div>
-   </div>
-  </div>
-  <div class="callout warn"><strong>Clinical emergency:</strong> Acute III nerve palsy with a dilated or poorly reactive pupil, severe headache, or sudden onset requires urgent assessment for a compressive lesion, including posterior communicating artery aneurysm. A pupil-sparing pattern does not absolutely exclude compression.</div>
-  <h3>Causes to remember</h3><div class="grid">
-   <div class="card"><h4>Compressive / structural</h4><ul><li>Posterior communicating artery aneurysm</li><li>Uncal herniation</li><li>Midbrain or cavernous sinus lesions</li><li>Tumour / trauma</li></ul></div>
-   <div class="card"><h4>Ischaemic / other</h4><ul><li>Diabetes mellitus</li><li>Hypertension and small-vessel disease</li><li>Brainstem infarction</li><li>Inflammatory or demyelinating lesions</li></ul></div>
-  </div>
- </div>
- <div id="iv" class="panel">
-  <div class="grid">
-   <div class="card"><span class="tag add">Supplementary clinical detail</span><h3>Trochlear nerve palsy</h3><ul><li>Weak superior oblique muscle.</li><li>Vertical or oblique (often torsional) diplopia, typically worse on looking down, especially while reading or descending stairs.</li><li>Hypertropia of the affected eye; difficulty depressing the eye when it is adducted.</li><li>Compensatory head tilt usually <strong>away from the affected side</strong>.</li><li>Patients may report trouble reading or walking downstairs.</li></ul></div>
-   <div class="diagram">
-    <svg viewBox="0 0 440 260" role="img" aria-label="Right eye adducted for superior oblique depression test, compared with relative hypertropia in fourth nerve palsy">
-     <text x="110" y="22" text-anchor="middle" font-size="15" font-weight="700" fill="#173b35">Intact SO action</text><text x="330" y="22" text-anchor="middle" font-size="15" font-weight="700" fill="#9b4e2f">Right CN IV palsy</text>
-     <g><ellipse cx="110" cy="130" rx="78" ry="55" fill="#fff" stroke="#9aaca1" stroke-width="2"/><circle cx="80" cy="130" r="25" fill="#dce9ef" stroke="#6d93ad"/><circle cx="80" cy="130" r="10" fill="#29485b"/><path d="M80 160 V194" stroke="#4b9b76" stroke-width="3"/><path d="M80 194 l-7 -10 m7 10 l7 -10" stroke="#4b9b76" stroke-width="3" fill="none"/><text x="110" y="207" text-anchor="middle" font-size="11" fill="#63716d">down while adducted</text></g>
-     <g><ellipse cx="330" cy="130" rx="78" ry="55" fill="#fff" stroke="#9aaca1" stroke-width="2"/><circle cx="300" cy="105" r="25" fill="#f2e1d9" stroke="#d77b55"/><circle cx="300" cy="105" r="10" fill="#694a3d"/><path d="M300 78 V48" stroke="#d77b55" stroke-width="3"/><path d="M300 48 l-7 10 m7 -10 l7 10" stroke="#d77b55" stroke-width="3" fill="none"/><text x="330" y="207" text-anchor="middle" font-size="11" fill="#63716d">relatively elevated</text></g>
-     <text x="220" y="246" text-anchor="middle" font-size="12" fill="#63716d">Right eye: adduction is toward image-left (nasal)</text>
-    </svg><div class="caption">Right eye schematic: superior oblique depresses the adducted eye. With right CN IV palsy, the right eye is relatively hypertropic and depression in adduction is impaired.</div>
-   </div>
-  </div>
-  <div class="callout info"><strong>Head-tilt memory:</strong> In a unilateral superior oblique palsy, the hypertropia generally increases when the head is tilted toward the affected side. The patient often compensates by tilting away from it.</div>
-  <h3>Causes</h3><ul><li>Congenital / decompensated congenital fourth-nerve palsy.</li><li>Head trauma (the long intracranial course makes CN IV vulnerable).</li><li>Brainstem lesions, including infarction or demyelination.</li><li>Less commonly, compressive or inflammatory lesions.</li></ul>
- </div>
- <div id="vi" class="panel">
-  <div class="grid">
-   <div class="card"><span class="tag add">Supplementary clinical detail</span><h3>Abducens nerve palsy</h3><ul><li>Weak lateral rectus muscle.</li><li>Failure or limitation of abduction of the affected eye.</li><li>Horizontal diplopia, worse on looking toward the affected side and often worse at distance.</li><li>Esotropia (inward deviation), especially in primary gaze.</li><li>Patient may turn the face toward the affected side to reduce diplopia.</li></ul></div>
-   <div class="diagram">
-    <svg viewBox="0 0 440 260" role="img" aria-label="Right eye normal abduction compared with esotropic resting position in right sixth nerve palsy">
-     <text x="110" y="22" text-anchor="middle" font-size="15" font-weight="700" fill="#173b35">Normal right-eye abduction</text><text x="330" y="22" text-anchor="middle" font-size="15" font-weight="700" fill="#286b4b">Right CN VI palsy</text>
-     <g><ellipse cx="110" cy="130" rx="78" ry="55" fill="#fff" stroke="#9aaca1" stroke-width="2"/><circle cx="140" cy="130" r="25" fill="#dce9ef" stroke="#6d93ad"/><circle cx="140" cy="130" r="10" fill="#29485b"/><path d="M155 130 H200 M200 130 l-10 -7 m10 7 l-10 7" stroke="#4b9b76" stroke-width="3" fill="none"/><text x="110" y="215" text-anchor="middle" font-size="11" fill="#63716d">temporal = image-right</text></g>
-     <g><ellipse cx="330" cy="130" rx="78" ry="55" fill="#fff" stroke="#9aaca1" stroke-width="2"/><circle cx="300" cy="130" r="25" fill="#f2e1d9" stroke="#d77b55"/><circle cx="300" cy="130" r="10" fill="#694a3d"/><path d="M300 130 H260" stroke="#d77b55" stroke-width="3" stroke-dasharray="5 5"/><text x="330" y="215" text-anchor="middle" font-size="11" fill="#63716d">eye deviates nasally</text></g>
-     <text x="220" y="246" text-anchor="middle" font-size="12" fill="#63716d">Right eye: nasal = image-left • temporal = image-right</text>
-    </svg><div class="caption">Right CN VI palsy weakens the right lateral rectus: abduction is limited and the unopposed medial rectus may pull the eye inward (esotropia).</div>
-   </div>
-  </div>
-  <h3>Causes and localisation clues</h3><ul><li>Raised intracranial pressure (CN VI is a false-localising sign because of its long intracranial course).</li><li>Microvascular ischaemia, especially in diabetes or hypertension.</li><li>Pontine lesions, trauma, skull-base lesions.</li><li>Cavernous sinus pathology; may occur with other ocular motor nerve deficits.</li></ul>
-  <div class="callout warn"><strong>Do not dismiss:</strong> New sixth-nerve palsy with headache, papilloedema, bilateral involvement, other neurological signs or progressive symptoms needs urgent evaluation for raised intracranial pressure or structural disease.</div>
- </div>
-</section>
-
-<section id="ptosis">
- <h2>4. Ptosis and pupil size: localise before you label</h2>
- <p><span class="tag source">From supplied textbook</span> Ptosis is narrowing of the palpebral fissure due to inability to open the upper eyelid. It may be congenital or acquired, unilateral or bilateral, partial or complete.</p>
- <div class="grid">
-  <div class="card"><h3>Ptosis: key causes</h3>
-   <div class="tablewrap"><table><tr><th>Category</th><th>Examples from source</th></tr>
-   <tr><td>Neurogenic</td><td>Horner syndrome; IIIrd nerve palsy</td></tr>
-   <tr><td>Neuromuscular</td><td>Myasthenia gravis (fatigable ptosis); botulism</td></tr>
-   <tr><td>Myogenic</td><td>Mitochondrial myopathy; oculopharyngeal muscular dystrophy; myotonic dystrophy</td></tr>
-   <tr><td>Mechanical</td><td>Eyelid oedema or tumour</td></tr></table></div>
-  </div>
-  <div class="card"><h3>Partial versus complete ptosis</h3><ul><li><strong>Partial ptosis:</strong> cervical sympathetic pathway lesion (Horner syndrome); upper eyelid can still be raised voluntarily.</li><li><strong>Complete ptosis:</strong> III nerve lesion with levator palpebrae superioris paralysis; voluntary opening is not possible on the affected side.</li></ul></div>
- </div>
- <h3>Unilateral versus bilateral ptosis: source table</h3>
- <div class="tablewrap"><table><thead><tr><th>Unilateral ptosis</th><th>Bilateral ptosis</th></tr></thead><tbody>
- <tr><td>IIIrd cranial nerve lesion</td><td>Myopathies</td></tr>
- <tr><td>Lesion of cervical sympathetic pathway (Horner syndrome)</td><td>Myasthenia gravis</td></tr>
- <tr><td>Lesions of the upper eyelid</td><td>Bilateral Horner syndrome</td></tr>
- <tr><td></td><td>Snakebite</td></tr>
- <tr><td></td><td>Botulism</td></tr>
- </tbody></table></div>
- <h3>Ophthalmoplegia: terminology from the supplied page</h3>
- <div class="tablewrap"><table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody>
- <tr><td>Supranuclear ophthalmoplegia</td><td>Gaze palsy due to involvement of cortic nuclear fibres associated with III, IV and VI cranial nerves.</td></tr>
- <tr><td>Internuclear ophthalmoplegia</td><td>Due to MLF / PPRF pathway involvement; classically impaired adduction of one eye with abducting nystagmus of the other.</td></tr>
- <tr><td>Nuclear / infranuclear ophthalmoplegia</td><td>Involvement of individual cranial nerves (III, IV or VI).</td></tr>
- <tr><td>Internal ophthalmoplegia</td><td>Paralysis of constrictor pupillae and ciliary muscle.</td></tr>
- <tr><td>External ophthalmoplegia</td><td>Paralysis of extraocular muscles.</td></tr>
- <tr><td>Total ophthalmoplegia</td><td>Combination of internal and external ophthalmoplegia.</td></tr>
- </tbody></table></div>
- <h3>Pupil-size association</h3>
- <div class="tablewrap"><table><thead><tr><th>Pattern</th><th>Think of</th><th>Reasoning</th></tr></thead><tbody>
- <tr><td>Ptosis + small pupil (miosis)</td><td>Horner syndrome</td><td>Loss of sympathetic supply; mild ptosis from superior tarsal muscle weakness</td></tr>
- <tr><td>Ptosis + large / poorly reactive pupil</td><td>Compressive III nerve palsy</td><td>Parasympathetic fibres may be affected</td></tr>
- <tr><td>Ptosis + normal pupil</td><td>Myasthenia, myopathy, GBS or pupil-sparing III palsy</td><td>Use motility pattern and systemic signs; pupil sparing is not a guarantee of benign cause</td></tr>
- </tbody></table></div>
- <div class="callout"><strong>Textbook recall:</strong> Ptosis with a small pupil → Horner syndrome. Ptosis with a large pupil → III nerve palsy (often compressive). Ptosis with normal pupil → consider III nerve infarction, myasthenia gravis, myopathies or GBS, in the appropriate clinical setting.</div>
-</section>
-
-<section id="ino">
- <h2>5. Internuclear ophthalmoplegia (INO): understand the MLF</h2>
- <span class="tag source">Core content from supplied textbook</span>
- <p>The medial longitudinal fasciculus (MLF) carries signals from the abducens nucleus to the contralateral oculomotor subnucleus supplying the medial rectus. It coordinates conjugate horizontal eye movements.</p>
- <div class="diagram">
-  <svg viewBox="0 0 900 450" role="img" aria-label="Original simplified MLF pathway diagram showing abducens nucleus, MLF and contralateral medial rectus subnucleus">
-   <defs><marker id="a2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#49675c" stroke-width="1.4"/></marker></defs>
-   <text x="450" y="27" text-anchor="middle" font-size="19" font-weight="700" fill="#173b35">Normal conjugate gaze: the MLF links the two brainstem nuclei</text>
-   <rect x="55" y="65" width="300" height="78" rx="12" fill="#e8f5ee" stroke="#4b9b76" stroke-width="2"/>
-   <text x="205" y="95" text-anchor="middle" font-size="17" font-weight="700" fill="#286b4b">Right abducens (VI) nucleus</text><text x="205" y="120" text-anchor="middle" font-size="13" fill="#20312e">Activates right lateral rectus</text>
-   <rect x="545" y="65" width="300" height="78" rx="12" fill="#e8f1f8" stroke="#4c82b7" stroke-width="2"/>
-   <text x="695" y="95" text-anchor="middle" font-size="17" font-weight="700" fill="#315f8b">Left oculomotor (III) subnucleus</text><text x="695" y="120" text-anchor="middle" font-size="13" fill="#20312e">Activates left medial rectus</text>
-   <path d="M355 104 H545" stroke="#4b9b76" stroke-width="5" fill="none" marker-end="url(#a2)"/>
-   <rect x="388" y="76" width="125" height="55" rx="10" fill="#fff8e9" stroke="#c79a45" stroke-width="2"/>
-   <text x="450" y="99" text-anchor="middle" font-size="17" font-weight="700" fill="#76551f">MLF</text><text x="450" y="117" text-anchor="middle" font-size="12" fill="#76551f">internuclear link</text>
-   <path d="M205 143 V205 H695 V143" stroke="#9aa9a0" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
-   <rect x="80" y="235" width="740" height="150" rx="16" fill="#f7f8f4" stroke="#cbd5cd" stroke-width="2"/>
-   <text x="450" y="267" text-anchor="middle" font-size="17" font-weight="700" fill="#173b35">If the left MLF is damaged (left INO)</text>
-   <g transform="translate(115,290)"><circle cx="75" cy="35" r="31" fill="#fff" stroke="#4c82b7" stroke-width="2"/><circle cx="75" cy="35" r="9" fill="#31566e"/><path d="M110 35 H145" stroke="#4b9b76" stroke-width="3"/><text x="75" y="86" text-anchor="middle" font-size="13" fill="#20312e">Right eye abducts</text><text x="75" y="103" text-anchor="middle" font-size="12" fill="#286b4b">with nystagmus</text></g>
-   <g transform="translate(600,290)"><circle cx="75" cy="35" r="31" fill="#fff" stroke="#d77b55" stroke-width="2"/><circle cx="75" cy="35" r="9" fill="#694a3d"/><path d="M75 4 V-2" stroke="#d77b55" stroke-width="3"/><text x="75" y="86" text-anchor="middle" font-size="13" fill="#20312e">Left eye fails</text><text x="75" y="103" text-anchor="middle" font-size="12" fill="#9b4e2f">to adduct</text></g>
-   <path d="M450 277 V310" stroke="#d77b55" stroke-width="4" stroke-dasharray="4 4"/>
-   <text x="450" y="408" text-anchor="middle" font-size="13" fill="#63716d">Convergence may remain intact because the medial rectus can be activated through a separate pathway.</text>
-  </svg>
-  <div class="caption">Simplified pathway illustration: a left MLF lesion disrupts the signal to the left medial rectus during rightward gaze.</div>
- </div>
- <div class="grid" style="margin-top:14px">
-  <div class="card"><h3>Classic clinical triad</h3><ol><li>Ipsilateral eye has impaired adduction on horizontal gaze.</li><li>Contralateral abducting eye shows nystagmus.</li><li>Convergence is often preserved (not invariably).</li></ol></div>
-  <div class="card"><h3>Common causes</h3><ul><li>Multiple sclerosis, particularly in younger patients and bilateral INO.</li><li>Microvascular brainstem ischaemia, more often in older patients.</li><li>Other pontine / midbrain lesions.</li></ul></div>
- </div>
- <div class="callout info"><strong>Do not confuse:</strong> INO is an internuclear pathway lesion, not a peripheral III nerve palsy. The medial rectus may work during convergence despite impaired adduction during conjugate horizontal gaze.</div>
-</section>
-
-<section id="diplopia">
- <h2>6. Diplopia: monocular or binocular?</h2>
- <span class="tag source">From supplied textbook</span>
- <div class="grid">
-  <div class="card" style="border-top:4px solid var(--blueb)"><h3>Monocular diplopia</h3><p>Double vision persists when the fellow eye is covered; the problem is usually within the affected eye.</p><ul><li>Corneal aberration</li><li>Uncorrected refractive error</li><li>Cataract</li><li>Retinal / macular pathology, including traction</li></ul></div>
-  <div class="card" style="border-top:4px solid var(--coralb)"><h3>Binocular diplopia</h3><p>Double vision resolves when either eye is covered; caused by ocular misalignment.</p><ul><li>Ocular motor nerve palsies</li><li>Myasthenia gravis</li><li>Orbital restriction</li><li>Brainstem / supranuclear disorders</li></ul></div>
- </div>
- <div class="diagram" style="margin-top:14px">
-  <div class="flow">
-   <div class="node" style="background:#e8f1f8;border-color:#4c82b7">Patient reports double vision</div><div class="arrow">↓</div>
-   <div class="node">Cover one eye at a time</div><div class="arrow">↓</div>
-   <div class="branch"><div class="node" style="background:#e8f5ee;border-color:#4b9b76"><strong>Diplopia persists</strong><br>with one eye viewing</div><div class="node" style="background:#fff0e9;border-color:#d77b55"><strong>Diplopia disappears</strong><br>when either eye is covered</div></div>
-   <div class="branch"><div class="node">Monocular diplopia<br><small>Assess ocular / optical causes</small></div><div class="node">Binocular diplopia<br><small>Assess alignment, motility and neurology</small></div></div>
-  </div>
-  <div class="caption">Bedside first step for diplopia. The patient should be asked about persistence with each eye covered separately.</div>
- </div>
- <h3>Clinical pattern recognition</h3>
- <div class="tablewrap"><table><tr><th>Symptom / sign</th><th>Likely localisation</th></tr>
- <tr><td>Horizontal diplopia, worse on gaze toward affected side; impaired abduction</td><td>VI nerve / lateral rectus</td></tr>
- <tr><td>Vertical or torsional diplopia, worse looking down; head tilt compensation</td><td>IV nerve / superior oblique</td></tr>
- <tr><td>Ptosis, eye “down and out”, possible dilated pupil</td><td>III nerve</td></tr>
- <tr><td>Adduction deficit with abducting nystagmus of other eye</td><td>MLF lesion / INO</td></tr>
- </table></div>
-</section>
-
-
-
-<section id="nystagmus">
- <h2>7. Nystagmus</h2>
- <div class="callout info">
-  <strong>Definition:</strong> Nystagmus is involuntary, conjugate, repetitive and rhythmic movement of the eyeballs. It is a sign of disease of the retina, cerebellum and/or vestibular systems, and their connections.
- </div>
- <h3>Types of nystagmus (Table 16.71)</h3>
- <div class="tablewrap">
-  <table>
-   <thead>
-    <tr><th colspan="5">Types of nystagmus</th></tr>
-    <tr><th>Pendular nystagmus</th><th colspan="3">Jerk nystagmus</th><th>Nystagmus of dissociated rhythm</th></tr>
-   </thead>
-   <tbody>
-    <tr>
-     <td>Amplitude of nystagmus is equal in either direction.</td>
-     <td colspan="3">There is a slow component followed by a fast (jerk) component due to cortical correction.</td>
-     <td>Usually gaze-evoked nystagmus.</td>
-    </tr>
-    <tr>
-     <th>Features / causes</th><th>Horizontal</th><th>Vertical</th><th>Rotatory</th><th>Causes</th>
-    </tr>
-    <tr>
-     <td>Predominantly seen in congenital conditions, especially due to visual defects from earlier years.</td>
-     <td><ul><li>Labyrinthine disorders</li><li>Cerebellar disorders</li><li>Uppermost cervical lesion</li></ul></td>
-     <td><ul><li>Never labyrinthine</li><li>Cerebellar disorders</li><li>Brainstem lesions</li><li>Drugs like benzodiazepines and barbiturates</li></ul></td>
-     <td><ul><li>Labyrinthine disorders</li><li>Brainstem lesions</li></ul></td>
-     <td><ul><li>Medial longitudinal fasciculus (MLF) lesions</li><li>Multiple sclerosis</li></ul></td>
-    </tr>
-    <tr><th colspan="5">Other common types of nystagmus</th></tr>
-    <tr><th>Type</th><th colspan="3">Description</th><th>Condition seen</th></tr>
-    <tr><td><strong>See-saw nystagmus</strong></td><td colspan="3">Upward deflection of one eyeball with downward deflection on the contralateral eyeball.</td><td>Suprasellar region anterior to third ventricle.</td></tr>
-    <tr><td><strong>Upbeat nystagmus</strong></td><td colspan="3">Fast movement upward.</td><td>Lesions in the vermis of the cerebellum.</td></tr>
-    <tr><td><strong>Downbeat nystagmus</strong></td><td colspan="3">Fast component is down.</td><td>Foramen magnum lesions.</td></tr>
-    <tr><td><strong>Optokinetic nystagmus</strong></td><td colspan="3">Railway track nystagmus.</td><td>Deep parietal lobe lesions.</td></tr>
-    <tr><td><strong>Convergence-retraction nystagmus</strong></td><td colspan="3">Attempted upgaze provokes jerk nystagmus with fast component in an inward, convergent manner.</td><td>Lesion at superior colliculus — Parinaud’s syndrome.</td></tr>
-   </tbody>
-  </table>
- </div>
- <p class="muted small">Content in this section is transcribed and organised from the additional textbook image supplied for this artifact.</p>
-</section>
-
-<section id="approach">
- <h2>7. Clinical approach to a patient with ophthalmoplegia</h2>
- <div class="diagram">
-  <div class="flow">
-   <div class="node" style="background:#e8f1f8;border-color:#4c82b7">Diplopia / abnormal eye movement / ptosis</div><div class="arrow">↓</div>
-   <div class="node">Check visual acuity, pupils, eyelids, ocular alignment and eye movements in all directions</div><div class="arrow">↓</div>
-   <div class="branch">
-    <div class="node" style="background:#fff0e9;border-color:#d77b55"><strong>Ptosis + multi-direction limitation</strong><br>Consider CN III</div>
-    <div class="node" style="background:#e8f5ee;border-color:#4b9b76"><strong>Isolated movement deficit</strong><br>Map the weak muscle</div>
-   </div>
-   <div class="arrow">↓</div>
-   <div class="branch">
-    <div class="node">Adduction / elevation / depression deficit<br><strong>CN III pattern</strong></div>
-    <div class="node">Depression deficit in adduction<br><strong>CN IV pattern</strong></div>
-   </div>
-   <div class="arrow">↓</div>
-   <div class="node">Abduction deficit → CN VI pattern; adduction deficit + abducting nystagmus → consider INO / MLF</div>
-   <div class="arrow">↓</div>
-   <div class="node" style="background:#fff8e9;border-color:#c79a45">Localise further: isolated nerve vs cavernous sinus / orbital apex / brainstem / neuromuscular junction</div>
-  </div>
-  <div class="caption">A learning framework, not a substitute for clinical assessment or a complete emergency protocol.</div>
- </div>
- <h3>Red flags requiring urgent assessment</h3>
- <div class="card">
-  <ul><li>Acute III nerve palsy, particularly with pupil involvement, severe headache or sudden onset.</li><li>New ophthalmoplegia with altered consciousness, focal neurological deficit or severe headache.</li><li>Possible raised intracranial pressure: headache, vomiting, papilloedema or bilateral VI palsy.</li><li>Fever, proptosis, chemosis, painful ophthalmoplegia or multiple cranial nerve deficits (consider cavernous sinus / orbital infection or inflammation).</li><li>Trauma, progressive symptoms or involvement of multiple cranial nerves.</li></ul>
- </div>
- <h3>Useful examination steps</h3>
- <div class="grid3">
-  <div class="card"><h4>1. Inspect</h4><p class="small">Head posture, ptosis, pupil size, ocular alignment and proptosis.</p></div>
-  <div class="card"><h4>2. Test</h4><p class="small">Six cardinal positions of gaze; note limitation, pain and diplopia.</p></div>
-  <div class="card"><h4>3. Localise</h4><p class="small">Single nerve, multiple nerves, neuromuscular junction, orbit or central pathway.</p></div>
- </div>
-</section>
-
-<section id="revision">
- <h2>8. High-yield comparison and memory aids</h2>
- <div class="tablewrap"><table><thead><tr><th>Feature</th><th>CN III palsy</th><th>CN IV palsy</th><th>CN VI palsy</th></tr></thead><tbody>
- <tr><td>Muscle affected</td><td>Most extraocular muscles + levator</td><td>Superior oblique</td><td>Lateral rectus</td></tr>
- <tr><td>Typical resting position</td><td>Down and out (complete palsy)</td><td>Hypertropic / extorted eye may occur</td><td>Esotropic (inward)</td></tr>
- <tr><td>Key movement deficit</td><td>Adduction, elevation, depression</td><td>Depression in adduction</td><td>Abduction</td></tr>
- <tr><td>Diplopia</td><td>Often mixed / multiple directions</td><td>Vertical or torsional</td><td>Horizontal</td></tr>
- <tr><td>Ptosis</td><td>Typical</td><td>Absent</td><td>Absent</td></tr>
- <tr><td>Pupil</td><td>May be dilated / poorly reactive</td><td>Usually unaffected</td><td>Usually unaffected</td></tr>
- <tr><td>Memory hook</td><td>“3: most + lid + pupil”</td><td>“4: down when adducted”</td><td>“6: cannot look out”</td></tr>
- </tbody></table></div>
- <h3>Fast recall cards</h3>
- <details><summary>Why is the eye down and out in complete III palsy?</summary>Medial, superior and inferior recti and inferior oblique are weak, as is levator. The intact lateral rectus abducts and intact superior oblique depresses / intorts, leaving the eye typically abducted and depressed.</details>
- <details><summary>How do you test superior oblique?</summary>Adduct the eye, then ask the patient to look down. Superior oblique is an important depressor in this position.</details>
- <details><summary>What is the classic INO finding?</summary>Ipsilateral impaired adduction on horizontal gaze with contralateral abducting nystagmus; convergence may be preserved.</details>
- <details><summary>What is the first bedside distinction in diplopia?</summary>Cover each eye separately: persistence with one eye viewing suggests monocular diplopia; resolution when either eye is covered indicates binocular diplopia.</details>
- <details><summary>What is the important emergency association of acute III palsy?</summary>A compressive lesion such as a posterior communicating artery aneurysm, especially when the pupil is involved.</details>
- <div class="callout"><strong>One-line exam summary:</strong> III palsy = ptosis + “down and out” ± dilated pupil; IV palsy = vertical diplopia, worse looking down, with compensatory head tilt; VI palsy = failure of abduction with horizontal diplopia; INO = adduction deficit + contralateral abducting nystagmus.</div>
-</section>
-
-<section id="quiz">
- <h2>9. Test yourself: clinical MCQs</h2>
- <p class="muted">Choose an option to reveal feedback. These questions test localisation rather than isolated memorisation.</p>
- <div class="quizq"><strong>1. A patient has ptosis, a dilated pupil and an eye positioned down and out. Which nerve is most likely affected?</strong>
-  <button onclick="answer(this,false)">A. Trochlear nerve</button><button onclick="answer(this,true)">B. Oculomotor nerve</button><button onclick="answer(this,false)">C. Abducens nerve</button><button onclick="answer(this,false)">D. Optic nerve</button><div class="answer">Correct: CN III. Levator and most extraocular muscles are affected; parasympathetic involvement can dilate the pupil. Acute cases need urgent assessment.</div></div>
- <div class="quizq"><strong>2. Vertical diplopia is worse while descending stairs. Which muscle should be examined?</strong>
-  <button onclick="answer(this,false)">A. Lateral rectus</button><button onclick="answer(this,true)">B. Superior oblique</button><button onclick="answer(this,false)">C. Medial rectus</button><button onclick="answer(this,false)">D. Inferior oblique</button><div class="answer">Correct: superior oblique, supplied by CN IV. It depresses the adducted eye.</div></div>
- <div class="quizq"><strong>3. Inability to abduct the right eye suggests a lesion of:</strong>
-  <button onclick="answer(this,false)">A. Left CN III</button><button onclick="answer(this,false)">B. Right CN IV</button><button onclick="answer(this,true)">C. Right CN VI</button><button onclick="answer(this,false)">D. Left MLF</button><div class="answer">Correct: right CN VI, which supplies the right lateral rectus.</div></div>
- <div class="quizq"><strong>4. Left eye fails to adduct on right gaze, while the right eye abducts with nystagmus. The lesion is most likely in:</strong>
-  <button onclick="answer(this,false)">A. Left optic tract</button><button onclick="answer(this,true)">B. Left MLF</button><button onclick="answer(this,false)">C. Right lateral rectus</button><button onclick="answer(this,false)">D. Left trochlear nerve</button><div class="answer">Correct: left MLF, producing left internuclear ophthalmoplegia.</div></div>
- <div class="quizq"><strong>5. Diplopia disappears when either eye is covered. This is:</strong>
-  <button onclick="answer(this,false)">A. Monocular diplopia</button><button onclick="answer(this,true)">B. Binocular diplopia</button><button onclick="answer(this,false)">C. Always cataract</button><button onclick="answer(this,false)">D. A refractive error by definition</button><div class="answer">Correct: binocular diplopia, which results from ocular misalignment when both eyes are open.</div></div>
- <div class="quizq"><strong>6. Which combination is the classic mnemonic for extraocular muscle innervation?</strong>
-  <button onclick="answer(this,false)">A. LR4 SO6</button><button onclick="answer(this,true)">B. LR6 SO4, all others III</button><button onclick="answer(this,false)">C. All muscles III</button><button onclick="answer(this,false)">D. LR3 SO4</button><div class="answer">Correct: LR6 SO4, all the rest III.</div></div>
-</section>
-<div class="footer">
- <p><strong>Source and scope</strong></p>
- <p><span class="tag source">Supplied textbook page</span> Used for the definition and classification of ptosis; causes of ptosis; partial and complete ptosis; ptosis–pupil associations; ophthalmoplegia terminology; INO / MLF description; and monocular versus binocular diplopia.</p>
- <p><span class="tag add">Supplementary material</span> Individual CN III, IV and VI palsy patterns, muscle testing, causes, clinical localisation, red flags and clinical approach have been added as relevant standard medical teaching material, with the user's permission for this artifact.</p>
- <p class="small">Educational resource for MBBS study. Clinical decisions, urgent investigations and management should follow current local protocols and specialist assessment.</p>
+<div class="visual-grid">
+<div class="visual-panel">
+<h3>Clinical body map · LMN facial palsy</h3>
+<p class="small">Schematic face map showing the upper and lower facial regions affected on the same side in an LMN lesion.</p>
+<svg class="diagram" viewBox="0 0 340 300" role="img" aria-label="Front-facing schematic face with right upper and lower facial muscles highlighted as affected in lower motor neuron facial palsy">
+<defs><clipPath id="faceClip"><ellipse cx="170" cy="135" rx="91" ry="115"/></clipPath></defs>
+<ellipse cx="170" cy="135" rx="91" ry="115" fill="#f1d8c2" stroke="#52665d" stroke-width="2"/>
+<g clip-path="url(#faceClip)">
+<path d="M79 20 H170 V135 H79Z" fill="#dcebdc"/>
+<path d="M170 20 H261 V135 H170Z" fill="#f7e9d8"/>
+<path d="M79 135 H170 V250 H79Z" fill="#dcebdc"/>
+<path d="M170 135 H261 V250 H170Z" fill="#dcebdc"/>
+</g>
+<path d="M170 22 V248" stroke="#84958b" stroke-dasharray="4 5"/>
+<path d="M115 104 Q137 91 154 104 M186 104 Q203 91 225 104" fill="none" stroke="#42564d" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="136" cy="116" rx="12" ry="5" fill="#fff" stroke="#42564d"/><ellipse cx="205" cy="116" rx="12" ry="5" fill="#fff" stroke="#42564d"/>
+<circle cx="136" cy="116" r="3" fill="#42564d"/><circle cx="205" cy="116" r="3" fill="#42564d"/>
+<path d="M170 119 Q160 151 170 155" fill="none" stroke="#9a6e58" stroke-width="2"/>
+<path d="M135 183 Q160 170 170 182 Q190 170 207 183" fill="none" stroke="#a34f4b" stroke-width="4" stroke-linecap="round"/>
+<path d="M115 72 Q136 57 154 72 M186 72 Q204 57 225 72" stroke="#4f8b68" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M111 145 Q130 157 151 148 M189 148 Q210 157 229 145" stroke="#4f8b68" stroke-width="4" fill="none"/>
+<text x="170" y="277" text-anchor="middle" font-size="11" fill="#53645b">Illustrative right-sided LMN pattern</text>
+<text x="119" y="35" font-size="10" fill="#315d43" text-anchor="middle">Affected</text>
+<text x="218" y="35" font-size="10" fill="#6b746e" text-anchor="middle">Unaffected</text>
+</svg>
+<div class="legend"><span>Green: affected side</span><span>Upper + lower face involved</span></div>
 </div>
+<div class="visual-panel">
+<h3>Bell’s phenomenon</h3>
+<p class="small">On attempted eyelid closure, the eye on the paralyzed side rolls upward.</p>
+<svg class="diagram" viewBox="0 0 340 190" role="img" aria-label="Schematic eye rolling upward during attempted eyelid closure in Bell's phenomenon">
+<rect x="15" y="18" width="310" height="145" rx="14" fill="#eef3ed" stroke="#cbd8cf"/>
+<path d="M68 100 Q170 25 272 100 Q170 174 68 100Z" fill="#fff" stroke="#53665b" stroke-width="3"/>
+<circle cx="170" cy="83" r="31" fill="#9ab8ad" stroke="#53665b" stroke-width="2"/>
+<circle cx="170" cy="83" r="13" fill="#263b35"/>
+<path d="M69 98 Q170 28 271 98" fill="none" stroke="#b95c54" stroke-width="5" stroke-linecap="round"/>
+<path d="M170 46 V25 M161 34 L170 24 L179 34" fill="none" stroke="#bd9142" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="170" y="148" text-anchor="middle" font-size="12" fill="#385247">Globe rotates upward</text>
+</svg>
+</div>
+</div>
+
+</section>
+<section id="investigations">
+<h2>3. Investigations</h2>
+<ul>
+<li>No specific confirmatory diagnostic test.</li>
+<li>CSF may show mild lymphocytosis.</li>
+<li>MRI may reveal swelling and uniform enhancement of the geniculate ganglion and facial nerve and, in some cases, entrapment of the swollen nerve in the temporal bone.</li>
+</ul>
+</section>
+<section id="comparison">
+<h2>4. Differences between UMN and LMN facial palsy</h2>
+<div class="tabletitle">Table 16.73 · Differences between unilateral UMN and LMN facial palsy</div>
+<div class="tablewrap"><table>
+<thead><tr><th>UMN facial palsy</th><th>LMN facial palsy</th></tr></thead>
+<tbody>
+<tr><td>Lower part of the face is involved</td><td>Both lower and upper part of the face are involved</td></tr>
+<tr><td>No Bell’s phenomenon</td><td>Bell’s phenomenon is seen</td></tr>
+<tr><td>Taste is not affected</td><td>Taste is affected</td></tr>
+<tr><td>No hyperacusis</td><td>Hyperacusis may be present if nerve to stapedius is involved</td></tr>
+<tr><td>Usually associated with hemiplegia</td><td>Usually not associated unless any pontine lesion is present causing crossed hemiplegia</td></tr>
+<tr><td>Site of the lesion is above facial nucleus usually in the internal capsule</td><td>Usually in the nucleus or distal to the nucleus</td></tr>
+<tr><td>No wasting or atrophy</td><td>Wasting or atrophy may be present</td></tr>
+</tbody></table></div>
+<div class="visual-panel">
+<h3>UMN vs LMN facial palsy · Visual comparison</h3>
+<p class="small">Venn-style summary of the source table. Shared presentation: facial weakness. Distinguishing findings are placed in the separate regions.</p>
+<div class="venn-wrap">
+<svg class="diagram" viewBox="0 0 760 330" role="img" aria-label="Clearly separated Venn diagram comparing UMN and LMN facial palsy, with shared facial weakness in the overlap">
+<circle cx="270" cy="155" r="135" fill="#dce9f2" fill-opacity=".92" stroke="#6385a0" stroke-width="3"/>
+<circle cx="490" cy="155" r="135" fill="#f4e3cf" fill-opacity=".92" stroke="#bd8b53" stroke-width="3"/>
+<text x="205" y="55" text-anchor="middle" font-size="21" font-weight="800" fill="#31536b">UMN</text>
+<text x="555" y="55" text-anchor="middle" font-size="21" font-weight="800" fill="#80552d">LMN</text>
+<g font-size="15" text-anchor="middle" fill="#29495d">
+<text x="190" y="105">Lower face involved</text>
+<text x="190" y="133">Taste spared</text>
+<text x="190" y="161">No Bell’s phenomenon</text>
+<text x="190" y="189">Often hemiplegia</text>
+<text x="190" y="217">No wasting</text>
+</g>
+<g font-size="15" text-anchor="middle" fill="#744a29">
+<text x="570" y="105">Upper + lower face</text>
+<text x="570" y="133">Taste may be affected</text>
+<text x="570" y="161">Bell’s phenomenon</text>
+<text x="570" y="189">May have hyperacusis</text>
+<text x="570" y="217">Wasting may occur</text>
+</g>
+<rect x="322" y="118" width="116" height="78" rx="12" fill="#fffefa" stroke="#829187" stroke-width="1.5"/>
+<text x="380" y="149" text-anchor="middle" font-size="15" font-weight="800" fill="#33453d">Facial</text>
+<text x="380" y="171" text-anchor="middle" font-size="15" font-weight="800" fill="#33453d">weakness</text>
+<text x="380" y="300" text-anchor="middle" font-size="12" fill="#68766e">Shared feature in the overlap · distinguishing features in each circle</text>
+</svg>
+</div>
+</div>
+<div class="tabletitle">Table 16.74 · Differences between bilateral UMN and bilateral LMN facial palsy</div>
+<div class="tablewrap"><table>
+<thead><tr><th>Bilateral UMN palsy</th><th>Bilateral LMN palsy</th></tr></thead>
+<tbody><tr><td><ul><li>Emotional fibers—spared</li><li>Emotional incontinence present</li><li>Associated with bilateral long tract signs</li><li>Jaw jerk—exaggerated</li><li>Corneal reflex—present</li><li>Taste sensation—spared</li><li>Gag reflex—exaggerated</li></ul></td><td><ul><li>Bell’s phenomenon present</li><li>Emotional fibers—affected</li><li>Long tract signs—absent</li><li>Jaw jerk—normal</li><li>Corneal reflex—absent</li><li>Taste sensation—absent</li></ul></td></tr></tbody>
+</table></div>
+</section>
+<section id="sequelae">
+<h2>5. Sequelae of Bell’s palsy</h2>
+<ul>
+<li><b>Incomplete recovery:</b> Facial asymmetry persists; eye cannot be closed resulting in epiphora. A weak oral sphincter causes drooling and difficulty in taking food.</li>
+<li><b>Exposure keratitis:</b> Eye cannot be closed, tear film from the cornea evaporates causing dryness, exposure keratitis and corneal ulcer.</li>
+<li><b>Synkinesis (mass movement):</b> When the patient wishes to close eye corner of mouth also twitches or vice versa.</li>
+<li><b>Tics and spasm:</b> Result of faulty regeneration of fibers. Involuntary movements are seen on the affected side of face.</li>
+<li><b>Contractures:</b> Results from fibrosis of atrophied or fixed contraction of a group of muscles.</li>
+<li><b>Crocodile tears (gustatory lacrimation):</b> Unilateral lacrimation with mastication. Due to faulty regeneration of parasympathetic fibers which now supply lacrimal gland instead of the salivary glands.</li>
+<li><b>Frey’s syndrome (gustatory sweating):</b> Sweating and flushing of skin over the parotid during mastication. It results from parotid surgery.</li>
+<li><b>Anomalous regeneration of the seventh nerve fibers:</b> Originally connected with the orbicularis oculi nerve fibers may now supply fibers to innervate orbicularis oris; closure of the lids may cause a retraction of the mouth. Jaw opening causing closure of the eyelids on the side of the facial palsy is termed <b>Marcus Gunn jaw-winking phenomenon.</b></li>
+</ul>
+</section>
+<section id="treatment">
+<h2>6. Treatment of Bell’s palsy</h2>
+<div class="key">
+<h3 style="margin-top:0">Supportive measures</h3>
+<ul><li>Severe facial weakness may produce inability to blink and lead to exposure keratitis. Use of lubricating eye drops may be needed, and a tape may be used to keep the eye during sleep.</li><li>Massage of weekend muscles.</li></ul>
+</div>
+<h3>Medical treatment</h3>
+<ul>
+<li><b>Steroids (Prednisolone):</b> 1 mg/kg/day for 5–7 days and then tapered over the next 1 week.</li>
+<li><b>Antiviral agents:</b> for 5–7 days:
+<ul><li>Famciclovir 500 mg BD.</li><li>Valacyclovir 500 mg BD.</li><li>Acyclovir 800 mg five times a day.</li></ul></li>
+<li><b>Surgical decompression:</b> only if no resolution of symptoms after 2 weeks.</li>
+</ul>
+<div class="warning"><b>Source wording retained:</b> “Massage of weekend muscles” appears in the supplied page; it has not been silently corrected.</div>
+</section>
+
+<section id="algorithm">
+<h2>7. Clinical approach · Visual flowchart</h2>
+<p>Use the examination pattern and associated findings listed in the supplied material to organise localisation.</p>
+<div class="flowchart" role="img" aria-label="Clinical approach flowchart for facial palsy, branching left to UMN and right to LMN patterns">
+<div class="flow-node">Patient presents with facial weakness</div>
+<div class="flow-arrow">↓</div>
+<div class="flow-node decision">Examine forehead movement and eye closure<br>Is the upper face involved?</div>
+<div class="flow-split" aria-hidden="true"></div>
+<div class="flow-branches">
+  <div class="flow-branch">
+    <div class="flow-node" style="background:#eaf1f7;border-color:#9bb4c7"><b>NO · Upper face spared</b><br>Weakness affects the lower face only</div>
+    <div class="branch-arrow">↓</div>
+    <div class="flow-node" style="background:#eaf1f7;border-color:#9bb4c7"><b>Suggests UMN facial palsy</b></div>
+    <div class="branch-arrow">↓</div>
+    <div class="flow-node">Look for associated hemiplegia or other long-tract features</div>
+  </div>
+  <div class="flow-branch">
+    <div class="flow-node" style="background:#f8eee2;border-color:#d8b48a"><b>YES · Upper face involved</b><br>Weakness affects upper and lower face</div>
+    <div class="branch-arrow">↓</div>
+    <div class="flow-node" style="background:#f8eee2;border-color:#d8b48a"><b>Suggests LMN facial palsy</b></div>
+    <div class="branch-arrow">↓</div>
+    <div class="flow-node">Assess Bell’s phenomenon, taste disturbance and hyperacusis</div>
+  </div>
+</div>
+<div class="flow-merge" aria-hidden="true"></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-node">For either pattern, determine whether palsy is unilateral or bilateral and refer to the causes table</div>
+</div>
+<div class="callout"><b>Source-based reminder:</b> The supplied table describes UMN palsy as involving the lower face and LMN palsy as involving both upper and lower parts of the face.</div>
+</section>
+<section>
+<h2>8. Rapid revision</h2>
+<div class="grid">
+<div class="card"><h3>Most common cause</h3><p>Bell’s palsy is the most common cause of unilateral isolated LMN facial paralysis.</p></div>
+<div class="card"><h3>Typical age</h3><p>15–45 years.</p></div>
+<div class="card"><h3>Maximal weakness</h3><p>By 48 hours.</p></div>
+<div class="card"><h3>Key eye sign</h3><p>Bell’s phenomenon on attempted eyelid closure.</p></div>
+<div class="card"><h3>Investigations</h3><p>No specific confirmatory diagnostic test.</p></div>
+<div class="card"><h3>Prednisolone</h3><p>1 mg/kg/day for 5–7 days, then taper over the next week.</p></div>
+</div>
+</section>
 </main>
-<script>
-document.querySelectorAll('.tabs button').forEach(btn=>{
- btn.addEventListener('click',()=>{
-  document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected','false'));
-  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
-  btn.setAttribute('aria-selected','true');
-  document.getElementById(btn.dataset.tab).classList.add('active');
- });
-});
-function answer(btn,correct){
- const q=btn.closest('.quizq');
- q.querySelectorAll('button').forEach(b=>{b.disabled=true;if(b===btn)b.classList.add(correct?'correct':'wrong')});
- const feedback=q.querySelector('.answer');feedback.style.display='block';
- if(!correct) feedback.innerHTML='<strong>Not quite.</strong> '+feedback.textContent;
-}
-</script>
+<footer>MBBS Interactive Library · Medicine · Facial Nerve Palsy</footer>
 </body>
 </html>
