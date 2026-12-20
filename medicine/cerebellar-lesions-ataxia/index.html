@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173d35">
+<title>Cerebellar Lesions & Ataxia | MBBS Interactive Library</title>
+<style>
+:root{--ink:#202a32;--muted:#627078;--bg:#f4f2eb;--paper:#fffefa;--green:#173d35;--green2:#28594b;--gold:#c49a4a;--line:#d9ded8;--blue:#e8f0f6;--blue-line:#9ab2c5;--peach:#f8eee2;--peach-line:#d6b18a;--mint:#eaf2e7;--red:#b95c54;--yellow:#fff9df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.62 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(125deg,#14372f,#245548);color:#fff;padding:42px 22px 34px;border-bottom:4px solid var(--gold)}
+.wrap{max-width:1160px;margin:auto;padding:0 20px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.73rem;font-weight:800;color:#c5d8ce}
+h1{font-size:clamp(2rem,5vw,3.15rem);line-height:1.12;margin:9px 0;color:#fff}header p{max-width:820px;margin:0;color:#dce8e1}
+nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 3px 12px #172b2410;overflow-x:auto}
+.navinner{max-width:1160px;margin:auto;display:flex;gap:4px;padding:8px 20px;white-space:nowrap}
+nav a{color:#345247;text-decoration:none;padding:9px 12px;border-radius:8px;font-size:.85rem;font-weight:750}nav a:hover{background:#eaf1ed}
+main{max-width:1160px;margin:26px auto 60px;padding:0 20px}
+section{scroll-margin-top:76px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px;margin:18px 0;box-shadow:0 4px 16px #1d302708}
+h2{font-size:1.42rem;color:var(--green);margin:0 0 16px;padding-bottom:9px;border-bottom:2px solid #d9e2dc}
+h3{font-size:1.08rem;color:#29483d;margin:20px 0 8px}h4{font-size:.98rem;color:#36584b;margin:12px 0 5px}
+p{margin:8px 0}ul,ol{margin:7px 0 12px;padding-left:22px}li{margin:4px 0}
+.callout{border-left:4px solid var(--gold);background:#f8f3e8;padding:13px 16px;border-radius:0 9px 9px 0;margin:12px 0}
+.key{background:var(--mint);border:1px solid #cbdcc8;padding:14px 16px;border-radius:10px;margin:12px 0}
+.warning{background:#fff0ed;border:1px solid #f0d1cc;padding:13px 15px;border-radius:10px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:13px}.card{background:#f7f8f4;border:1px solid var(--line);border-radius:10px;padding:15px}.card h3{margin:0 0 7px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.9rem}th{background:#21483d;color:#fff;text-align:left;font-weight:750}td,th{border:1px solid #d5ddd7;padding:9px;vertical-align:top}tr:nth-child(even) td{background:#f6f7f2}
+.tabletitle{background:#b95c54;color:white;padding:8px 11px;font-weight:800;border-radius:7px 7px 0 0;margin-top:16px}.tablewrap{overflow-x:auto}
+.small{font-size:.85rem;color:var(--muted)}.tag{display:inline-block;background:#e8eee9;color:#315447;border-radius:20px;padding:3px 9px;font-size:.76rem;font-weight:800;margin:2px}
+.visual-panel{background:#f8faf7;border:1px solid #d5dfd7;border-radius:12px;padding:16px;margin:14px 0}.visual-panel h3{margin:0 0 8px}
+.diagram{width:100%;height:auto;display:block;max-width:850px;margin:8px auto}.legend{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.legend span{font-size:.8rem;padding:4px 9px;border-radius:20px;background:#e8eee9;color:#315447;font-weight:700}
+.flowchart{width:100%;max-width:900px;margin:20px auto;padding:0 5px;display:flex;flex-direction:column;align-items:center;gap:9px}
+.flow-node{width:100%;max-width:720px;border:1.5px solid #b9cbbd;background:#edf4ee;border-radius:11px;text-align:center;padding:12px 15px;font-weight:700;line-height:1.42;overflow-wrap:anywhere}
+.flow-node.decision{background:#fff4dc;border:2px solid #d7b66e;max-width:650px}
+.flow-arrow{font-size:1.3rem;line-height:1;color:#b28b3e;font-weight:900;text-align:center}
+.flow-split{width:78%;height:24px;border-top:2px solid #b28b3e;border-left:2px solid #b28b3e;border-right:2px solid #b28b3e}
+.flow-branches{display:grid;grid-template-columns:1fr 1fr;gap:20px;width:100%;align-items:stretch}
+.flow-branch{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0}
+.flow-branch .flow-node{height:100%}.branch-arrow{font-size:1.2rem;color:#b28b3e;font-weight:900;line-height:1}
+.flow-merge{width:78%;height:22px;border-bottom:2px solid #b28b3e;border-left:2px solid #b28b3e;border-right:2px solid #b28b3e}
+.tabs{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}.tabs button{border:1px solid #cbd8cf;background:#fff;border-radius:20px;padding:7px 12px;color:#29483d;font-weight:750;cursor:pointer}.tabs button.active{background:#21483d;color:#fff}
+.quiz{border:1px solid var(--line);border-radius:10px;padding:14px;margin:12px 0;background:#fff}.quiz button{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 11px;border:1px solid #d5ddd7;border-radius:8px;background:#f8faf7;color:var(--ink);cursor:pointer}.quiz button:hover{background:#eaf2e7}.feedback{font-weight:700;margin-top:8px;min-height:24px}
+footer{text-align:center;color:#738078;font-size:.82rem;padding:22px;border-top:1px solid var(--line)}
+@media(max-width:680px){section{padding:17px}table{font-size:.83rem}td,th{padding:7px}header{padding:32px 0 27px}.flow-branches{grid-template-columns:1fr;gap:14px}.flow-split,.flow-merge{display:none}.visual-panel{padding:12px}.navinner{padding-left:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">MBBS Interactive Library · Neurology</div>
+<h1>Cerebellar Lesions & Ataxia</h1>
+<p>Clinical localisation, cerebellar signs, classification of ataxia, Friedreich’s ataxia, spinocerebellar ataxia and differentiation from sensory, vestibular, optic and frontal ataxias.</p>
+</div></header>
+<nav><div class="navinner">
+<a href="#anatomy">Anatomy & localisation</a><a href="#classification">Classification</a><a href="#signs">Cerebellar signs</a><a href="#romberg">Romberg test</a><a href="#hereditary">Hereditary ataxias</a><a href="#other-ataxias">Other ataxias</a><a href="#comparison">Comparison</a><a href="#algorithm">Clinical approach</a><a href="#quiz">MCQs</a>
+</div></nav>
+<main>
+<section id="anatomy">
+<h2>1. Cerebellum: anatomy and clinical localisation</h2>
+<ul>
+<li>The cerebellum is an <b>infratentorial structure</b> in the posterior cranial fossa, attached to the brainstem by the superior, middle and inferior cerebellar peduncles.</li>
+<li>It consists of two hemispheres separated by a midline vermis.</li>
+<li>Three lobes: <b>anterior, posterior and flocculonodular</b>.</li>
+<li>Midline lesions can produce severe gait and truncal ataxia.</li>
+<li>Cerebellar hemisphere lesions can produce classic <b>ipsilateral limb ataxia</b> (intention tremor, past pointing and mild hypotonia).</li>
+</ul>
+<div class="visual-panel">
+<h3>Clinical map: midline versus hemisphere lesions</h3>
+<svg class="diagram" viewBox="0 0 820 330" role="img" aria-label="Schematic posterior view of cerebellum showing midline vermis and two hemispheres with clinical effects">
+<path d="M410 35 C355 20 280 35 235 75 C175 65 120 105 112 165 C105 225 170 270 250 270 C315 270 360 240 410 220 C460 240 505 270 570 270 C650 270 715 225 708 165 C700 105 645 65 585 75 C540 35 465 20 410 35Z" fill="#e8eee8" stroke="#547063" stroke-width="4"/>
+<path d="M410 40 C380 75 380 170 410 220 C440 170 440 75 410 40Z" fill="#f0d9a8" stroke="#9d7837" stroke-width="3"/>
+<path d="M250 95 Q310 65 375 105 M230 145 Q300 115 375 145 M240 195 Q310 165 375 185 M570 95 Q510 65 445 105 M590 145 Q520 115 445 145 M580 195 Q510 165 445 185" fill="none" stroke="#8ba497" stroke-width="3"/>
+<path d="M410 220 L410 250" stroke="#9d7837" stroke-width="2"/>
+<text x="410" y="18" text-anchor="middle" font-size="16" font-weight="800" fill="#29483d">Posterior schematic</text>
+<text x="410" y="145" text-anchor="middle" font-size="15" font-weight="800" fill="#674d1e">VERMIS</text>
+<text x="275" y="135" text-anchor="middle" font-size="17" font-weight="800" fill="#315d48">Left</text>
+<text x="545" y="135" text-anchor="middle" font-size="17" font-weight="800" fill="#315d48">Right</text>
+<path d="M410 250 L410 275 M410 275 L200 275 M410 275 L620 275" stroke="#b28b3e" stroke-width="2" fill="none"/>
+<rect x="65" y="280" width="270" height="42" rx="9" fill="#fff4dc" stroke="#d7b66e"/>
+<rect x="485" y="280" width="270" height="42" rx="9" fill="#eaf1f7" stroke="#9bb4c7"/>
+<text x="200" y="297" text-anchor="middle" font-size="13" font-weight="700" fill="#654e22">Midline / vermis lesion</text><text x="200" y="313" text-anchor="middle" font-size="12" fill="#654e22">Gait + truncal ataxia</text>
+<text x="620" y="297" text-anchor="middle" font-size="13" font-weight="700" fill="#31536b">Cerebellar hemisphere lesion</text><text x="620" y="313" text-anchor="middle" font-size="12" fill="#31536b">Ipsilateral limb ataxia</text>
+</svg>
+<div class="legend"><span>Gold: midline vermis</span><span>Green: cerebellar hemispheres</span><span>Clinical effects shown below</span></div>
+</div>
+<div class="key"><b>Localisation pearl:</b> Midline → gait/trunk; hemisphere → ipsilateral limb.</div>
+</section>
+
+<section id="classification">
+<h2>2. Ataxia: classification and causes</h2>
+<p>Ataxia may result from a cerebellar lesion or from a combination of cerebellar and extracerebellar lesions.</p>
+<h3>2.1 Classification of ataxia (Box 16.49)</h3>
+<div class="tabletitle">Acquired or sporadic ataxias</div>
+<div class="tablewrap"><table><thead><tr><th>Category</th><th>Causes listed in the supplied text</th></tr></thead><tbody>
+<tr><td><b>Vascular</b></td><td>Stroke (infarction, hemorrhage); AV malformations.</td></tr>
+<tr><td><b>Infectious / postinfectious</b></td><td>Acute cerebellitis, cerebellar abscess, postinfectious encephalomyelitis, HIV, chickenpox.</td></tr>
+<tr><td><b>Toxin-induced</b></td><td>Alcohol; drugs (antiepileptic agents, lithium, antineoplastics, cyclosporine, metronidazole); heavy metals (mercury); 5-fluorouracil; cytosine arabinoside.</td></tr>
+<tr><td><b>Structural / neoplastic</b></td><td>Gliomas, ependymoma, cerebellar tumour, meningioma, metastatic disease.</td></tr>
+<tr><td><b>Immune-mediated</b></td><td>Multiple sclerosis; cerebellar ataxia with anti-glutamic acid decarboxylase (GAD) antibodies; paraneoplastic syndrome (small cell lung cancer, breast or ovarian cancer, lymphoma); gluten ataxia.</td></tr>
+<tr><td><b>Deficiency</b></td><td>Hypothyroidism; vitamin B<sub>1</sub>, vitamin B<sub>12</sub> and vitamin E deficiency.</td></tr>
+</tbody></table></div>
+<div class="tabletitle">Genetic causes</div>
+<div class="grid"><div class="card"><h3>Autosomal recessive</h3><p>Friedreich’s ataxia.</p></div><div class="card"><h3>Autosomal dominant</h3><p>Spinocerebellar ataxia.</p></div></div>
+
+<h3>2.2 Symmetrical cerebellar ataxias (Table 16.60)</h3>
+<div class="tablewrap"><table><thead><tr><th>Acute</th><th>Subacute</th><th>Chronic</th></tr></thead><tbody><tr>
+<td><ul><li>Drugs: phenytoin, phenobarbitone, lithium, chemotherapeutic agents</li><li>Alcohol</li><li>Infectious: acute viral cerebellitis, postinfectious</li><li>Toxins: toluene, glue, gasoline, methyl mercury</li></ul></td>
+<td><ul><li>Alcohol or nutritional (B<sub>1</sub>, B<sub>12</sub>)</li><li>Paraneoplastic</li><li>Antigliadin or anti-GAD antibody</li><li>Prion diseases</li></ul></td>
+<td><ul><li>Multiple system atrophy, cerebellar type C (MSA-C)</li><li>Hypothyroidism</li><li>Phenytoin toxicity</li></ul></td>
+</tr></tbody></table></div>
+<h3>2.3 Asymmetrical cerebellar ataxias (Table 16.61)</h3>
+<div class="tablewrap"><table><thead><tr><th>Acute</th><th>Subacute</th><th>Chronic</th></tr></thead><tbody><tr>
+<td><ul><li>Vascular: cerebellar infarction or hemorrhage, subdural hematoma</li><li>Infectious: abscess</li></ul></td>
+<td><ul><li>Neoplastic: glioma, metastases, lymphoma</li><li>Demyelination: MS</li><li>HIV-related: progressive multifocal leukoencephalopathy</li></ul></td>
+<td><ul><li>Congenital lesions: Arnold–Chiari malformation, Dandy–Walker syndrome</li></ul></td>
+</tr></tbody></table></div>
+<h3>2.4 Treatable causes of ataxia (Box 16.50)</h3>
+<div class="key"><ul><li>Hypothyroidism</li><li>Ataxia with vitamin E deficiency (AVED)</li><li>Vitamin B<sub>12</sub> deficiency</li><li>Wilson’s disease</li><li>Ataxia with anti-gliadin antibodies and gluten-sensitive enteropathy</li><li>Ataxia due to malabsorption syndromes</li><li>Lyme disease</li><li>Mitochondrial encephalomyopathies, aminoacidopathies, leukodystrophies and urea cycle abnormalities</li></ul></div>
+</section>
+
+<section id="signs">
+<h2>3. Clinical features of cerebellar lesions</h2>
+<div class="callout"><b>Core pattern:</b> Midline vermis lesions cause truncal ataxia; cerebellar hemisphere lesions cause ipsilateral limb ataxia.</div>
+<h3>3.1 Gait ataxia</h3>
+<ul><li>Patient stands with feet well apart and may be frightened to stand.</li><li>Patient tends to reel towards the side of a unilateral lesion, or from side to side if central or bilateral (drunken gait), even if supported.</li><li>Tandem gait (walking along a line on the floor) demonstrates minor degrees of gait ataxia.</li><li>Instability may increase when eyes are closed, but patients do not fall. This is <b>not a true positive Romberg’s test</b>; a true positive test occurs with impaired joint proprioception / posterior column involvement (sensory ataxia).</li></ul>
+<h3>3.2 Truncal ataxia</h3>
+<ul><li>Patient cannot sit or stand unsupported and tends to fall backwards.</li><li>Caused by a midline cerebellar lesion; may also be a feature of post-chickenpox cerebellar syndrome.</li><li>Truncal tremor may be evident: constant jerking of trunk and head (<b>titubation</b>).</li></ul>
+<h3>3.3 Limb ataxia</h3>
+<ul><li>Cerebellar hemisphere lesions cause ipsilateral limb signs.</li><li>Outstretched arm may be held hyper-pronated at rest and slightly higher than the unaffected side (<b>Riddoch’s sign</b>); it rebounds upwards if gently pressed down and suddenly released by the examiner.</li><li>Finger–nose and heel–knee–shin tests demonstrate even mild limb ataxia, with terminal intention tremor and dysmetria (past pointing).</li><li>Limb rebound: gently push down on outstretched arms and suddenly release; the affected arm flies upwards.</li><li>Pendular knee jerks and hypotonia are present.</li></ul>
+<h3>3.4 Other signs produced by cerebellar lesions / diseases</h3>
+<div class="grid">
+<div class="card"><h3>Cerebellar dysarthria</h3><p>Spluttering, staccato speech. Scanning dysarthria is jerky and explosive, with separated syllables. The text suggests asking the patient to repeat “baby hippopotamus”.</p></div>
+<div class="card"><h3>Dyssynergia</h3><p>Difficulty carrying out complex movements; an act is broken into its components.</p></div>
+<div class="card"><h3>Macrographia</h3><p>Writing may be larger than normal (contrast with micrographia in Parkinson’s disease).</p></div>
+<div class="card"><h3>Dysdiadochokinesia</h3><p>Inaccuracy in rapidly repeated movements. Demonstrate by rapidly tapping the back of one hand with the other, or tapping the foot on the floor.</p></div>
+<div class="card"><h3>Tremor</h3><p>Unilateral or bilateral intention tremor, or truncal tremor.</p></div>
+<div class="card"><h3>Nystagmus</h3><p>Coarse nystagmus, worse on looking towards the side of the lesion, with fast component towards the affected side.</p></div>
+<div class="card"><h3>Pendular knee jerk</h3><p>Reflexes are less brisk and slower in rise and fall; three or more swings may occur with the patient sitting and legs hanging.</p></div>
+<div class="card"><h3>Nausea and vomiting</h3><p>Sudden vomiting without warning after a positional change, without preceding nausea, is suggestive of a posterior fossa lesion.</p></div>
+</div>
+<div class="visual-panel">
+<h3>Mnemonic for cerebellar signs — DANISH (Box 16.51)</h3>
+<div class="grid">
+<div class="card"><h3>D</h3><p>Dysdiadochokinesia and dysmetria</p></div><div class="card"><h3>A</h3><p>Ataxia</p></div><div class="card"><h3>N</h3><p>Nystagmus</p></div><div class="card"><h3>I</h3><p>Intention tremor</p></div><div class="card"><h3>S</h3><p>Slurred speech</p></div><div class="card"><h3>H</h3><p>Hypotonia</p></div>
+</div>
+</div>
+</section>
+
+<section id="romberg">
+<h2>4. Romberg’s sign / test</h2>
+<ul><li>Romberg’s test is a test for <b>sensory ataxia</b>.</li><li>Patient stands upright with feet together (touching each other) and eyes closed. With proprioceptive or vestibular deficit, balance is impaired when eyes are closed and the patient may fall if not caught.</li><li>Minimal lesions may be demonstrated by asking the patient to stand on their toes with eyes closed.</li></ul>
+<h3>Principle of Romberg’s test</h3>
+<p>Balance while standing requires at least two of the following three sensory systems:</p>
+<div class="grid"><div class="card"><h3>1. Proprioception</h3><p>Ability to know one’s body in space.</p></div><div class="card"><h3>2. Vestibular function</h3><p>Ability to know one’s head position in space.</p></div><div class="card"><h3>3. Vision</h3><p>Can monitor and adjust for changes in body position.</p></div></div>
+<div class="key"><b>Exam distinction:</b> A true positive Romberg’s test is characteristic of sensory ataxia. Cerebellar gait instability may worsen with eye closure, but the patient does not fall in the manner described for a positive Romberg’s test.</div>
+</section>
+
+<section id="hereditary">
+<h2>5. Hereditary cerebellar ataxias</h2>
+<h3>5.1 Friedreich’s ataxia</h3>
+<ul><li>Most common form of inherited ataxia; described as the most common form of degenerative ataxia.</li><li>Caused by unstable trinucleotide <b>GAA expansion</b> on chromosome 9q. Protein involved: <b>frataxin</b>.</li><li>Affects spinal cord dorsal column, spinocerebellar tract and pyramidal tract. There is also loss of dorsal root ganglion cells with depletion of large myelinated fibres in peripheral nerves.</li><li>Age of onset usually between <b>8 and 16 years</b>.</li></ul>
+<h3>Clinical features</h3>
+<ul><li>Progressive gait ataxia (spinocerebellar tract involvement).</li><li>Lower limb areflexia, later becoming generalised areflexia.</li><li>Leg weakness and extensor plantar responses (pyramidal tract involvement).</li><li>Reduced vibration and joint-position sense in lower limbs (dorsal column involvement).</li><li>Sensory axonal neuropathy detected on nerve conduction testing.</li><li>Other features: dysarthria, scoliosis, nystagmus, optic atrophy, deafness, diabetes, pes cavus and cardiomyopathy.</li></ul>
+<div class="visual-panel">
+<h3>Friedreich’s ataxia: systems involved</h3>
+<div class="grid"><div class="card"><h3>Dorsal column</h3><p>Reduced vibration and joint-position sense.</p></div><div class="card"><h3>Spinocerebellar tract</h3><p>Progressive gait ataxia.</p></div><div class="card"><h3>Pyramidal tract</h3><p>Leg weakness and extensor plantar responses.</p></div><div class="card"><h3>Peripheral nerves / DRG</h3><p>Sensory axonal neuropathy; lower limb areflexia.</p></div></div>
+</div>
+<h3>Investigations</h3>
+<ul><li><b>Nerve conduction study (NCS):</b> Normal conduction velocity but small or absent sensory nerve action potential (SNAP).</li><li><b>CT and MRI:</b> Normal cerebellar anatomy; cervical atrophy.</li><li><b>DNA polymerase reaction:</b> To detect GAA expansion (wording as supplied).</li></ul>
+<h3>Causes of extensor plantar response with absent ankle jerk (Box 16.52)</h3>
+<div class="key"><ul><li>Friedreich’s ataxia</li><li>Motor neuron disease (ALS)</li><li>Taboparesis in neurosyphilis</li><li>HIV myeloneuropathy</li><li>Subacute combined degeneration of cord (vitamin B<sub>12</sub> deficiency)</li><li>Hypocupremic myelopathy</li><li>Conus-cauda lesion</li></ul></div>
+<h3>Treatment</h3>
+<div class="callout"><b>No definite treatment.</b> Physiotherapy and occupational therapy; spasticity is treated with baclofen, with orthopaedic advice and surgery as stated in the supplied text.</div>
+<h3>5.2 Spinocerebellar ataxia (late-onset hereditary ataxia)</h3>
+<ul><li>Spinocerebellar ataxia (autosomal dominant cerebellar ataxia / ADCA) is an autosomal dominant disease presenting with slowly progressive cerebellar symptoms.</li><li>Sometimes associated with optic atrophy, ophthalmoplegia, pyramidal and extrapyramidal features.</li><li>MRI mostly shows olivopontocerebellar atrophy.</li></ul>
+</section>
+
+<section id="other-ataxias">
+<h2>6. Other types of ataxia</h2>
+<h3>6.1 Sensory ataxia</h3>
+<p>Due to severe sensory neuropathy, ganglionopathy or lesions of the posterior column of the spinal cord. Examples listed: Sjögren’s syndrome, cisplatin, CIDP, paraneoplastic disorders, SACD, tabes dorsalis, Miller Fisher syndrome and celiac disease.</p>
+<ul><li>Ataxia is more marked at night or while walking through narrow passages (coffee plantations).</li><li>Ask about falling into the sink or imbalance when splashing water on the face (wash-basin sign), passing a towel over the face or pulling a shirt over the head.</li><li><b>Pseudoathetosis:</b> “Piano-playing” movements; with arms outstretched and eyes closed, the affected arm wanders from its original position.</li><li>Vibration and position sense are usually lost together.</li><li><b>Positive Romberg’s test is a hallmark</b> of sensory ataxia.</li></ul>
+<h3>6.2 Vestibular ataxia</h3>
+<p>Due to lesions of vestibular pathways resulting in impairment and imbalance of vestibular inputs; examples listed include vestibular neuronitis and streptomycin toxicity.</p>
+<ul><li>Vertigo with associated tinnitus and hearing loss.</li><li>Direction of nystagmus is away from the lesion (as stated in the supplied text).</li></ul>
+<h3>6.3 Optic ataxia</h3>
+<ul><li>First described in a man with lesions of the posterior parietal lobe on both sides of the brain; later became known as <b>Balint’s syndrome</b>.</li><li>Symptoms include restriction of visual attention to single objects and paucity of spontaneous eye movements.</li><li>Patients have difficulty completing visually guided reaching tasks in the absence of other sensory cues.</li></ul>
+<h3>6.4 Frontal lobe ataxia (Bruns ataxia)</h3>
+<ul><li>Due to involvement of subcortical small vessels, Binswanger’s disease, multi-infarct state or NPH.</li><li>Gait may appear awkward, magnetic (stuck to the floor), cautious, slow and shuffling; also known as frontal gait disorder, referring to frontal lobe conditions which often cause gait apraxia.</li></ul>
+</section>
+
+<section id="comparison">
+<h2>7. Characteristic features of different types of ataxia (Table 16.62)</h2>
+<div class="tablewrap"><table><thead><tr><th>Feature</th><th>Cerebellar</th><th>Sensory</th><th>Frontal</th></tr></thead><tbody>
+<tr><td><b>Stance and support</b></td><td>Wide based</td><td>Narrow based; looking down</td><td>Wide based</td></tr>
+<tr><td><b>Velocity</b></td><td>Variable</td><td>Slow</td><td>Very slow</td></tr>
+<tr><td><b>Stride</b></td><td>Irregular, lurching</td><td>Regular with path deviation</td><td>Short, shuffling</td></tr>
+<tr><td><b>Romberg’s</b></td><td>±</td><td>Unsteady; patient falls</td><td>±</td></tr>
+<tr><td><b>Heel–shin test</b></td><td>Abnormal</td><td>±</td><td>Normal</td></tr>
+<tr><td><b>Initiation</b></td><td>Normal</td><td>Normal</td><td>Hesitant</td></tr>
+<tr><td><b>Postural instability</b></td><td>+</td><td>+++</td><td>+++++</td></tr>
+<tr><td><b>Falls</b></td><td>Late event</td><td>Frequent</td><td>Frequent</td></tr>
+<tr><td><b>Turns</b></td><td>Unsteady</td><td>±</td><td>Multistepped; hesitant</td></tr>
+</tbody></table></div>
+<div class="visual-panel">
+<h3>Ataxia pattern at a glance</h3>
+<div class="grid">
+<div class="card"><h3>Cerebellar</h3><p>Wide-based, irregular/lurching gait; abnormal heel–shin test; intention tremor, dysmetria and nystagmus.</p></div>
+<div class="card"><h3>Sensory</h3><p>Looks down; proprioceptive loss; positive Romberg’s; pseudoathetosis may occur.</p></div>
+<div class="card"><h3>Frontal</h3><p>Very slow, short shuffling / magnetic gait; hesitant initiation and multistepped turns.</p></div>
+</div>
+</div>
+</section>
+
+<section id="algorithm">
+<h2>8. Clinical approach to a patient with ataxia</h2>
+<p>This study flowchart organises the distinctions and patterns explicitly described in the supplied pages.</p>
+<div class="flowchart" role="img" aria-label="Clinical approach to ataxia with left-right branches for cerebellar, sensory, vestibular, optic and frontal patterns">
+<div class="flow-node">Patient with imbalance / ataxia</div><div class="flow-arrow">↓</div>
+<div class="flow-node decision">Look for associated pattern: gait, limb coordination, eye signs, speech, sensory function and vertigo</div>
+<div class="flow-split"></div>
+<div class="flow-branches">
+<div class="flow-branch">
+<div class="flow-node" style="background:#eaf1f7;border-color:#9bb4c7"><b>CEREBELLAR PATTERN</b><br>Wide-based gait; dysmetria; intention tremor; dysdiadochokinesia; nystagmus / dysarthria</div>
+<div class="branch-arrow">↓</div>
+<div class="flow-node">Localise: midline vermis → truncal / gait ataxia; hemisphere → ipsilateral limb ataxia</div>
+<div class="branch-arrow">↓</div>
+<div class="flow-node">Classify cause using acute / subacute / chronic and symmetrical / asymmetrical patterns</div>
+</div>
+<div class="flow-branch">
+<div class="flow-node" style="background:#f8eee2;border-color:#d8b48a"><b>EXTRACEREBELLAR PATTERN</b><br>Consider sensory, vestibular, optic or frontal ataxia</div>
+<div class="branch-arrow">↓</div>
+<div class="flow-node"><b>Sensory:</b> loss of vibration / position sense, pseudoathetosis, positive Romberg’s</div>
+<div class="branch-arrow">↓</div>
+<div class="flow-node"><b>Vestibular:</b> vertigo, tinnitus / hearing loss, nystagmus</div>
+<div class="branch-arrow">↓</div>
+<div class="flow-node"><b>Optic / frontal:</b> visually guided reaching difficulty / Balint’s features; or magnetic, slow, shuffling gait</div>
+</div>
+</div>
+<div class="flow-merge"></div><div class="flow-arrow">↓</div>
+<div class="flow-node">Review treatable causes listed in Box 16.50 and investigate according to the clinical pattern</div>
+</div>
+<div class="callout"><b>Important:</b> The flowchart is an exam-oriented organisation of the supplied material, not a replacement for clinical assessment.</div>
+</section>
+
+<section id="revision">
+<h2>9. Rapid revision</h2>
+<div class="grid">
+<div class="card"><h3>Midline lesion</h3><p>Severe gait and truncal ataxia.</p></div>
+<div class="card"><h3>Hemisphere lesion</h3><p>Ipsilateral limb ataxia.</p></div>
+<div class="card"><h3>Romberg’s test</h3><p>Test for sensory ataxia; positive test is a hallmark of sensory ataxia.</p></div>
+<div class="card"><h3>DANISH</h3><p>Dysdiadochokinesia/Dysmetria, Ataxia, Nystagmus, Intention tremor, Slurred speech, Hypotonia.</p></div>
+<div class="card"><h3>Friedreich’s ataxia</h3><p>GAA expansion, chromosome 9q, frataxin; onset usually 8–16 years.</p></div>
+<div class="card"><h3>Spinocerebellar ataxia</h3><p>Autosomal dominant; slowly progressive cerebellar symptoms.</p></div>
+</div>
+</section>
+
+<section id="quiz">
+<h2>10. Quick self-assessment</h2>
+<div class="quiz"><b>1. A midline vermis lesion classically produces:</b>
+<button onclick="answer(this,false)">A. Ipsilateral limb ataxia only</button><button onclick="answer(this,true)">B. Severe gait and truncal ataxia</button><button onclick="answer(this,false)">C. Isolated sensory loss</button><div class="feedback"></div></div>
+<div class="quiz"><b>2. A true positive Romberg’s test is characteristic of:</b>
+<button onclick="answer(this,false)">A. Cerebellar ataxia</button><button onclick="answer(this,true)">B. Sensory ataxia</button><button onclick="answer(this,false)">C. Optic ataxia</button><div class="feedback"></div></div>
+<div class="quiz"><b>3. Friedreich’s ataxia is associated with:</b>
+<button onclick="answer(this,true)">A. GAA expansion on chromosome 9q</button><button onclick="answer(this,false)">B. Autosomal dominant inheritance</button><button onclick="answer(this,false)">C. Onset usually after 60 years</button><div class="feedback"></div></div>
+<div class="quiz"><b>4. Which is included in the DANISH mnemonic?</b>
+<button onclick="answer(this,false)">A. Rigidity</button><button onclick="answer(this,false)">B. Bradykinesia</button><button onclick="answer(this,true)">C. Dysdiadochokinesia and dysmetria</button><div class="feedback"></div></div>
+<div class="quiz"><b>5. Magnetic, slow, shuffling gait is described under:</b>
+<button onclick="answer(this,false)">A. Vestibular ataxia</button><button onclick="answer(this,true)">B. Frontal lobe ataxia</button><button onclick="answer(this,false)">C. Optic ataxia</button><div class="feedback"></div></div>
+</section>
+</main>
+<footer>MBBS Interactive Library · Medicine · Cerebellar Lesions & Ataxia</footer>
+<script>
+function answer(btn,correct){const box=btn.parentElement;box.querySelectorAll('button').forEach(b=>{b.disabled=true;b.style.opacity='.72'});const f=box.querySelector('.feedback');f.textContent=correct?'Correct.':'Not quite. Review the relevant section and try to recall the key distinction.';f.style.color=correct?'#24623e':'#a33f38';btn.style.borderColor=correct?'#3b8b59':'#b95c54';btn.style.background=correct?'#eaf2e7':'#fff0ed'}
+</script>
+</body></html>
