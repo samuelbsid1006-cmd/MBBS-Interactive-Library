@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173d35">
+<title>Acute Coronary Syndromes — STEMI, NSTEMI, Unstable & Variant Angina</title>
+<style>
+:root{--g:#173d35;--g2:#2c5b4c;--gold:#c69b4e;--ink:#202b32;--muted:#64736c;--bg:#f2f0e8;--paper:#fffefa;--line:#d9dfd8;--blue:#eaf1f7;--blueb:#789db7;--rose:#fae9e5;--roseb:#c9786c;--mint:#eaf2e7;--amber:#fff3d9;--purple:#eeeafa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.62 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(125deg,#14372f,#28584a);color:#fff;padding:38px 20px 30px;border-bottom:4px solid var(--gold)}.wrap{max-width:1180px;margin:auto;padding:0 20px}.eyebrow{font-size:.72rem;text-transform:uppercase;letter-spacing:.16em;color:#cbded2;font-weight:800}h1{font-size:clamp(1.9rem,4.7vw,3rem);line-height:1.12;margin:10px 0}header p{color:#e0ebe4;max-width:900px;margin:0}
+nav{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 3px 12px #172b2410;overflow-x:auto}.nav{max-width:1180px;margin:auto;display:flex;gap:3px;padding:8px 16px;white-space:nowrap}nav a{color:#315448;text-decoration:none;font-size:.83rem;font-weight:750;padding:9px 11px;border-radius:8px}nav a:hover{background:#edf3ee}
+main{max-width:1180px;margin:24px auto 60px;padding:0 20px}section{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px;margin:18px 0;box-shadow:0 4px 16px #1d302708;scroll-margin-top:76px}h2{font-size:1.4rem;color:var(--g);margin:0 0 15px;padding-bottom:9px;border-bottom:2px solid #dce5dd}h3{font-size:1.08rem;color:#2c5143;margin:20px 0 7px}h4{font-size:.96rem;color:#36594b;margin:13px 0 5px}p{margin:7px 0}ul,ol{padding-left:22px;margin:7px 0 12px}li{margin:4px 0}.callout{background:#f8f3e8;border-left:4px solid var(--gold);padding:13px 16px;border-radius:0 9px 9px 0;margin:13px 0}.key{background:var(--mint);border:1px solid #cbdcc8;border-radius:10px;padding:13px 16px;margin:13px 0}.warning{background:#fff0ed;border:1px solid #f0d1cc;border-radius:10px;padding:13px 16px;margin:13px 0}.small{font-size:.84rem;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{background:#f7f8f4;border:1px solid var(--line);border-radius:10px;padding:14px}.card h3{margin:0 0 5px}
+.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.89rem}th{background:#21483d;color:#fff;text-align:left}td,th{border:1px solid #d5ddd7;padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#f6f7f2}
+.visual{background:#f8faf7;border:1px solid #d5dfd7;border-radius:12px;padding:16px;margin:14px 0}.visual h3{margin:0 0 8px}.svg{width:100%;height:auto;display:block;max-width:960px;margin:8px auto}.legend{display:flex;gap:7px;flex-wrap:wrap}.legend span{font-size:.77rem;background:#e8eee9;color:#315447;border-radius:20px;padding:4px 9px;font-weight:700}
+.flow{display:flex;flex-direction:column;align-items:center;gap:7px;max-width:980px;margin:18px auto}.node{width:100%;max-width:760px;text-align:center;border:1.5px solid #a9c2b1;background:#edf4ee;border-radius:10px;padding:10px 13px;font-weight:700;line-height:1.4}.node.decision{max-width:680px;background:var(--amber);border:2px solid #d6b66d}.arrow{font-size:1.25rem;line-height:1;color:#b28b3e;font-weight:900}.split{width:78%;height:20px;border-top:2px solid #b28b3e;border-left:2px solid #b28b3e;border-right:2px solid #b28b3e}.branches{display:grid;grid-template-columns:1fr 1fr;gap:18px;width:100%}.branch{display:flex;flex-direction:column;align-items:center;gap:7px;min-width:0}.branch .node{height:100%}.merge{height:20px;width:78%;border-left:2px solid #b28b3e;border-right:2px solid #b28b3e;border-bottom:2px solid #b28b3e}
+.quiz{border:1px solid var(--line);border-radius:10px;padding:14px;margin:12px 0}.quiz button{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 11px;border:1px solid #d5ddd7;border-radius:8px;background:#f8faf7;color:var(--ink);cursor:pointer}.quiz button:hover{background:#eaf2e7}.feedback{font-weight:750;min-height:22px;margin-top:6px}
+footer{text-align:center;color:#738078;font-size:.82rem;padding:22px;border-top:1px solid var(--line)}
+@media(max-width:680px){section{padding:16px}.branches{grid-template-columns:1fr;gap:12px}.split,.merge{display:none}table{font-size:.81rem}td,th{padding:7px}.visual{padding:11px}header{padding:30px 0 25px}}
+</style></head>
+<body>
+<header><div class="wrap"><div class="eyebrow">MBBS Interactive Library · Medicine · Cardiology</div><h1>Acute Coronary Syndromes</h1><p>ST-elevation myocardial infarction (STEMI), non-ST-elevation myocardial infarction (NSTEMI), unstable angina and Prinzmetal (variant) angina — source-based clinical and examination review.</p></div></header>
+<nav><div class="nav"><a href="#spectrum">ACS spectrum</a><a href="#pathology">Pathophysiology</a><a href="#stemi">STEMI</a><a href="#nstemi">NSTEMI</a><a href="#clinical">Clinical features</a><a href="#investigations">Investigations</a><a href="#complications">Complications</a><a href="#ua">Unstable angina</a><a href="#variant">Prinzmetal</a><a href="#quiz">MCQs</a></div></nav>
+<main>
+<section id="spectrum"><h2>1. Acute coronary syndrome: overview and classification</h2>
+<div class="callout"><b>Acute coronary syndrome (ACS):</b> a spectrum of clinical presentations due to acute myocardial ischemia. The supplied text includes STEMI, NSTEMI and unstable angina (UA).</div>
+<div class="flow">
+<div class="node">Ischemic heart disease (IHD)</div><div class="arrow">↓</div><div class="split"></div>
+<div class="branches">
+<div class="branch"><div class="node" style="background:#eaf2e7;border-color:#83a77f">Chronic coronary artery disease</div><div class="arrow">↓</div><div class="node">Stable angina</div></div>
+<div class="branch"><div class="node" style="background:#fae9e5;border-color:#c9786c">Acute coronary syndrome</div><div class="arrow">↓</div><div class="node">STEMI · NSTEMI · Unstable angina</div></div>
+</div></div>
+<h3>Core distinction</h3>
+<div class="tablewrap"><table><thead><tr><th>Entity</th><th>Coronary / myocardial event in supplied text</th><th>ECG / biomarker pattern</th></tr></thead><tbody>
+<tr><td><b>STEMI</b></td><td>Usually acute occlusive thrombus at rupture of an atheromatous plaque; often minimal prior narrowing.</td><td>ST elevation (or new LBBB / true posterior MI pattern in source) with positive cardiac enzymes; myocardial necrosis.</td></tr>
+<tr><td><b>NSTEMI</b></td><td>Acute worsening of coronary lumen due to thrombus formation; subocclusive / transient coronary thrombus with myocardial necrosis.</td><td>ST depression and/or T-wave inversion may occur; cardiac biomarkers elevated.</td></tr>
+<tr><td><b>Unstable angina</b></td><td>Acute ischemia without myocardial necrosis; source associates with spasm, CAD progression or plaque haemorrhage / thrombosis without infarction.</td><td>No ST elevation; no rise in cardiac injury markers. ECG may be normal or show ischemic changes.</td></tr>
+</tbody></table></div>
+<div class="visual"><h3>Venn-style clinical distinction: UA vs NSTEMI vs STEMI</h3>
+<svg class="svg" viewBox="0 0 900 430" role="img" aria-label="Three overlapping circles compare unstable angina, NSTEMI and STEMI">
+<circle cx="285" cy="190" r="165" fill="#dceaf2" fill-opacity=".84" stroke="#6e9ab2" stroke-width="4"/><circle cx="615" cy="190" r="165" fill="#f9e4df" fill-opacity=".84" stroke="#c9786c" stroke-width="4"/><circle cx="450" cy="290" r="135" fill="#e7efdf" fill-opacity=".88" stroke="#7b9d73" stroke-width="4"/>
+<g text-anchor="middle" font-weight="900" font-size="20"><text x="235" y="95" fill="#315b72">UNSTABLE</text><text x="235" y="121" fill="#315b72">ANGINA</text><text x="665" y="105" fill="#8d443d">NSTEMI</text><text x="450" y="390" fill="#41653d">STEMI</text></g>
+<g text-anchor="middle" font-size="15" fill="#29483d"><text x="235" y="158">No myocardial necrosis</text><text x="235" y="181">Troponin negative</text><text x="235" y="204">No ST elevation</text><text x="665" y="158">Myocardial necrosis</text><text x="665" y="181">Troponin positive</text><text x="665" y="204">No persistent ST elevation</text><text x="450" y="320">Myocardial necrosis</text><text x="450" y="343">ST elevation pattern</text></g>
+<rect x="352" y="215" width="196" height="66" rx="12" fill="#fffefa" stroke="#718478" stroke-width="2"/><text x="450" y="240" text-anchor="middle" font-size="16" font-weight="900" fill="#29483d">ACUTE CORONARY</text><text x="450" y="261" text-anchor="middle" font-size="16" font-weight="900" fill="#29483d">ISCHEMIA</text></svg>
+<p class="small">Conceptual overlap: all are acute ischemic coronary syndromes; the decisive separation is myocardial necrosis (biomarker rise) and the ECG pattern. The circles are a memory aid, not a literal overlap of diagnostic criteria.</p></div>
+</section>
+
+<section id="pathology"><h2>2. Pathophysiology and evolution of coronary syndromes</h2>
+<div class="tablewrap"><table><thead><tr><th>Stable angina</th><th>Unstable angina</th><th>NSTEMI</th><th>STEMI</th></tr></thead><tbody><tr><td>Progressive narrowing of coronary lumen; stable fibrous cap.</td><td>Progressive narrowing / acute worsening of lumen due to thrombus formation.</td><td>Acute worsening of coronary lumen due to thrombus; subocclusive / transient coronary thrombus with myocardial necrosis.</td><td>Minimal prior narrowing may be present; acute rupture of thin fibrous cap and occlusive thrombus; acute injury pattern and myocardial necrosis.</td></tr></tbody></table></div>
+<h3>Mechanism of acute plaque event</h3>
+<div class="flow"><div class="node">Atheromatous plaque disruption / erosion / fissuring</div><div class="arrow">↓</div><div class="node">Exposure of thrombogenic plaque contents → platelet adhesion and aggregation</div><div class="arrow">↓</div><div class="node">Coronary thrombus formation and reduction of coronary blood flow</div><div class="arrow">↓</div><div class="node decision">Degree and duration of obstruction + myocardial response</div><div class="split"></div><div class="branches">
+<div class="branch"><div class="node" style="background:#eaf1f7;border-color:#789db7">Incomplete / transient obstruction; ischemia without necrosis</div><div class="arrow">↓</div><div class="node">Unstable angina</div></div>
+<div class="branch"><div class="node" style="background:#fae9e5;border-color:#c9786c">Myocardial necrosis develops</div><div class="arrow">↓</div><div class="node">NSTEMI or STEMI according to ECG / infarct pattern</div></div>
+</div></div>
+<h3>Other causes / contributors listed</h3><ul><li>Coronary spasm; rarely coronary emboli; ostial narrowing due to aortitis.</li><li>Hypercoagulable state and cocaine use.</li><li>Congenital anomalies such as anomalous origin of the left anterior descending coronary artery from the pulmonary artery (rare in adults).</li><li>Oxygen supply–demand mismatch: increased demand or decreased supply (e.g. anaemia, arrhythmias, hypertension or hypotension), particularly in the source's Type 2 MI definition.</li></ul>
+</section>
+
+<section id="stemi"><h2>3. ST-elevation myocardial infarction (STEMI)</h2>
+<div class="callout"><b>Definition / mechanism:</b> STEMI is due to formation of an occlusive thrombus at the site of rupture of an atheromatous plaque in a coronary artery. The supplied text notes that there is usually minimal prior narrowing of the coronary lumen.</div>
+<h3>Other causes</h3><ul><li>Coronary spasm, rarely coronary emboli, and ostial narrowing due to aortitis.</li><li>Hypercoagulable states and cocaine use.</li><li>Congenital coronary anomalies are described as a very rare cause in adults.</li></ul>
+<h3>Types of myocardial infarction listed</h3>
+<div class="tablewrap"><table><thead><tr><th>Type</th><th>Description in supplied material</th></tr></thead><tbody>
+<tr><td>Type 1</td><td>Spontaneous MI due to a primary coronary event, e.g. plaque erosion, rupture, fissuring or dissection.</td></tr>
+<tr><td>Type 2</td><td>Myocardial oxygen supply–demand mismatch; secondary ischemia due to increased demand or decreased supply (e.g. spasm, embolism, anaemia, arrhythmias, hypertension or hypotension).</td></tr>
+<tr><td>Type 3</td><td>Diagnosis of MI resulting in sudden cardiac death.</td></tr>
+<tr><td>Type 4a</td><td>MI after PCI — post-PCI related.</td></tr>
+<tr><td>Type 4b</td><td>Infarction from stent thrombosis.</td></tr>
+<tr><td>Type 5</td><td>MI after CABG — post-CABG related.</td></tr>
+</tbody></table></div>
+<p><b>Transmural infarct:</b> involves the full thickness of myocardium. <b>Subendocardial infarct:</b> involves the subendocardial region. The supplied text notes these terms are no longer used.</p>
+<h3>STEMI ECG evolution described in the source</h3>
+<div class="flow"><div class="node">Acute coronary occlusion</div><div class="arrow">↓</div><div class="node">ST-segment deviation / elevation — earliest ECG change described</div><div class="arrow">↓</div><div class="node">Later: reduction in R-wave size and development of Q wave in transmural infarction</div><div class="arrow">↓</div><div class="node">T-wave inversion; ST segment returns toward normal</div></div>
+<div class="warning"><b>Scope:</b> This artifact deliberately does not include STEMI treatment, reperfusion protocols, thrombolytic regimens or PCI timing because you said those are already covered in your notes.</div>
+</section>
+
+<section id="nstemi"><h2>4. Non-ST-elevation myocardial infarction (NSTEMI)</h2>
+<h3>Causes and pathophysiology</h3><ul><li>Most commonly caused by an imbalance between oxygen supply and demand, often due to a partially occluding thrombus on a disrupted atherothrombotic plaque or eroded coronary endothelium.</li><li>Severe ischemia / myocardial necrosis may develop due to reduced coronary blood flow from a partially occluding thrombus and downstream platelet aggregates and/or atherothrombotic debris.</li><li>Other mechanisms include dynamic obstruction (e.g. coronary spasm as in Prinzmetal angina), severe mechanical obstruction due to progressive coronary atherosclerosis, and increased myocardial oxygen demand (fever, tachycardia or thyrotoxicosis) in the presence of fixed epicardial coronary obstruction.</li></ul>
+<h3>Diagnosis of NSTEMI — source criteria</h3><div class="key"><b>Clinical presentation:</b> chest discomfort is typically severe and has at least one of the following: occurs at rest (or with minimal exertion) and lasts more than 10 minutes; relatively recent onset (within the prior 2 weeks); or a crescendo pattern (more severe, prolonged or frequent than previous episodes).<br><b>Evidence of myocardial necrosis:</b> abnormal elevation of cardiac biomarkers in a patient with the above clinical features establishes NSTEMI.</div>
+<div class="warning"><b>Scope:</b> No NSTEMI treatment regimen is included, as requested. This section is limited to mechanism, clinical diagnosis and investigations.</div>
+</section>
+
+<section id="clinical"><h2>5. Clinical features of acute coronary syndrome</h2>
+<h3>Symptoms</h3><ul><li><b>Prolonged cardiac pain:</b> heavy pressure, squeezing, burning or difficulty breathing / chest discomfort.</li><li>Often radiates to the left shoulder, neck or arm; it may initially build over a period of minutes.</li><li>Pain may begin with exercise or psychological stress, but ACS commonly occurs without obvious precipitating factors.</li><li>Pain may be absent in patients with prior cardiac disease, prior stroke, age over 75 years and diabetes mellitus; painless MI is described as more common in females than males.</li><li>Severe chest pain lasting more than 20 minutes may indicate MI and usually does not respond to sublingual GTN.</li><li>Other features: anxiety / fear of impending death, nausea and vomiting, breathlessness, collapse or syncope.</li></ul>
+<h3>Body map: pain and associated symptom distribution</h3>
+<div class="visual"><svg class="svg" viewBox="0 0 900 460" role="img" aria-label="Front and back body diagram for acute ischemic chest pain radiation">
+<g stroke="#52665b" stroke-width="3" stroke-linejoin="round">
+<g transform="translate(270 25)"><circle cy="42" r="32" fill="#efd9c8"/><path d="M-27 78 L-72 105 L-95 220 L-68 230 L-48 150 L-43 270 L43 270 L48 150 L68 230 L95 220 L72 105 L27 78Z" fill="#e8ece7"/><path d="M-43 270 L-52 390 L-12 390 L0 280 L12 390 L52 390 L43 270Z" fill="#e8ece7"/><path d="M-29 110 Q0 95 29 110 L32 178 Q0 190 -32 178Z" fill="#d96b5e" fill-opacity=".82" stroke="#a94f47"/><path d="M-27 80 Q0 90 27 80" fill="none" stroke="#d96b5e" stroke-width="7"/><path d="M-70 118 L-92 220 M70 118 L92 220" stroke="#d96b5e" stroke-width="10"/><path d="M-28 180 L0 210 L28 180" fill="#e5b45e" stroke="#b07c32"/></g>
+<g transform="translate(665 25)"><circle cy="42" r="32" fill="#efd9c8"/><path d="M-27 78 L-72 105 L-95 220 L-68 230 L-48 150 L-43 270 L43 270 L48 150 L68 230 L95 220 L72 105 L27 78Z" fill="#e8ece7"/><path d="M-43 270 L-52 390 L-12 390 L0 280 L12 390 L52 390 L43 270Z" fill="#e8ece7"/><path d="M-29 110 Q0 96 29 110 L32 178 Q0 190 -32 178Z" fill="#d96b5e" fill-opacity=".5" stroke="#a94f47"/></g></g>
+<g font-size="16" font-weight="800" fill="#29483d"><text x="270" y="445" text-anchor="middle">ANTERIOR VIEW</text><text x="665" y="445" text-anchor="middle">POSTERIOR VIEW</text></g>
+<g stroke="#b95c54" stroke-width="2.5" fill="none"><path d="M245 105 L120 75 L25 75"/><path d="M270 170 L120 170 L25 170"/><path d="M245 225 L120 275 L25 275"/><path d="M665 165 L790 165 L875 165"/><path d="M340 150 L420 100 L500 100"/></g>
+<g font-size="15" font-weight="750" fill="#7d3e38"><text x="20" y="58">Neck / jaw</text><text x="20" y="153">Central chest</text><text x="20" y="299">Epigastrium</text><text x="780" y="145">Back /</text><text x="780" y="165">interscapular</text><text x="500" y="95">Arm radiation</text><text x="500" y="115">(often left)</text></g></svg><p class="small">Schematic symptom map based on the supplied pages; pain distribution varies and a normal or atypical presentation does not exclude ACS.</p></div>
+<h3>Physical signs</h3><p>Sometimes infarction occurs without any physical signs. The supplied table lists signs and possible causes:</p>
+<div class="tablewrap"><table><thead><tr><th>Cause / mechanism</th><th>Signs listed</th></tr></thead><tbody><tr><td>Tissue damage</td><td>Mild fever.</td></tr><tr><td>Sympathetic activation</td><td>Pallor, sweating and tachycardia.</td></tr><tr><td>Impaired myocardial function</td><td>Hypotension, oliguria, cold peripheries, narrow pulse pressure, raised JVP, third heart sound, soft first heart sound, diffuse apical impulse and basal crepitations.</td></tr><tr><td>Vagal activation</td><td>Vomiting and bradycardia.</td></tr><tr><td>Mechanical complication</td><td>Systolic murmur due to mitral regurgitation / VSD, pericardial friction rub due to pericarditis.</td></tr></tbody></table></div>
+</section>
+
+<section id="investigations"><h2>6. Investigations in ACS</h2>
+<h3>1. ECG</h3><ul><li>12-lead ECG is central to diagnosis and should be done and interpreted within 10 minutes of arrival (as stated in the supplied text).</li><li>Initial ECG may be normal or nondiagnostic in about 30% of cases; repeat ECGs are needed when diagnosis is uncertain or symptoms recur / persist.</li><li><b>STEMI:</b> ST-segment elevation (or new bundle-branch block / true posterior MI pattern as described in source); later R-wave diminution, Q-wave development and T-wave inversion may occur.</li><li><b>NSTEMI and unstable angina:</b> partial occlusion of a major vessel or complete occlusion of a minor vessel may produce ST depression and T-wave changes. If infarction is present, R-wave loss may occur without Q waves.</li></ul>
+<div class="visual"><h3>ACS diagnostic pathway — ECG first, biomarkers next</h3>
+<div class="flow"><div class="node">Clinical features suggest acute coronary syndrome</div><div class="arrow">↓</div><div class="node">History + physical examination + 12-lead ECG (promptly)</div><div class="arrow">↓</div><div class="node decision">ECG pattern and cardiac biomarkers</div><div class="split"></div><div class="branches">
+<div class="branch"><div class="node" style="background:#fae9e5;border-color:#c9786c">ST elevation / new LBBB / true posterior MI pattern</div><div class="arrow">↓</div><div class="node">STEMI pattern</div></div>
+<div class="branch"><div class="node" style="background:#eaf1f7;border-color:#789db7">No ST elevation; ST depression / T inversion or normal ECG</div><div class="arrow">↓</div><div class="node decision">Are cardiac biomarkers elevated?</div><div class="split"></div><div class="branches">
+<div class="branch"><div class="node">Positive → NSTEMI</div></div><div class="branch"><div class="node">Negative → Unstable angina (if clinical ischemia)</div></div>
+</div></div></div>
+<div class="merge"></div><div class="arrow">↓</div><div class="node">Repeat ECG / biomarkers when initial results are nondiagnostic and clinical suspicion persists</div>
+</div>
+<h3>2. Plasma cardiac biomarkers</h3>
+<div class="tablewrap"><table><thead><tr><th>Marker</th><th>Rise after AMI (hours)</th><th>Peak (hours)</th><th>Return to normal (days)</th></tr></thead><tbody>
+<tr><td>Myoglobin</td><td>2–3</td><td>6–12</td><td>1–2</td></tr><tr><td>Cardiac troponin I</td><td>3–8</td><td>12–24</td><td>7–10</td></tr><tr><td>Cardiac troponin T</td><td>3–8</td><td>12–24</td><td>7–10</td></tr><tr><td>Creatine kinase MB</td><td>2–6</td><td>12–24</td><td>2–3</td></tr>
+</tbody></table></div>
+<ul><li><b>Troponins I and T:</b> most sensitive and specific markers in the supplied text; begin to rise at 4–6 hours, peak at 48 hours in one passage, and may remain elevated for 7–10 days.</li><li><b>CK-MB:</b> sensitive but not fully specific; rises in 4–6 hours, peaks around 12 hours and returns to normal within 72 hours.</li><li><b>Myoglobin:</b> early marker; rises within 1–3 hours, peaks around 8–12 hours and normalises in about 24–36 hours.</li><li><b>LDH:</b> starts rising after 24–48 hours, remains elevated for many days and returns to normal in 7–14 days; LDH-1 is described as more sensitive than total LDH.</li><li><b>AST:</b> starts rising about 12 hours after onset and reaches a peak on the first or second day.</li><li><b>Unstable angina:</b> no detectable rise in cardiac biomarkers; initial diagnosis is based on clinical history and ECG.</li></ul>
+<h3>3. Other blood tests</h3><ul><li>Leukocytosis with a peak on the first day.</li><li>ESR may be raised and remain raised for days.</li><li>CRP elevated.</li><li>Heart-type fatty acid-binding protein (H-FABP) may be an early marker (within 2 hours), but the supplied text notes limited diagnostic use.</li></ul>
+<h3>4. Chest X-ray</h3><ul><li>May show pulmonary oedema not evident on clinical examination.</li><li>Heart size is usually normal; cardiomegaly may reflect previous MI or cardiomegaly due to pericardial effusion.</li></ul>
+<h3>5. Echocardiography</h3><p>Useful for assessing ventricular function and detecting complications such as mural thrombus, cardiac rupture, ventricular septal defect, mitral regurgitation and pericardial effusion.</p>
+</section>
+
+<section id="complications"><h2>7. Complications of acute coronary syndrome / myocardial infarction</h2>
+<h3>Mechanism-based overview</h3>
+<div class="flow"><div class="node">Myocardial infarction / myocardial necrosis</div><div class="arrow">↓</div><div class="split"></div><div class="branches">
+<div class="branch"><div class="node" style="background:#eaf1f7;border-color:#789db7">Electrical instability / conduction tissue involvement</div><div class="arrow">↓</div><div class="node">Arrhythmias: AF, VT, VF, bradycardia, AV block</div></div>
+<div class="branch"><div class="node" style="background:#fae9e5;border-color:#c9786c">Pump failure / structural damage</div><div class="arrow">↓</div><div class="node">LV failure, cardiogenic shock, papillary muscle rupture, VSD, free-wall rupture, aneurysm, pericarditis</div></div>
+</div></div>
+<h3>Major complications and source details</h3>
+<div class="tablewrap"><table><thead><tr><th>Complication</th><th>Important features described in supplied material</th></tr></thead><tbody>
+<tr><td>Arrhythmias</td><td>AF, atrial tachycardia, bradycardia, AV block, VF, VT, accelerated idioventricular rhythm and ventricular ectopic beats. VF is described as a major cause of death before hospital arrival.</td></tr>
+<tr><td>Cardiogenic shock</td><td>Causes include arrhythmia, hypovolaemia (e.g. excessive diuresis / vomiting) and extensive myocardial damage. Risk factors listed: older age, hypertension, diabetes, multivessel disease, anterior MI, prior MI / angina, prior HF, STEMI and LBBB.</td></tr>
+<tr><td>Left ventricular failure</td><td>Commonly leads to pulmonary oedema.</td></tr>
+<tr><td>Myocardial rupture</td><td>May occur in fresh infarcted myocardium; most frequent 3–7 days after transmural infarction in supplied text.</td></tr>
+<tr><td>Free-wall rupture</td><td>May cause haemopericardium and cardiac tamponade; usually fatal.</td></tr>
+<tr><td>Ventricular septal rupture</td><td>Acute VSD and left-to-right shunt; sudden haemodynamic deterioration and a loud pansystolic murmur radiating to the right sternal border.</td></tr>
+<tr><td>Papillary muscle rupture</td><td>Acute severe mitral regurgitation, pansystolic murmur and third heart sound.</td></tr>
+<tr><td>Embolism</td><td>Mural thrombus may cause systemic thromboembolism / stroke; venous thrombosis and pulmonary embolism may also occur.</td></tr>
+<tr><td>Ventricular aneurysm</td><td>Late complication of large transmural infarction; affected ventricular wall bulges outward during systole.</td></tr>
+<tr><td>Pericarditis</td><td>Early pericarditis may follow transmural MI, usually on the second or third day. Delayed post-MI (Dressler) syndrome develops 2–10 weeks after infarction with fever, pericarditis and pleurisy.</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="ua"><h2>8. Unstable angina (UA)</h2>
+<div class="callout"><b>Definition:</b> acute myocardial ischemia without myocardial necrosis; cardiac biomarkers are not elevated. The supplied text groups UA with NSTEMI under non-ST-elevation ACS (NSTE-ACS).</div>
+<h3>Mechanism</h3><ul><li>Coronary artery spasm, progression of underlying CAD, or haemorrhage into a nonoccluding atheromatous plaque with subsequent thrombosis and progressive coronary obstruction over hours.</li><li>Unlike NSTEMI, the ischemic event does not produce myocardial necrosis and there is no rise in troponin / CK-MB.</li></ul>
+<h3>Three principal clinical presentations</h3>
+<div class="grid"><div class="card"><h3>Rest angina</h3><p>Angina occurring at rest and prolonged, usually more than 20 minutes.</p></div><div class="card"><h3>New-onset angina</h3><p>New angina of at least CCS class III severity.</p></div><div class="card"><h3>Crescendo angina</h3><p>Previously diagnosed angina that becomes distinctly more frequent, longer in duration or lower in threshold (increase by more than one CCS class to at least class III).</p></div></div>
+<h3>ECG and biomarkers</h3><ul><li>ECG may be normal or show ischemic changes; no ST elevation in the source's description.</li><li>No elevation of cardiac injury markers / biomarkers.</li></ul>
+<div class="key"><b>UA vs NSTEMI — exam differentiator:</b> Both may present with rest pain, new-onset severe angina or crescendo symptoms and may have ST depression / T-wave inversion. <b>Troponin rise / evidence of necrosis = NSTEMI; no biomarker rise = unstable angina.</b></div>
+<h3>Risk categories shown in supplied table</h3>
+<div class="tablewrap"><table><thead><tr><th>Category</th><th>Features in supplied text</th><th>Management listed in supplied table</th></tr></thead><tbody>
+<tr><td>High risk (12–30%)</td><td>Prolonged chest pain (&gt;20 min or ongoing), transient ST changes / sustained ST depression / deep T-wave inversion, abnormal troponin / CK-MB, recurrent ischemia, acute MI in last 4 weeks, haemodynamic compromise.</td><td>Aspirin + heparin / LMWH; GP IIb/IIIa antagonist; early PCI.</td></tr>
+<tr><td>Intermediate risk (4–8%)</td><td>No high-risk features but at least one: ongoing chest pain, crescendo angina, borderline positive troponin I (0.4–2.0), previous intervention, increased baseline risk (e.g. diabetes mellitus, elderly).</td><td>Aspirin + clopidogrel; UFH / LMWH; PCI.</td></tr>
+<tr><td>Low risk (&lt;2%)</td><td>No high- or intermediate-risk features; single episode of exertional chest pain; normal or unchanged ECG; may have previous CAD / risk factors.</td><td>Aspirin; no heparin; observe.</td></tr>
+</tbody></table></div>
+<p class="small">The table is reproduced as source material for exam study; it is not a current bedside risk protocol.</p>
+</section>
+
+<section id="variant"><h2>9. Prinzmetal (variant / vasospastic) angina</h2>
+<div class="callout"><b>Definition:</b> severe ischemic chest pain that usually occurs at rest and is associated with transient ST-segment elevation.</div>
+<h3>Etiology / mechanism</h3><ul><li>Focal spasm of an epicardial coronary artery causes severe transient myocardial ischemia and occasionally infarction.</li><li>The cause is not fully defined in the supplied text; it may relate to hypercontractility of vascular smooth muscle due to adrenergic vasoconstrictors, leukotrienes or serotonin.</li></ul>
+<h3>Clinical features</h3><ul><li>Pain occurs without exertion and usually at rest; more frequent in women (as stated in the source).</li><li>Associations listed: migraine, Raynaud phenomenon and aspirin-induced asthma; younger patients may have a history of cigarette smoking.</li></ul>
+<h3>Investigations</h3><ul><li>Characteristic transient ST-segment elevation on ECG during pain.</li><li>Coronary angiography is the gold standard in the supplied text; focal spasm is commonly accompanied by stenosis within 1 cm of the spasm (most commonly in the right coronary artery).</li><li>Provocation tests listed: hyperventilation, cold-pressor testing, ergometrine or intracoronary acetylcholine challenge may demonstrate focal spasm.</li></ul>
+<h3>Treatment — limited to the source points</h3><ul><li><b>Nitrates and calcium-channel blockers</b> are the main therapeutic agents.</li><li>Aspirin may increase severity of ischemic episodes, possibly by reducing prostacyclin synthesis.</li><li>Response to β-blockers is variable but usually poor; prazosin may be useful.</li><li>Coronary revascularisation may help in patients with discrete, flow-limiting proximal fixed obstructive lesions.</li></ul>
+<div class="visual"><h3>Variant angina: mechanism-to-ECG memory pathway</h3><div class="flow"><div class="node">Focal epicardial coronary artery spasm</div><div class="arrow">↓</div><div class="node">Transient reduction in coronary blood flow</div><div class="arrow">↓</div><div class="node">Myocardial ischemia at rest</div><div class="arrow">↓</div><div class="node" style="background:#fae9e5;border-color:#c9786c">Transient ST-segment elevation during pain</div></div></div>
+<h3>Prognosis points from supplied text</h3><ul><li>Many patients pass through an acute active phase with frequent episodes and cardiac events during the first 6 months after presentation.</li><li>Prognosis is better with no or mild fixed coronary obstruction than with severe fixed obstructive lesions; 5-year survival is stated as approximately 90–95%.</li><li>Nonfatal MI occurs in up to 20% of patients by 5 years. Serious arrhythmias during spontaneous pain episodes are associated with higher risk of sudden cardiac death.</li><li>In many survivors, symptoms and cardiac events tend to diminish over time after the initial 3–6 month period.</li></ul>
+</section>
+
+<section id="quiz"><h2>10. Quick revision MCQs</h2>
+<div class="quiz"><b>1. The key biomarker distinction between unstable angina and NSTEMI is:</b><button onclick="pick(this,false)">A. ST elevation is always present in UA</button><button onclick="pick(this,true)">B. Biomarker rise / myocardial necrosis occurs in NSTEMI, not UA</button><button onclick="pick(this,false)">C. Both always have normal troponin</button><div class="feedback"></div></div>
+<div class="quiz"><b>2. STEMI is classically associated with:</b><button onclick="pick(this,true)">A. Acute occlusive thrombus at plaque rupture</button><button onclick="pick(this,false)">B. Stable fibrous cap without thrombus</button><button onclick="pick(this,false)">C. Ischemia without necrosis</button><div class="feedback"></div></div>
+<div class="quiz"><b>3. The characteristic ECG finding during Prinzmetal angina pain is:</b><button onclick="pick(this,false)">A. Persistent Q waves only</button><button onclick="pick(this,true)">B. Transient ST-segment elevation</button><button onclick="pick(this,false)">C. Always a normal ECG</button><div class="feedback"></div></div>
+<div class="quiz"><b>4. A biomarker that returns to normal relatively early (about 2–3 days) is:</b><button onclick="pick(this,true)">A. CK-MB</button><button onclick="pick(this,false)">B. Troponin T</button><button onclick="pick(this,false)">C. LDH</button><div class="feedback"></div></div>
+<div class="quiz"><b>5. A mechanical complication associated with acute severe MR after MI is:</b><button onclick="pick(this,true)">A. Papillary muscle rupture</button><button onclick="pick(this,false)">B. Dressler syndrome</button><button onclick="pick(this,false)">C. Ventricular ectopic beat</button><div class="feedback"></div></div>
+</section>
+</main><footer>MBBS Interactive Library · Medicine · Acute Coronary Syndromes</footer>
+<script>function pick(btn,ok){const q=btn.parentElement;q.querySelectorAll('button').forEach(b=>{b.disabled=true;b.style.opacity='.72'});const f=q.querySelector('.feedback');f.textContent=ok?'Correct.':'Not quite. Revisit the relevant section and identify the defining feature.';f.style.color=ok?'#24623e':'#a33f38';btn.style.background=ok?'#eaf2e7':'#fff0ed';btn.style.borderColor=ok?'#3b8b59':'#b95c54'}</script>
+</body></html>
