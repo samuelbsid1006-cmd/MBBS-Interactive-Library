@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173d35">
+<title>Ischemic Heart Disease: Angina & Chronic Stable Angina</title>
+<style>
+:root{--green:#173d35;--green2:#28594b;--gold:#c49a4a;--ink:#202a32;--muted:#66736d;--bg:#f3f1e9;--paper:#fffefa;--line:#d9dfd8;--blue:#eaf1f7;--blueb:#8eabc0;--rose:#f8e9e5;--roseb:#c77c70;--mint:#eaf2e7;--amber:#fff3d9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.62 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(125deg,#14372f,#28584a);color:white;padding:40px 20px 32px;border-bottom:4px solid var(--gold)}.wrap{max-width:1180px;margin:auto;padding:0 20px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;color:#c8d9cf;font-weight:800}h1{font-size:clamp(2rem,5vw,3.15rem);line-height:1.12;margin:10px 0}header p{color:#e0ebe4;max-width:880px;margin:0}
+nav{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 3px 12px #172b2410;overflow-x:auto}.nav{max-width:1180px;margin:auto;display:flex;gap:3px;padding:8px 16px;white-space:nowrap}nav a{text-decoration:none;color:#315448;font-size:.84rem;font-weight:750;padding:9px 11px;border-radius:8px}nav a:hover{background:#edf3ee}
+main{max-width:1180px;margin:24px auto 60px;padding:0 20px}section{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px;margin:18px 0;box-shadow:0 4px 16px #1d302708;scroll-margin-top:76px}h2{font-size:1.42rem;color:var(--green);margin:0 0 15px;padding-bottom:9px;border-bottom:2px solid #dce5dd}h3{font-size:1.08rem;color:#2c5143;margin:20px 0 7px}h4{font-size:.97rem;color:#36594b;margin:13px 0 5px}p{margin:7px 0}ul,ol{padding-left:22px;margin:7px 0 12px}li{margin:4px 0}
+.callout{background:#f8f3e8;border-left:4px solid var(--gold);padding:13px 16px;border-radius:0 9px 9px 0;margin:13px 0}.key{background:var(--mint);border:1px solid #cbdcc8;border-radius:10px;padding:13px 16px;margin:13px 0}.warning{background:#fff0ed;border:1px solid #f0d1cc;border-radius:10px;padding:13px 16px;margin:13px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{background:#f7f8f4;border:1px solid var(--line);border-radius:10px;padding:14px}.card h3{margin:0 0 5px}.small{font-size:.85rem;color:var(--muted)}
+.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.9rem}th{background:#21483d;color:#fff;text-align:left}td,th{border:1px solid #d5ddd7;padding:8px 10px;vertical-align:top}tr:nth-child(even) td{background:#f6f7f2}
+.visual{background:#f8faf7;border:1px solid #d5dfd7;border-radius:12px;padding:16px;margin:14px 0}.visual h3{margin:0 0 8px}.svg{width:100%;height:auto;display:block;max-width:950px;margin:8px auto}.legend{display:flex;gap:7px;flex-wrap:wrap}.legend span{font-size:.78rem;background:#e8eee9;color:#315447;border-radius:20px;padding:4px 9px;font-weight:700}
+.flow{display:flex;flex-direction:column;align-items:center;gap:8px;max-width:980px;margin:18px auto}.node{width:100%;max-width:760px;text-align:center;border:1.5px solid #a9c2b1;background:#edf4ee;border-radius:10px;padding:11px 14px;font-weight:700;line-height:1.4}.node.decision{max-width:680px;background:var(--amber);border:2px solid #d6b66d}.arrow{font-size:1.25rem;line-height:1;color:#b28b3e;font-weight:900}.split{width:78%;height:22px;border-top:2px solid #b28b3e;border-left:2px solid #b28b3e;border-right:2px solid #b28b3e}.branches{display:grid;grid-template-columns:1fr 1fr;gap:20px;width:100%}.branch{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0}.branch .node{height:100%}.merge{height:22px;width:78%;border-left:2px solid #b28b3e;border-right:2px solid #b28b3e;border-bottom:2px solid #b28b3e}
+.quiz{border:1px solid var(--line);border-radius:10px;padding:14px;margin:12px 0}.quiz button{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 11px;border:1px solid #d5ddd7;border-radius:8px;background:#f8faf7;color:var(--ink);cursor:pointer}.quiz button:hover{background:#eaf2e7}.feedback{font-weight:750;min-height:22px;margin-top:6px}
+footer{text-align:center;color:#738078;font-size:.82rem;padding:22px;border-top:1px solid var(--line)}
+@media(max-width:680px){section{padding:16px}.branches{grid-template-columns:1fr;gap:14px}.split,.merge{display:none}table{font-size:.82rem}td,th{padding:7px}.visual{padding:11px}header{padding:30px 0 25px}}
+</style>\n<style> .tablewrap td .cell-list{margin:0;padding-left:1.15rem;display:grid;gap:.22rem;text-align:left}.tablewrap td .cell-list li{line-height:1.35;margin:0}</style>\n</head>
+<body>
+<header><div class="wrap"><div class="eyebrow">MBBS Interactive Library · Medicine · Cardiology</div><h1>Ischemic Heart Disease</h1><p>Angina pectoris and chronic stable angina — focused study of definition, etiology, risk factors, atherosclerotic pathogenesis, clinical features and investigations, with a concise treatment overview.</p></div></header>
+<nav><div class="nav">
+<a href="#overview">IHD overview</a><a href="#risk">Risk factors</a><a href="#pathogenesis">Pathogenesis</a><a href="#angina">Angina</a><a href="#stable">Stable angina</a><a href="#features">Clinical features</a><a href="#investigations">Investigations</a><a href="#management">Treatment</a><a href="#quiz">MCQs</a>
+</div></nav>
+<main>
+<section id="overview"><h2>1. Ischemic heart disease (IHD): definition and etiology</h2>
+<div class="callout"><b>Definition:</b> IHD is a group of heart diseases in which there is an imbalance between myocardial blood supply and its oxygen demand. The supplied text describes IHD as the leading cause of death in both males and females.</div>
+<h3>Etiology</h3>
+<ul><li><b>Coronary arterial occlusion</b> is the main cause of myocardial ischemia.</li><li><b>Coronary atherosclerosis and its complications</b> narrow one or more epicardial coronary arteries and decrease coronary blood flow; the supplied text attributes about 90% of cases to this mechanism. IHD is therefore also called coronary artery disease (CAD) or coronary heart disease.</li><li><b>Other causes:</b> emboli, vasculitis, coronary vasospasm, hematologic disorders such as sickle cell disease, and reduced availability of blood or oxygen (e.g. lowered systemic blood pressure in shock).</li></ul>
+<h3>Nonatherosclerotic causes of acute coronary syndrome (ACS) listed in the supplied text</h3>
+<div class="grid">
+<div class="card"><h3>SCAD</h3><p>Spontaneous coronary artery dissection; associations listed include fibromuscular dysplasia, peripartum status, extreme emotion or exercise, and connective-tissue disorders (Marfan, Ehlers–Danlos and Loeys–Dietz syndromes).</p></div>
+<div class="card"><h3>Coronary embolism</h3><p>Direct, paradoxical or iatrogenic.</p></div>
+<div class="card"><h3>Vasospasm</h3><p>At epicardial or microvascular level.</p></div>
+<div class="card"><h3>Other causes</h3><p>Myocardial bridging and stress-induced cardiomyopathy / Takotsubo syndrome.</p></div>
+</div>
+</section>
+
+<section id="risk"><h2>2. Epidemiology and risk factors</h2>
+<h3>Epidemiology points from the supplied text</h3>
+<ul><li>Genetic factors, high-fat and energy-rich diet, smoking and sedentary lifestyle are associated with IHD.</li><li>Urbanisation and adoption of energy-rich Western dietary patterns in emerging economies are associated with increasing risk factors and IHD prevalence.</li><li>South Asian populations, particularly men in India and the Middle East, are described as particularly affected.</li></ul>
+<h3>Classification of risk factors</h3>
+<div class="tablewrap"><table><thead><tr><th>Category</th><th>Risk factors in the supplied material</th></tr></thead><tbody>
+<tr><td><b>Modifiable major</b></td><td>Hyperlipidemia, hypertension, cigarette smoking and diabetes mellitus.</td></tr>
+<tr><td><b>Nonmodifiable</b></td><td>Increasing age (men ≥45 years; women ≥55 years, as stated in the supplied box), male gender, family history and genetic abnormalities (e.g. familial hypercholesterolemia).</td></tr>
+<tr><td><b>Additional</b></td><td>Inflammation, raised CRP, hyperhomocysteinemia, metabolic syndrome, lipoprotein(a), raised procoagulant levels, inadequate physical activity, stressful lifestyle, obesity and alcohol.</td></tr>
+</tbody></table></div>
+<div class="visual"><h3>Risk-factor memory map</h3><div class="grid">
+<div class="card" style="background:#eaf2e7"><h3>MODIFIABLE</h3><p>Lipids · BP · Smoking · Diabetes</p></div>
+<div class="card" style="background:#eaf1f7"><h3>NONMODIFIABLE</h3><p>Age · Male sex · Family history · Genetics</p></div>
+<div class="card" style="background:#fff3d9"><h3>ADDITIONAL</h3><p>Inflammation / CRP · Lp(a) · Metabolic syndrome · Obesity · Inactivity · Stress · Alcohol</p></div>
+</div></div>
+</section>
+
+<section id="pathogenesis"><h2>3. Pathogenesis of atherosclerosis and coronary plaque complications</h2>
+<p>Atherosclerosis is a progressive inflammatory disorder of arteries characterised by focal lipid deposits in the intima. It may remain clinically silent until the lesion reduces tissue perfusion or plaque disruption causes thrombosis or distal embolisation.</p>
+<h3>Sequence of early atherosclerosis</h3>
+<div class="flow">
+<div class="node">Endothelial injury and dysfunction</div><div class="arrow">↓</div>
+<div class="node">Leukocyte (mainly monocyte) adhesion + increased vascular permeability + platelet adhesion</div><div class="arrow">↓</div>
+<div class="node">LDL moves across endothelium into the intima</div><div class="arrow">↓</div>
+<div class="node">Macrophages engulf lipid → foam cells; smooth-muscle cells migrate and proliferate in the intima</div><div class="arrow">↓</div>
+<div class="node">Intracellular and extracellular lipid accumulation → atheromatous plaque</div>
+</div>
+<h3>Visual sequence: normal artery → plaque → disruption → thrombus</h3>
+<div class="visual">
+<svg class="svg" viewBox="0 0 1000 330" role="img" aria-label="Five-stage schematic of coronary atherosclerosis and thrombosis">
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#b28b3e" stroke-width="1.5"/></marker></defs>
+<g transform="translate(100 130)"><circle r="76" fill="#d8d4e8" stroke="#857ca9" stroke-width="2"/><circle r="61" fill="#d9a66d"/><circle r="48" fill="#f6f0e6"/><circle r="39" fill="#fffefa"/><text y="105" text-anchor="middle" font-size="17" font-weight="800" fill="#29483d">A. Normal</text><text y="126" text-anchor="middle" font-size="13" fill="#64736c">Open lumen</text></g>
+<path d="M185 130 H265" stroke="#b28b3e" stroke-width="3" marker-end="url(#arr)"/>
+<g transform="translate(350 130)"><circle r="76" fill="#d8d4e8" stroke="#857ca9" stroke-width="2"/><circle r="61" fill="#d9a66d"/><circle r="48" fill="#f6f0e6"/><path d="M-35 -20 Q-15 -48 20 -35 Q43 -20 40 12 Q12 35 -26 20 Q-45 2 -35 -20" fill="#d69b45" stroke="#a96d25" stroke-width="2"/><circle cx="-7" cy="-8" r="7" fill="#f2d07a"/><circle cx="12" cy="7" r="6" fill="#f2d07a"/><text y="105" text-anchor="middle" font-size="17" font-weight="800" fill="#29483d">B. Atheroma</text><text y="126" text-anchor="middle" font-size="13" fill="#64736c">Lipid plaque</text></g>
+<path d="M435 130 H515" stroke="#b28b3e" stroke-width="3" marker-end="url(#arr)"/>
+<g transform="translate(600 130)"><circle r="76" fill="#d8d4e8" stroke="#857ca9" stroke-width="2"/><circle r="61" fill="#d9a66d"/><circle r="48" fill="#f6f0e6"/><path d="M-35 -20 Q-15 -48 20 -35 Q43 -20 40 12 Q12 35 -26 20 Q-45 2 -35 -20" fill="#d69b45" stroke="#a96d25" stroke-width="2"/><path d="M-3 -38 l10 15 -8 9 17 10 -13 8" fill="none" stroke="#b54e45" stroke-width="5"/><text y="105" text-anchor="middle" font-size="17" font-weight="800" fill="#29483d">C. Disruption</text><text y="126" text-anchor="middle" font-size="13" fill="#64736c">Rupture / erosion</text></g>
+<path d="M685 130 H765" stroke="#b28b3e" stroke-width="3" marker-end="url(#arr)"/>
+<g transform="translate(850 130)"><circle r="76" fill="#d8d4e8" stroke="#857ca9" stroke-width="2"/><circle r="61" fill="#d9a66d"/><circle r="48" fill="#f6f0e6"/><path d="M-35 -20 Q-15 -48 20 -35 Q43 -20 40 12 Q12 35 -26 20 Q-45 2 -35 -20" fill="#d69b45"/><path d="M-18 -27 Q4 -44 24 -20 Q36 0 17 17 Q-4 25 -21 8 Q-33 -7 -18 -27" fill="#b94f47" stroke="#87352f" stroke-width="2"/><g fill="#f4d7a4"><circle cx="-10" cy="-10" r="5"/><circle cx="7" cy="-18" r="5"/><circle cx="17" cy="-2" r="5"/><circle cx="-2" cy="8" r="5"/></g><text y="105" text-anchor="middle" font-size="17" font-weight="800" fill="#29483d">D. Thrombus</text><text y="126" text-anchor="middle" font-size="13" fill="#64736c">Lumen occlusion</text></g>
+</svg><div class="legend"><span>Outer wall: vessel layers (schematic)</span><span>Gold: atheromatous lipid plaque</span><span>Red: disrupted surface / thrombus</span></div>
+<p class="small">Schematic teaching illustration; not to scale and not intended as histological anatomy.</p>
+</div>
+<h3>Structure of an atheromatous plaque</h3>
+<ul><li><b>Superficial fibrous cap:</b> fibrous tissue synthesised by smooth-muscle cells around the lipid core.</li><li><b>Lipid-rich necrotic core:</b> lipid-laden foam cells that have undergone apoptosis.</li><li><b>Shoulder region.</b></li></ul>
+<div class="grid">
+<div class="card"><h3>Stable plaque</h3><p>Thick, dense collagenous fibrous cap; minimal inflammation; negligible underlying necrotic core; less likely to rupture.</p></div>
+<div class="card"><h3>Vulnerable / high-risk plaque</h3><p>Large lipid-rich core with many foam cells; thin fibrous cap with fewer smooth-muscle cells; increased inflammatory cells (macrophages and T lymphocytes); more likely to rupture.</p></div>
+</div>
+<h3>Complications of atheromatous plaque</h3>
+<div class="tablewrap"><table><thead><tr><th>Complication</th><th>Mechanism / consequence described in the source</th></tr></thead><tbody>
+<tr><td>Rupture, ulceration or erosion</td><td>Disruption of plaque surface exposes thrombogenic subendothelial collagen.</td></tr>
+<tr><td>Haemorrhage into plaque</td><td>May follow fibrous-cap rupture or rupture of thin-walled neovessels.</td></tr>
+<tr><td>Thrombosis and embolism</td><td>Platelet/thrombus formation can partially or completely occlude lumen; thrombus may organise or fragment into thromboemboli.</td></tr>
+<tr><td>Atheroembolism</td><td>Plaque rupture releases atherosclerotic debris into bloodstream.</td></tr>
+<tr><td>Aneurysm formation</td><td>Underlying media and elastic tissue weaken, causing dilatation that may rupture.</td></tr>
+<tr><td>Calcification</td><td>Dystrophic calcification may occur in the central necrotic area.</td></tr>
+</tbody></table></div>
+<div class="key"><b>Pathogenesis in one line:</b> Endothelial dysfunction → LDL entry and foam cells → plaque → plaque rupture / erosion → platelet adhesion and aggregation → thrombus → reduced or occluded coronary flow → myocardial ischemia.</div>
+</section>
+
+<section id="angina"><h2>4. Angina pectoris: definition, causes and precipitating factors</h2>
+<div class="callout"><b>Definition:</b> Angina pectoris is a clinical syndrome presenting with paroxysmal and recurrent attacks of substernal or precordial chest discomfort due to transient myocardial ischemia, which falls short of inducing myocardial-cell necrosis.</div>
+<h3>Causes of transient myocardial ischemia</h3>
+<ul><li>Obstruction of coronary flow by atherosclerosis.</li><li>Coronary arterial spasm.</li><li>Thrombosis of a coronary artery.</li><li>Other causes listed: embolus, coronary ostial stenosis and coronary arteritis (e.g. in SLE).</li></ul>
+<h3>Precipitating factors: oxygen demand versus oxygen supply</h3>
+<div class="tablewrap"><table><thead><tr><th>Increase myocardial oxygen demand / cardiac work</th><th>Decrease oxygen supply / coronary blood flow</th></tr></thead><tbody>
+<tr><td>Exercise and tachycardia</td><td>Decreased oxygenation due to anaemia or reduced oxygen saturation</td></tr>
+<tr><td>Hypertension, anaemia and pregnancy</td><td>Reduced duration of diastole (coronary flow occurs mainly during diastole)</td></tr>
+<tr><td>Left ventricular hypertrophy</td><td>Reduced coronary perfusion pressure</td></tr>
+<tr><td>Emotional stress, hyperthyroidism and arrhythmias</td><td>Reduced coronary blood flow / perfusion</td></tr>
+<tr><td>Aortic stenosis or regurgitation</td><td>—</td></tr>
+</tbody></table></div>
+<div class="visual"><h3>Supply–demand imbalance: visual memory aid</h3>
+<div class="grid"><div class="card" style="background:#f8e9e5"><h3>DEMAND ↑</h3><p>Exercise · Tachycardia · Hypertension · LVH · Emotion · Hyperthyroidism · Arrhythmias</p></div><div class="card" style="background:#eaf1f7"><h3>SUPPLY ↓</h3><p>Anaemia / low saturation · Shorter diastole · Reduced coronary perfusion pressure / flow</p></div></div>
+<div style="text-align:center;font-size:1.5rem;color:#b28b3e;font-weight:900">↓ + ↓</div><div class="node decision" style="margin:auto">Myocardial oxygen supply–demand mismatch → transient ischemia → angina</div></div>
+</section>
+
+<section id="stable"><h2>5. Chronic stable angina: pathogenesis and types</h2>
+<h3>Pathogenesis of stable angina</h3>
+<ul><li>Coronary autoregulation is modified by coronary atherosclerosis, left ventricular hypertrophy, and alterations in autonomic nerve and endothelial function.</li><li>Coronary atherosclerosis reduces coronary arterial lumen. During exertion or excitement, coronary perfusion cannot increase sufficiently to match the increased myocardial oxygen demand.</li><li>The supplied text describes stable angina as transient myocardial ischemia associated with a fixed reduction of at least 70% in coronary artery diameter.</li><li>Inability to increase oxygen extraction or coronary blood flow, together with increased myocardial demand, leads to angina.</li></ul>
+<div class="flow">
+<div class="node">Fixed coronary atherosclerotic narrowing</div><div class="arrow">↓</div>
+<div class="node">Limited ability to increase coronary perfusion when demand rises</div><div class="arrow">↓</div>
+<div class="node decision">Exertion / excitement → myocardial oxygen demand increases</div><div class="arrow">↓</div>
+<div class="node">Supply cannot rise sufficiently to meet demand</div><div class="arrow">↓</div>
+<div class="node">Transient myocardial ischemia without myocardial-cell necrosis → stable angina</div>
+</div>
+<h3>Types of angina mentioned in the supplied material</h3>
+<div class="tablewrap"><table><thead><tr><th>Type</th><th>Key description</th></tr></thead><tbody>
+<tr><td><b>Stable / exertional</b></td><td>Predictable episodes with exertion or precipitating factors; relieved by rest or sublingual GTN.</td></tr>
+<tr><td><b>Unstable</b></td><td>Listed as a type of angina; detailed ACS discussion is outside the supplied stable-angina focus.</td></tr>
+<tr><td><b>Refractory</b></td><td>Severe coronary disease in which revascularisation is not possible and symptoms are not controlled by medical therapy.</td></tr>
+<tr><td><b>Variant (Prinzmetal / vasospastic)</b></td><td>Usually occurs at rest due to coronary spasm; transient ST-segment elevation during pain; calcium-channel blockers are used in the supplied text.</td></tr>
+<tr><td><b>Microvascular (cardiac syndrome X)</b></td><td>Angina-like pain, positive exercise test and angiographically normal coronary arteries; described as more common in women and associated with metabolic syndrome.</td></tr>
+<tr><td><b>Angina decubitus</b></td><td>Pain while lying flat; increased LV end-diastolic volume and myocardial wall tension increase oxygen demand.</td></tr>
+<tr><td><b>Nocturnal angina</b></td><td>Described in the supplied text in association with aortic regurgitation; nocturnal episodes with dyspnoea, palpitations, sweating and wide pulse pressure.</td></tr>
+</tbody></table></div>
+<h3>Other terms in the supplied text</h3>
+<ul><li><b>Status anginosus:</b> frequent, recurrent, sustained angina refractory to usual treatment.</li><li><b>Walk-through angina:</b> angina with effort that gradually disappears during sustained activity.</li><li><b>Second-wind / warm-up angina:</b> brief rest after an initial attack markedly improves the threshold free from angina.</li><li><b>Caudal angina:</b> referred angina symptoms in scalp or head.</li><li><b>Angina equivalents:</b> ischemic symptoms other than chest pain, e.g. dyspnoea, diaphoresis, fatigue or light-headedness.</li><li><b>Silent angina:</b> objective manifestations of ischemia without symptoms.</li></ul>
+</section>
+
+<section id="features"><h2>6. Clinical features of chronic stable angina</h2>
+<h3>Classical / stable / exertional angina: three defining features</h3>
+<div class="grid">
+<div class="card"><h3>1. Character and site</h3><p>Constricting, squeezing, tightening, heaviness or aching discomfort in the front of the chest; usually lasts 2–5 minutes.</p></div>
+<div class="card"><h3>2. Precipitation</h3><p>Brought on by physical exertion, after meals, cold or windy weather, anger or emotional excitement.</p></div>
+<div class="card"><h3>3. Relief</h3><p>Usually relieved within minutes by rest or sublingual glyceryl trinitrate (GTN). Pain seldom lasts more than 20 minutes.</p></div>
+</div>
+<p>Pain may radiate to the left arm, neck/throat, jaw/chin, and less commonly to the right arm, back or epigastrium. Levine’s sign may be positive (clenched fist held over the chest).</p>
+<h3>Body map: common distribution of ischemic chest discomfort</h3>
+<div class="visual"><svg class="svg" viewBox="0 0 900 460" role="img" aria-label="Front and back body map showing central chest pain and common radiation to arm, neck, jaw, back and epigastrium">
+<g stroke="#52665b" stroke-width="3" stroke-linejoin="round">
+<g transform="translate(270 25)"><circle cy="42" r="32" fill="#efd9c8"/><path d="M-27 78 L-72 105 L-95 220 L-68 230 L-48 150 L-43 270 L43 270 L48 150 L68 230 L95 220 L72 105 L27 78Z" fill="#e8ece7"/><path d="M-43 270 L-52 390 L-12 390 L0 280 L12 390 L52 390 L43 270Z" fill="#e8ece7"/><path d="M-29 110 Q0 95 29 110 L32 178 Q0 190 -32 178Z" fill="#d96b5e" fill-opacity=".82" stroke="#a94f47"/><path d="M-27 80 Q0 90 27 80" fill="none" stroke="#d96b5e" stroke-width="7"/><path d="M-70 118 L-92 220 M70 118 L92 220" stroke="#d96b5e" stroke-width="10"/><path d="M-28 180 L0 210 L28 180" fill="#e5b45e" stroke="#b07c32"/></g>
+<g transform="translate(665 25)"><circle cy="42" r="32" fill="#efd9c8"/><path d="M-27 78 L-72 105 L-95 220 L-68 230 L-48 150 L-43 270 L43 270 L48 150 L68 230 L95 220 L72 105 L27 78Z" fill="#e8ece7"/><path d="M-43 270 L-52 390 L-12 390 L0 280 L12 390 L52 390 L43 270Z" fill="#e8ece7"/><path d="M-29 110 Q0 96 29 110 L32 178 Q0 190 -32 178Z" fill="#d96b5e" fill-opacity=".5" stroke="#a94f47"/></g></g>
+<g font-size="16" font-weight="800" fill="#29483d"><text x="270" y="445" text-anchor="middle">ANTERIOR VIEW</text><text x="665" y="445" text-anchor="middle">POSTERIOR VIEW</text></g>
+<g stroke="#b95c54" stroke-width="2.5" fill="none"><path d="M245 105 L120 75 L25 75"/><path d="M270 170 L120 170 L25 170"/><path d="M245 225 L120 275 L25 275"/><path d="M665 165 L790 165 L875 165"/><path d="M340 150 L420 100 L500 100"/></g>
+<g font-size="15" font-weight="750" fill="#7d3e38"><text x="20" y="58">Neck / jaw</text><text x="20" y="153">Central chest</text><text x="20" y="299">Epigastrium</text><text x="780" y="145">Back /</text><text x="780" y="165">interscapular</text><text x="500" y="95">Arm radiation</text><text x="500" y="115">(often left)</text></g></svg><div class="legend"><span>Red: common chest / radiation regions</span><span>Gold: epigastric region</span></div><p class="small">Schematic symptom map based on the supplied description; it is not a diagnostic map and does not imply every patient has all radiation sites.</p></div>
+<h3>Typical, atypical and nonanginal chest pain</h3>
+<div class="visual">
+<svg class="svg" viewBox="0 0 900 430" role="img" aria-label="Three-circle Venn-style diagram showing typical angina has all three features, atypical has two, and nonanginal pain has one or none">
+<circle cx="290" cy="190" r="165" fill="#dce9f2" fill-opacity=".82" stroke="#668da6" stroke-width="4"/><circle cx="610" cy="190" r="165" fill="#f7e5d5" fill-opacity=".82" stroke="#bd8b53" stroke-width="4"/><circle cx="450" cy="285" r="135" fill="#e4efdf" fill-opacity=".88" stroke="#6e9878" stroke-width="4"/>
+<g font-size="19" font-weight="800" text-anchor="middle"><text x="245" y="100" fill="#31536b">1. TYPICAL</text><text x="245" y="126" fill="#31536b">CHEST DISCOMFORT</text><text x="655" y="100" fill="#80552d">2. PRECIPITATED BY</text><text x="655" y="126" fill="#80552d">EXERTION / EMOTION</text><text x="450" y="380" fill="#315d3f">3. RELIEVED BY REST / GTN</text></g>
+<g font-size="15" text-anchor="middle" fill="#29483d"><text x="245" y="158">Retrosternal</text><text x="245" y="180">pressure / tightness</text><text x="245" y="202">± radiation</text><text x="655" y="158">Walking / stairs</text><text x="655" y="180">cold / meals / stress</text><text x="450" y="315">Usually within minutes</text><text x="450" y="337">of stopping / GTN</text></g>
+<rect x="360" y="205" width="180" height="66" rx="12" fill="#fffefa" stroke="#718478" stroke-width="2"/><text x="450" y="231" text-anchor="middle" font-size="17" font-weight="900" fill="#29483d">ALL THREE</text><text x="450" y="253" text-anchor="middle" font-size="17" font-weight="900" fill="#29483d">= TYPICAL ANGINA</text></svg>
+<div class="grid"><div class="card"><h3>Typical angina</h3><p>All 3 characteristic features.</p></div><div class="card"><h3>Atypical angina</h3><p>2 of the 3 features.</p></div><div class="card"><h3>Nonanginal chest pain</h3><p>1 or none of the 3 features.</p></div></div>
+</div>
+<h3>Other clinical features and examination</h3>
+<ul><li>Many patients may have silent episodes without symptoms.</li><li>Physical examination is usually normal between attacks. During an episode, a third or fourth heart sound, dyskinetic apex, mitral regurgitation or pulmonary oedema may occasionally be detected.</li><li>Examine for hyperlipidaemia (xanthelasma, tendon / tuberous xanthoma), valve disease (particularly aortic stenosis), hypertension, diabetes, LV dysfunction, carotid bruits, peripheral vascular disease, anaemia, thyrotoxicosis and obesity.</li></ul>
+<h3>CCS functional classification of angina</h3>
+<div class="tablewrap"><table><thead><tr><th>Class</th><th>Functional limitation</th></tr></thead><tbody>
+<tr><td>I</td><td>Ordinary physical activity does not cause angina; symptoms with strenuous, rapid or prolonged exertion.</td></tr>
+<tr><td>II</td><td>Slight limitation of ordinary activity; angina with rapid walking / stair climbing, after meals, in cold or wind, emotional stress, or soon after awakening. Walking more than two blocks or climbing more than one flight at a normal pace is possible.</td></tr>
+<tr><td>III</td><td>Marked limitation; angina with walking less than two blocks or climbing less than one flight of stairs.</td></tr>
+<tr><td>IV</td><td>Any physical activity brings on angina; angina may occur at rest.</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="investigations"><h2>7. Investigations of suspected angina</h2>
+<h3>1. Electrocardiography (ECG)</h3>
+<ul><li>Resting ECG and ECG between attacks are normal in most patients, even in severe coronary artery disease.</li><li>May show evidence of previous MI or T-wave flattening / inversion in some leads.</li><li>Most convincing ECG evidence of myocardial ischemia in the supplied text: reversible ST-segment depression or elevation, with or without T-wave inversion, during pain (spontaneous or induced by exercise).</li></ul>
+<h3>2. Exercise ECG / exercise tolerance test (ETT)</h3>
+<ul><li>Usually performed on a treadmill or bicycle ergometer, recording ECG before, during and after exercise; monitor ECG, BP and general condition.</li><li>Planar or down-sloping ST depression of 1 mm or more indicates ischemia; up-sloping ST depression is less specific.</li><li>Useful for assessing severity and identifying high-risk individuals (e.g. ischemia at low workload, poor effort tolerance, post-infarct angina, suspected left-main / three-vessel disease or poor LV function).</li><li>False-positive results may occur with digoxin, LVH, bundle-branch block or WPW; accuracy is described as lower in women. Inability to achieve adequate exercise makes the test inconclusive rather than negative.</li></ul>
+<div class="tablewrap"><table><thead><tr><th>Absolute contraindications listed</th><th>Relative contraindications listed</th></tr></thead><tbody><tr><td><ul class="cell-list"><li>Acute MI (within 2 days)</li><li>High-risk unstable angina</li><li>Uncontrolled symptomatic arrhythmias causing symptoms / haemodynamic compromise</li><li>Symptomatic severe aortic stenosis</li><li>Uncontrolled symptomatic heart failure</li><li>Acute pulmonary embolism / pulmonary infarction</li><li>Acute pericarditis or myocarditis</li><li>Acute aortic dissection</li></ul></td><td><ul class="cell-list"><li>Left-main coronary stenosis</li><li>Moderate stenotic valvular disease</li><li>Electrolyte abnormalities</li><li>Severe arterial hypertension</li><li>Bradyarrhythmias / tachyarrhythmias</li><li>Hypertrophic cardiomyopathy or other outflow obstruction</li><li>Inability to exercise adequately due to mental / physical impairment</li><li>High-degree AV block</li></ul></td></tr></tbody></table></div>
+<h4>Indications for terminating exercise testing (source box)</h4>
+<ul><li>Drop in systolic BP of more than 10 mmHg from baseline despite increased workload, with other evidence of ischemia.</li><li>Moderate to severe angina; increasing nervous-system symptoms (ataxia, dizziness or near-syncope); poor perfusion (cyanosis or pallor); sustained ventricular tachycardia; or ST elevation greater than 1 mm in leads without diagnostic Q waves (other than V1 or aVR).</li></ul>
+<h3>3. Other stress tests</h3>
+<ul><li><b>Myocardial perfusion scanning:</b> radioactive isotope imaging at rest and stress. A defect during stress but not at rest indicates reversible ischemia; a persistent defect in both phases usually indicates previous MI.</li><li><b>Stress echocardiography:</b> ischemic segments show reversible contractility defects during exercise or pharmacological stress; infarcted regions do not contract at rest or during stress.</li></ul>
+<h3>4. Coronary arteriography / angiography</h3>
+<p>Provides detailed anatomical information about extent and nature of CAD; generally performed when PCI or CABG is being considered.</p>
+<div class="tablewrap"><table><thead><tr><th>Indications listed in the supplied text</th></tr></thead><tbody><tr><td><ul class="cell-list"><li>Strongly positive stress test</li><li>Indeterminate stress test with clinical IHD</li><li>Strong suspicion of left-main or three-vessel disease</li><li>Survived cardiac arrest with known / possible angina</li><li>Planned revascularisation</li><li>Inability to perform noninvasive tests</li><li>Noninvasive tests fail to establish cause of atypical chest pain</li><li>Previous revascularisation</li><li>Heart failure</li><li>Suspected nonatherosclerotic ischemia (e.g. coronary anomaly)</li><li>Chronic stable angina severely symptomatic despite medical therapy</li></ul></td></tr></tbody></table></div>
+<h3>5. Newer modalities and laboratory tests</h3>
+<ul><li><b>Newer modalities:</b> CT coronary angiography (CTCA), intravascular ultrasound, MR coronary angiography and PET (myocardial viability assessed using glucose metabolism).</li><li><b>Laboratory tests:</b> fasting lipid profile; fasting glucose and/or HbA1c (OGTT if both inconclusive); CBC and haematocrit; creatinine with estimated GFR; troponin T or I if ACS is suspected; thyroid function tests; and liver function tests early after starting statin therapy.</li></ul>
+<div class="flow">
+<div class="node">Suspected stable angina from history and clinical assessment</div><div class="arrow">↓</div>
+<div class="node decision">Choose investigation according to clinical question and ability to exercise</div><div class="split"></div>
+<div class="branches">
+<div class="branch"><div class="node" style="background:#eaf1f7;border-color:#8eabc0">Able to exercise; ECG interpretable</div><div class="arrow">↓</div><div class="node">Exercise ECG / ETT</div><div class="arrow">↓</div><div class="node">Assess symptoms, ECG response, workload and risk</div></div>
+<div class="branch"><div class="node" style="background:#f8e9e5;border-color:#c77c70">Unable to exercise or ECG equivocal / uninterpretable</div><div class="arrow">↓</div><div class="node">Stress imaging: perfusion scan or stress echocardiography</div><div class="arrow">↓</div><div class="node">Assess reversible ischemia and myocardial function</div></div>
+</div><div class="merge"></div><div class="arrow">↓</div>
+<div class="node">If high-risk / diagnosis remains uncertain / revascularisation considered → coronary angiography</div>
+</div>
+</section>
+
+<section id="management"><h2>8. Treatment of chronic stable angina — concise overview</h2>
+<p class="small">As requested, treatment is deliberately condensed to the major principles and drug groups described in your supplied pages. The detailed drug doses and long treatment lists have not been reproduced in full.</p>
+<h3>Goals</h3>
+<ul><li>Assess severity and extent of arterial disease.</li><li>Control symptoms.</li><li>Identify and control risk factors (smoking, hypertension, diabetes and hyperlipidaemia).</li><li>Identify high-risk patients and improve life expectancy.</li></ul>
+<h3>General measures</h3>
+<ul><li>Explain the disease and assess / correct risk factors.</li><li>Stop smoking; maintain ideal body weight; undertake regular, appropriate exercise while avoiding unaccustomed strenuous exertion.</li><li>Avoid exercise after a heavy meal or in very cold weather; sublingual nitrate may be used before predictable exertion as described in the source.</li><li>Correct aggravating conditions such as anaemia, hyperthyroidism, valvular disease and arrhythmias; manage hypertension, diabetes and dyslipidaemia.</li><li>Dietary advice in the source includes limiting saturated fat and salt, increasing fibre, fruits and vegetables, and limiting alcohol.</li></ul>
+<h3>Drug treatment: major groups</h3>
+<div class="tablewrap"><table><thead><tr><th>Drug group</th><th>Main purpose / mechanism as described</th><th>Key point</th></tr></thead><tbody>
+<tr><td>Nitrates (GTN; isosorbide preparations)</td><td>Venodilatation and arterial / coronary dilatation; reduce preload and afterload, lower myocardial oxygen demand and improve coronary supply.</td><td>GTN relieves an attack rapidly; avoid co-administration with PDE-5 inhibitors due to severe hypotension risk.</td></tr>
+<tr><td>β-blockers</td><td>Reduce heart rate, BP and contractility, lowering myocardial oxygen demand.</td><td>Useful for tachycardia, hypertension and continued angina; caution with vasospastic angina as noted in source.</td></tr>
+<tr><td>Calcium-channel blockers</td><td>Coronary / peripheral arterial dilatation; some also reduce heart rate and contractility.</td><td>Used when needed for symptom control; avoid verapamil with β-blocker as described in source.</td></tr>
+<tr><td>Other antianginals</td><td>Nicorandil (K⁺ channel activation), ivabradine (If current inhibition), ranolazine and trimetazidine.</td><td>Selected when symptoms persist or according to patient factors; source lists additional agents.</td></tr>
+<tr><td>Antiplatelet and lipid-lowering therapy</td><td>Aspirin / P2Y12 inhibitor and statin therapy are discussed in the source to reduce adverse cardiovascular events / manage lipids.</td><td>Source notes low-dose aspirin and statin as part of conventional therapy.</td></tr>
+</tbody></table></div>
+<h3>Revascularisation</h3>
+<div class="grid"><div class="card"><h3>PCI</h3><p>Angioplasty with or without coronary stent placement to dilate a stenosed coronary artery. Source lists suitable lesions, selected one- or two-vessel disease, recurrence / restenosis and failure of medical therapy among indications.</p></div><div class="card"><h3>CABG</h3><p>Uses arterial or venous grafts to bypass coronary stenosis / occlusion. Source lists significant left-main disease, triple-vessel disease, selected two-vessel disease with LV dysfunction / proximal LAD disease, diabetes and failure of medical therapy among indications.</p></div></div>
+<div class="callout"><b>Exam framing:</b> For chronic stable angina, organise treatment under lifestyle and risk-factor control → antianginal symptom relief / preventive medical therapy → consider revascularisation in selected high-risk or symptomatic patients.</div>
+</section>
+
+<section id="quiz"><h2>9. Quick revision MCQs</h2>
+<div class="quiz"><b>1. Angina pectoris is due to:</b><button onclick="pick(this,false)">A. Persistent myocardial necrosis</button><button onclick="pick(this,true)">B. Transient myocardial ischemia without myocardial-cell necrosis</button><button onclick="pick(this,false)">C. Primary valvular infection</button><div class="feedback"></div></div>
+<div class="quiz"><b>2. The earliest / precursor lesion of atherosclerosis described in the source is:</b><button onclick="pick(this,true)">A. Fatty streak</button><button onclick="pick(this,false)">B. Aneurysm</button><button onclick="pick(this,false)">C. Calcified thrombus</button><div class="feedback"></div></div>
+<div class="quiz"><b>3. A vulnerable plaque typically has:</b><button onclick="pick(this,false)">A. Thick fibrous cap and little inflammation</button><button onclick="pick(this,true)">B. Thin fibrous cap, large lipid core and increased inflammation</button><button onclick="pick(this,false)">C. No lipid core</button><div class="feedback"></div></div>
+<div class="quiz"><b>4. Classical stable angina is typically:</b><button onclick="pick(this,true)">A. Exertional, relieved by rest / GTN, lasts a few minutes</button><button onclick="pick(this,false)">B. Continuous for several days</button><button onclick="pick(this,false)">C. Always associated with myocardial necrosis</button><div class="feedback"></div></div>
+<div class="quiz"><b>5. Typical angina has:</b><button onclick="pick(this,false)">A. One of three characteristic features</button><button onclick="pick(this,true)">B. All three characteristic features</button><button onclick="pick(this,false)">C. No relation to exertion</button><div class="feedback"></div></div>
+<div class="quiz"><b>6. A planar or down-sloping ST depression of at least 1 mm during exercise indicates:</b><button onclick="pick(this,true)">A. Ischemia</button><button onclick="pick(this,false)">B. Normal exercise response</button><button onclick="pick(this,false)">C. Aortic regurgitation</button><div class="feedback"></div></div>
+</section>
+</main>
+<footer>MBBS Interactive Library · Medicine · Ischemic Heart Disease: Angina & Chronic Stable Angina</footer>
+<script>
+function pick(btn,ok){const q=btn.parentElement;q.querySelectorAll('button').forEach(b=>{b.disabled=true;b.style.opacity='.72'});const f=q.querySelector('.feedback');f.textContent=ok?'Correct.':'Not quite. Revisit the relevant section and the defining clinical feature.';f.style.color=ok?'#24623e':'#a33f38';btn.style.background=ok?'#eaf2e7':'#fff0ed';btn.style.borderColor=ok?'#3b8b59':'#b95c54'}
+</script></body></html>
