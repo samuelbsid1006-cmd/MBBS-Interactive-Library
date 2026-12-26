@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Acute Flaccid Paralysis: source-based interactive MBBS Pediatrics learning artifact.">
+<title>Acute Flaccid Paralysis | Pediatrics</title>
+<style>
+:root{--ink:#20302d;--muted:#61716c;--paper:#fbfaf5;--panel:#fffefa;--green:#174b3d;--green2:#286b56;--gold:#c49a45;--line:#deded2;--red:#a3433b;--blue:#315f83;--teal:#397e78;--shadow:0 8px 26px rgba(31,48,43,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.62 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(125deg,#123d33,#23644f);color:#fff;padding:38px max(22px,calc((100% - 1160px)/2)) 30px;position:relative;overflow:hidden}
+header:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #ffffff20;border-radius:50%;right:5%;top:-180px;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff05}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:800;color:#e7ca8a}
+h1{font-size:clamp(2rem,5vw,3.35rem);line-height:1.08;margin:10px 0 12px;letter-spacing:-.04em}
+.subtitle{max-width:760px;color:#e2eee8;margin:0;font-size:1.04rem}
+.header-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.pill{border:1px solid #ffffff45;border-radius:99px;padding:5px 11px;font-size:.78rem;color:#f4f6ed}
+nav{position:sticky;top:0;z-index:20;background:#fffefaed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);overflow-x:auto}
+.navinner{max-width:1160px;margin:auto;display:flex;gap:4px;padding:9px 18px;white-space:nowrap}
+nav a{color:var(--muted);text-decoration:none;font-size:.86rem;font-weight:700;padding:9px 12px;border-radius:8px}nav a:hover,nav a.active{background:#e8efe9;color:var(--green)}
+main{max-width:1160px;margin:28px auto 70px;padding:0 20px}
+.intro{background:#f0f3ec;border:1px solid #dce5d9;border-left:4px solid var(--gold);padding:17px 20px;border-radius:12px;margin-bottom:24px}
+section{scroll-margin-top:82px;margin:28px 0 42px}
+.sectionhead{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.num{display:grid;place-items:center;width:36px;height:36px;flex:0 0 36px;border-radius:10px;background:var(--green);color:white;font-weight:800}
+h2{font-size:1.55rem;line-height:1.2;margin:0;color:var(--green);letter-spacing:-.02em}h3{font-size:1.12rem;color:var(--green);margin:20px 0 8px}p{margin:8px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:17px;box-shadow:var(--shadow)}
+.card strong{color:var(--green)}.stat{font-size:1.65rem;line-height:1.1;color:var(--green);font-weight:850;margin-bottom:7px}
+.callout{border-radius:12px;padding:15px 17px;margin:15px 0;background:#edf3ef;border:1px solid #d5e2d8}.callout.warn{background:#fbf1e8;border-color:#ead4c1}.callout.blue{background:#edf3f7;border-color:#d1e0ea}
+ul{padding-left:22px;margin:8px 0}li{margin:5px 0}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:690px;font-size:.91rem;line-height:1.45}
+th{background:#e9efe9;color:#234a3c;text-align:left;font-weight:800}th,td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:#faf9f3}
+.small{font-size:.84rem;color:var(--muted)}.tag{display:inline-block;border-radius:6px;background:#e9efe9;color:var(--green);font-size:.75rem;font-weight:800;padding:2px 7px}
+.flow{display:flex;flex-direction:column;align-items:center;gap:8px;margin:18px auto;max-width:760px}
+.node{width:min(100%,650px);background:#fffefa;border:1.5px solid #aebfb2;border-radius:11px;padding:12px 16px;text-align:center;box-shadow:0 3px 10px #20302d0b}
+.node.primary{background:#e9f1eb;border-color:#6d967b;font-weight:800;color:#174b3d}.node.decision{border:2px solid var(--gold);background:#fbf5e8;font-weight:800}
+.arrow{color:var(--green2);font-size:1.35rem;line-height:1;font-weight:900}
+.branches{display:grid;grid-template-columns:1fr 1fr;gap:18px;width:100%}.branch{display:flex;flex-direction:column;align-items:center;gap:8px;border-radius:12px;padding:12px;background:#f0f4ef;border:1px solid #dce6dc}.branch.alt{background:#f4f1e9;border-color:#e6dcc5}.branch h4{margin:0;color:var(--green);font-size:.9rem}.branch .node{font-size:.9rem;padding:10px}
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.step{position:relative;padding:15px 15px 15px 54px;background:var(--panel);border:1px solid var(--line);border-radius:12px}.step:before{counter-increment:step;content:counter(step);position:absolute;left:14px;top:14px;background:var(--green);color:#fff;width:27px;height:27px;border-radius:8px;display:grid;place-items:center;font-weight:800}
+details{background:var(--panel);border:1px solid var(--line);border-radius:10px;margin:9px 0;overflow:hidden}summary{cursor:pointer;padding:12px 15px;font-weight:750;color:var(--green)}details .inside{padding:0 16px 14px}
+.quiz{background:#f0f3ec;border:1px solid #dce5d9;border-radius:14px;padding:18px;margin:14px 0}.quiz h3{margin:0 0 12px}.option{display:block;text-align:left;width:100%;border:1px solid #cfd8ce;background:#fffefa;border-radius:9px;padding:10px 12px;margin:8px 0;color:var(--ink);font:inherit;cursor:pointer}.option:hover{border-color:var(--green2)}.option.correct{border-color:#39815d;background:#eaf4ed}.option.wrong{border-color:#b55a4d;background:#faeeeb}.feedback{font-weight:700;margin-top:9px;min-height:25px}
+footer{background:#173f35;color:#e7eee9;padding:22px;text-align:center;font-size:.84rem}
+@media(max-width:760px){main{padding:0 14px}.grid{grid-template-columns:1fr}.branches{grid-template-columns:1fr}.steps{grid-template-columns:1fr}header{padding:30px 20px 25px}h2{font-size:1.35rem}table{font-size:.85rem}nav a{padding:8px 10px}}
+@media print{nav,.quiz button{display:none}body{background:white}.card,.tablewrap{box-shadow:none}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Pediatrics · Neuromuscular disorders</div>
+  <h1>Acute Flaccid Paralysis</h1>
+  <p class="subtitle">A source-based study of the clinical syndrome, its major causes, and acute flaccid paralysis surveillance for polio eradication.</p>
+  <div class="header-meta"><span class="pill">MBBS Final Professional</span><span class="pill">Clinical approach</span><span class="pill">Textbook pages 611–612</span></div>
+</header>
+<nav><div class="navinner">
+<a href="#definition">01 Definition</a><a href="#causes">02 Causes</a><a href="#differentiate">03 Differentiation</a><a href="#surveillance">04 Surveillance</a><a href="#specimens">05 Specimens</a><a href="#classification">06 Classification</a><a href="#revision">07 Revision</a>
+</div></nav>
+<main>
+<div class="intro"><strong>Scope note:</strong> This artifact is restricted to Acute Flaccid Paralysis (AFP) and the AFP/polio-surveillance material visible in the supplied textbook images. The separate Guillain–Barré diagnostic-criteria table and the subsequent neuromuscular-junction-disorders section are intentionally excluded. No outside material has been added.</div>
+
+<section id="definition">
+<div class="sectionhead"><span class="num">01</span><h2>Definition and clinical concept</h2></div>
+<div class="card">
+<p><strong>Acute flaccid paralysis (AFP)</strong> is a clinical syndrome characterized by rapid onset of weakness, progressing to maximum severity within several days to weeks.</p>
+<p>The term <em>flaccid</em> refers to the absence of spasticity or other upper motor neuron signs.</p>
+</div>
+<h3>Definition used in the Global Polio Eradication Initiative</h3>
+<div class="callout">
+AFP is defined as <strong>any case of flaccid weakness in a child younger than 15 years</strong>, or any paralytic illness at any age when polio is suspected.
+</div>
+<div class="grid">
+<div class="card"><div class="stat">Rapid</div><strong>Onset</strong><p class="small">Weakness begins acutely.</p></div>
+<div class="card"><div class="stat">Days–weeks</div><strong>Progression</strong><p class="small">Maximum severity is reached within several days to weeks.</p></div>
+<div class="card"><div class="stat">Flaccid</div><strong>Motor pattern</strong><p class="small">No spasticity or other UMN signs.</p></div>
+</div>
+</section>
+
+<section id="causes">
+<div class="sectionhead"><span class="num">02</span><h2>Common causes and differential diagnosis</h2></div>
+<p>The textbook identifies the following common causes of AFP and groups the differential diagnoses by the anatomical/functional level involved.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Group</th><th>Causes listed in the source</th></tr></thead>
+<tbody>
+<tr><td><strong>Muscle disorders</strong></td><td>Inflammatory myopathy; periodic paralysis; hypokalemia; infections.</td></tr>
+<tr><td><strong>Neuropathies</strong></td><td>Guillain–Barré syndrome; traumatic neuritis; post-diphtheritic neuropathy; porphyria; vasculitis; Bell’s palsy.</td></tr>
+<tr><td><strong>Anterior horn cell disorders</strong></td><td>Poliomyelitis; non-polio enteroviruses.</td></tr>
+<tr><td><strong>Spinal cord disease</strong></td><td>Transverse myelitis; spinal cord compression; trauma.</td></tr>
+</tbody></table></div>
+<div class="callout blue"><strong>Keep the scope clear:</strong> The table above reproduces the AFP differential categories and conditions visible in the supplied source. It is not an expanded list of all possible causes.</div>
+</section>
+
+<section id="differentiate">
+<div class="sectionhead"><span class="num">03</span><h2>Differentiating common causes of AFP</h2></div>
+<p>Use the source table to compare the clinical pattern and selected investigations.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Feature</th><th>Poliomyelitis</th><th>Guillain–Barré syndrome</th><th>Transverse myelitis</th><th>Traumatic neuritis</th></tr></thead>
+<tbody>
+<tr><td><strong>Fever</strong></td><td>Present; may be biphasic</td><td>May have a prodromal illness</td><td>May have a prodromal illness</td><td>Absent</td></tr>
+<tr><td><strong>Symmetry</strong></td><td>Asymmetric</td><td>Symmetrical</td><td>Symmetrical</td><td>Asymmetric</td></tr>
+<tr><td><strong>Sensations</strong></td><td>Intact; may have diffuse myalgias</td><td>Variable</td><td>Impaired below the level of the lesion</td><td>Impaired in distribution of the affected nerve</td></tr>
+<tr><td><strong>Respiratory insufficiency</strong></td><td>May be present</td><td>May be present</td><td>May be present</td><td>Absent</td></tr>
+<tr><td><strong>Cranial nerves</strong></td><td>Affected in bulbar and bulbospinal variants</td><td>Usually affected</td><td>Absent</td><td>Absent</td></tr>
+<tr><td><strong>Radicular signs</strong></td><td>May be present</td><td>Present</td><td>Absent</td><td>Absent</td></tr>
+<tr><td><strong>Bladder/bowel complaints</strong></td><td>Absent</td><td>Transient, late; due to autonomic dysfunction</td><td>Present, early</td><td>Absent</td></tr>
+<tr><td><strong>Nerve conduction</strong></td><td>May be abnormal</td><td>Abnormal</td><td>Normal</td><td>Abnormal</td></tr>
+<tr><td><strong>Cerebrospinal fluid</strong></td><td>Lymphocytic pleocytosis; normal or increased protein</td><td>Albuminocytologic dissociation</td><td>Variable</td><td>Normal</td></tr>
+<tr><td><strong>MRI spine</strong></td><td>Usually normal</td><td>Usually normal</td><td>Characteristic changes</td><td>Normal</td></tr>
+</tbody></table></div>
+<p class="small">The table is transcribed from the supplied textbook image. The source does not provide further explanation of the individual findings in this table.</p>
+</section>
+
+<section id="surveillance">
+<div class="sectionhead"><span class="num">04</span><h2>Acute Flaccid Paralysis surveillance</h2></div>
+<p>AFP surveillance underpins the polio-eradication initiative and is described as the chief strategy to screen for circulating wild poliovirus in the post-polio-eradication era.</p>
+<div class="callout"><strong>Reporting rule in the source:</strong> All patients with AFP within the last <strong>6 months</strong> should be reported to the Surveillance Medical Officer of the World Health Organization.</div>
+<h3>Four major steps of surveillance</h3>
+<div class="steps">
+<div class="step"><strong>Find and report</strong><br>Identify children with AFP and report the case.</div>
+<div class="step"><strong>Collect and transport</strong><br>Transport stool samples for analysis.</div>
+<div class="step"><strong>Laboratory investigation</strong><br>Isolate and identify poliovirus in the laboratory.</div>
+<div class="step"><strong>Map the virus</strong><br>Determine the origin of the virus.</div>
+</div>
+<h3>Case-investigation sequence</h3>
+<div class="flow">
+<div class="node primary">AFP case notified</div><div class="arrow">↓</div>
+<div class="node">Immediate investigation by a trained medical officer — within <strong>48 hours</strong> of notification</div><div class="arrow">↓</div>
+<div class="node">Confirm the case as AFP; take medical history and conduct clinical examination</div><div class="arrow">↓</div>
+<div class="node">Collect and transport stool specimens for laboratory testing</div><div class="arrow">↓</div>
+<div class="node">Search for additional cases and investigate an outbreak in the affected community</div><div class="arrow">↓</div>
+<div class="node">60-day follow-up examination</div><div class="arrow">↓</div>
+<div class="node primary">Analyse laboratory results and classify the case</div>
+</div>
+</section>
+
+<section id="specimens">
+<div class="sectionhead"><span class="num">05</span><h2>Stool specimen collection and laboratory investigation</h2></div>
+<h3>Collection of stool specimens</h3>
+<div class="grid">
+<div class="card"><div class="stat">2</div><strong>Specimens per patient</strong><p class="small">Two stool specimens are collected.</p></div>
+<div class="card"><div class="stat">14 days</div><strong>Preferred window</strong><p class="small">Ideally collected within 14 days of onset of paralysis.</p></div>
+<div class="card"><div class="stat">≥24 hours</div><strong>Interval</strong><p class="small">At least 24 hours apart.</p></div>
+</div>
+<ul>
+<li>The optimal period for detection of poliovirus in stool is within 14 days of onset of paralysis.</li>
+<li>Specimens may be collected from any late-reported case up to 60 days from onset of paralysis.</li>
+<li>Beyond 60 days after paralysis, the likelihood of detecting poliovirus is very low.</li>
+<li>Each specimen should be <strong>8 g</strong> (about the size of one adult thumb).</li>
+<li>Collect in a clean, dry, screw-capped container.</li>
+<li>Specimens are collected, labelled and transported in the <strong>cold chain</strong>.</li>
+</ul>
+<div class="callout warn"><strong>If stool collection is not possible:</strong> The source lists digital extraction (when the child is constipated or dies), postmortem stool collection, and use of a rectal tube. Enema or purgatives are <strong>not recommended</strong>.</div>
+<h3>Laboratory isolation and identification</h3>
+<div class="flow">
+<div class="node primary">Stool specimen received</div><div class="arrow">↓</div>
+<div class="node">Inoculation into two types of cell lines</div><div class="arrow">↓</div>
+<div class="branches">
+<div class="branch"><h4>Human rhabdomyosarcoma (RD) cell line</h4><div class="node">Favors growth of all enteroviruses</div></div>
+<div class="branch alt"><h4>L20B cell line</h4><div class="node">Favors growth of only polioviruses</div></div>
+</div>
+<div class="arrow">↓</div>
+<div class="node decision">Cytopathic effects in L20B cell line?</div>
+<div class="node">If cytopathic effects appear in L20B, the isolate undergoes a neutralization test</div><div class="arrow">↓</div>
+<div class="node">Determine serotype: type 1, 2 or 3 using appropriate antisera</div><div class="arrow">↓</div>
+<div class="node">Intratypic differentiation determines whether the isolate is wild or vaccine poliovirus</div><div class="arrow">↓</div>
+<div class="node primary">Wild poliovirus isolates undergo genetic sequencing</div>
+</div>
+<p class="small">The lower branches represent the sequential laboratory steps described in the text; they are not alternative clinical pathways.</p>
+</section>
+
+<section id="classification">
+<div class="sectionhead"><span class="num">06</span><h2>Case classification and surveillance indicators</h2></div>
+<h3>Case classification</h3>
+<div class="flow">
+<div class="node primary">AFP case investigated</div><div class="arrow">↓</div>
+<div class="node decision">Wild poliovirus isolated from stool?</div>
+<div class="branches">
+<div class="branch"><h4>Yes</h4><div class="node primary">Classify as poliomyelitis</div></div>
+<div class="branch alt"><h4>No / inadequate evidence</h4><div class="node">Inadequate stool specimens, residual weakness, or loss to follow-up</div><div class="arrow">↓</div><div class="node">Additional review by the National Expert Review Committee</div><div class="arrow">↓</div><div class="node">Committee classifies as compatible with polio or discarded as non-polio AFP</div></div>
+</div>
+</div>
+<h3>Non-polio AFP rate</h3>
+<div class="grid">
+<div class="card"><div class="stat">≥1</div><strong>Case per 100,000</strong><p class="small">The source states that at least one non-polio AFP case occurs per 100,000 children younger than 15 years per year as the background AFP rate.</p></div>
+<div class="card"><div class="stat">≥1/100,000</div><strong>Surveillance sensitivity indicator</strong><p class="small">The non-polio AFP rate should be equal to or greater than this threshold.</p></div>
+</div>
+<div class="callout blue"><strong>Historical context reported by the textbook:</strong> The source states that the last case of wild poliovirus (P1 type) in India was reported from West Bengal in January 2011; it also records the WHO declaration of India as a polio-free country on 27 March 2014. It reports Afghanistan and Pakistan as the two countries where polio remained endemic at the time of the textbook's publication. These are historical statements from the supplied pages, not a current epidemiological update.</div>
+</section>
+
+<section id="revision">
+<div class="sectionhead"><span class="num">07</span><h2>High-yield revision and self-test</h2></div>
+<details open><summary>Numbers to remember from the source</summary><div class="inside">
+<ul><li><strong>Under 15 years:</strong> age definition for AFP surveillance.</li><li><strong>6 months:</strong> AFP cases in this period should be reported to the Surveillance Medical Officer, as stated in the source.</li><li><strong>48 hours:</strong> investigation after notification.</li><li><strong>14 days:</strong> optimal stool collection window.</li><li><strong>Two specimens:</strong> collected at least 24 hours apart.</li><li><strong>8 g:</strong> approximate amount per stool specimen.</li><li><strong>60 days:</strong> late collection may still be attempted; after this, detection likelihood is very low.</li><li><strong>≥1 per 100,000:</strong> non-polio AFP surveillance rate threshold in children younger than 15 years.</li></ul>
+</div></details>
+<div class="quiz" data-answer="b">
+<h3>1. In the Global Polio Eradication Initiative, AFP surveillance case definition includes:</h3>
+<button class="option" data-choice="a">Any weakness in an adult only</button>
+<button class="option" data-choice="b">Flaccid weakness in a child younger than 15 years, or paralytic illness at any age when polio is suspected</button>
+<button class="option" data-choice="c">Only fever with sensory loss</button>
+<div class="feedback" aria-live="polite"></div>
+</div>
+<div class="quiz" data-answer="c">
+<h3>2. What is the preferred stool-sampling window after onset of paralysis?</h3>
+<button class="option" data-choice="a">Within 60 days only</button>
+<button class="option" data-choice="b">After 60 days</button>
+<button class="option" data-choice="c">Within 14 days</button>
+<div class="feedback" aria-live="polite"></div>
+</div>
+<div class="quiz" data-answer="a">
+<h3>3. Which cell line favors growth of only polioviruses?</h3>
+<button class="option" data-choice="a">L20B</button>
+<button class="option" data-choice="b">RD</button>
+<button class="option" data-choice="c">Both favor all enteroviruses equally</button>
+<div class="feedback" aria-live="polite"></div>
+</div>
+<div class="quiz" data-answer="b">
+<h3>4. How many stool specimens are collected, and what is the minimum interval?</h3>
+<button class="option" data-choice="a">One specimen; no interval</button>
+<button class="option" data-choice="b">Two specimens; at least 24 hours apart</button>
+<button class="option" data-choice="c">Three specimens; 12 hours apart</button>
+<div class="feedback" aria-live="polite"></div>
+</div>
+<div class="quiz" data-answer="c">
+<h3>5. What is the surveillance sensitivity indicator stated in the source?</h3>
+<button class="option" data-choice="a">One AFP case per 10,000 children under 5 years</button>
+<button class="option" data-choice="b">One AFP case per 1,000 children under 15 years</button>
+<button class="option" data-choice="c">Non-polio AFP rate equal to or greater than 1 per 100,000 children under 15 years</button>
+<div class="feedback" aria-live="polite"></div>
+</div>
+</section>
+
+<section>
+<div class="sectionhead"><span class="num">★</span><h2>Source and scope</h2></div>
+<div class="card">
+<p><strong>Primary source:</strong> User-supplied textbook photographs, pages 611–612.</p>
+<p><strong>Coverage:</strong> Acute flaccid paralysis definition, causes/differential diagnosis, differentiating table, AFP surveillance, stool collection, laboratory isolation and case classification.</p>
+<p><strong>Not included:</strong> The separate Guillain–Barré syndrome diagnostic criteria table and the neuromuscular junction disorders section visible on the same pages.</p>
+<p class="small">Where the source gives historical public-health information, it is retained as historical textbook content rather than represented as current status.</p>
+</div>
+</section>
+</main>
+<footer>Acute Flaccid Paralysis · Pediatrics Interactive Library · Source-based artifact</footer>
+<script>
+document.querySelectorAll('.quiz').forEach(q=>{
+ const answer=q.dataset.answer, feedback=q.querySelector('.feedback');
+ q.querySelectorAll('.option').forEach(btn=>btn.addEventListener('click',()=>{
+  q.querySelectorAll('.option').forEach(b=>{b.classList.remove('correct','wrong');b.disabled=true});
+  const ok=btn.dataset.choice===answer;
+  btn.classList.add(ok?'correct':'wrong');
+  if(!ok){q.querySelector(`[data-choice="${answer}"]`).classList.add('correct');}
+  feedback.textContent=ok?'Correct.':'Not quite. The correct answer is highlighted.';
+ }));
+});
+const links=[...document.querySelectorAll('nav a')], sections=links.map(a=>document.querySelector(a.getAttribute('href')));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id));}}),{rootMargin:'-25% 0px -65% 0px'});
+sections.forEach(s=>s&&observer.observe(s));
+</script>
+</body>
+</html>
